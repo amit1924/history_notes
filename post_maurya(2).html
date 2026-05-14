@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Post-Mauryan Period — Part 2 | BPSC</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+*{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;background:#0a0a0f;background-image:radial-gradient(ellipse at 20% 50%,rgba(72,0,255,0.05) 0%,transparent 50%),radial-gradient(ellipse at 80% 50%,rgba(255,0,128,0.05) 0%,transparent 50%);min-height:100vh}
+.gradient-text{background:linear-gradient(135deg,#f093fb,#f5576c,#4facfe,#00f2fe,#43e97b);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;background-size:300% 300%;animation:gradientShift 4s ease infinite}
+@keyframes gradientShift{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+.glow-card{background:linear-gradient(145deg,rgba(255,255,255,0.05),rgba(255,255,255,0.02));backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,0.06);transition:all .4s cubic-bezier(.175,.885,.32,1.275)}
+.glow-card:hover{transform:translateY(-4px);border-color:rgba(255,255,255,0.15);box-shadow:0 20px 60px -12px rgba(0,0,0,0.5)}
+.accent-pink{border-left:3px solid #f5576c}.accent-blue{border-left:3px solid #4facfe}.accent-green{border-left:3px solid #43e97b}.accent-purple{border-left:3px solid #a855f7}.accent-orange{border-left:3px solid #fb923c}.accent-cyan{border-left:3px solid #22d3ee}.accent-yellow{border-left:3px solid #fbbf24}.accent-rose{border-left:3px solid #f43f5e}.accent-indigo{border-left:3px solid #6366f1}.accent-emerald{border-left:3px solid #34d399}
+.bud-icon{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:10px;font-size:16px}
+.bud-icon-pink{background:rgba(245,87,108,0.15);color:#f5576c}.bud-icon-blue{background:rgba(79,172,254,0.15);color:#4facfe}.bud-icon-green{background:rgba(67,233,123,0.15);color:#43e97b}.bud-icon-purple{background:rgba(168,85,247,0.15);color:#a855f7}.bud-icon-orange{background:rgba(251,146,60,0.15);color:#fb923c}.bud-icon-cyan{background:rgba(34,211,238,0.15);color:#22d3ee}.bud-icon-yellow{background:rgba(251,191,36,0.15);color:#fbbf24}.bud-icon-rose{background:rgba(244,63,94,0.15);color:#f43f5e}.bud-icon-indigo{background:rgba(99,102,241,0.15);color:#6366f1}.bud-icon-emerald{background:rgba(52,211,153,0.15);color:#34d399}
+.faq-checkbox{display:none}
+.faq-content{max-height:0;overflow:hidden;transition:max-height .5s ease,opacity .4s ease;opacity:0}
+.faq-checkbox:checked~.faq-content{max-height:5000px;opacity:1}
+.faq-checkbox:checked~.faq-toggle .fa-chevron-down{transform:rotate(180deg)}
+.faq-toggle{cursor:pointer;user-select:none}
+.faq-toggle .fa-chevron-down{transition:transform .4s ease}
+.chip{display:inline-block;padding:.2rem .7rem;border-radius:999px;font-size:.7rem;font-weight:600;letter-spacing:.02em}
+.chip-pink{background:rgba(245,87,108,0.15);color:#f5576c;border:1px solid rgba(245,87,108,0.25)}
+.chip-blue{background:rgba(79,172,254,0.15);color:#4facfe;border:1px solid rgba(79,172,254,0.25)}
+.chip-green{background:rgba(67,233,123,0.15);color:#43e97b;border:1px solid rgba(67,233,123,0.25)}
+.chip-purple{background:rgba(168,85,247,0.15);color:#a855f7;border:1px solid rgba(168,85,247,0.25)}
+.chip-orange{background:rgba(251,146,60,0.15);color:#fb923c;border:1px solid rgba(251,146,60,0.25)}
+.chip-cyan{background:rgba(34,211,238,0.15);color:#22d3ee;border:1px solid rgba(34,211,238,0.25)}
+.chip-yellow{background:rgba(251,191,36,0.15);color:#fbbf24;border:1px solid rgba(251,191,36,0.25)}
+.chip-rose{background:rgba(244,63,94,0.15);color:#f43f5e;border:1px solid rgba(244,63,94,0.25)}
+.chip-emerald{background:rgba(52,211,153,0.15);color:#34d399;border:1px solid rgba(52,211,153,0.25)}
+.divider-grad{height:2px;background:linear-gradient(90deg,transparent,rgba(255,255,255,0.1),transparent)}
+.prog-bar{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,#f5576c,#4facfe,#43e97b,#a855f7,#fbbf24);background-size:200% 100%;animation:shimmer 2s linear infinite;z-index:9999;transition:width .3s ease}
+@keyframes shimmer{0%{background-position:0% 0%}100%{background-position:200% 0%}}
+.toc-link{color:rgba(255,255,255,0.6);transition:all .3s ease;font-size:.85rem;padding:.3rem .75rem;border-radius:6px}
+.toc-link:hover{color:#fff;background:rgba(255,255,255,0.05)}
+::-webkit-scrollbar{width:6px}::-webkit-scrollbar-track{background:#0a0a0f}::-webkit-scrollbar-thumb{background:rgba(255,255,255,0.1);border-radius:3px}
+.floating-btn{position:fixed;bottom:24px;right:24px;width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,#667eea,#764ba2);color:white;display:flex;align-items:center;justify-content:center;font-size:18px;box-shadow:0 8px 32px rgba(102,126,234,0.4);z-index:999;transition:all .3s ease;opacity:0;transform:translateY(20px);pointer-events:none}
+.floating-btn.visible{opacity:1;transform:translateY(0);pointer-events:auto}
+.floating-btn:hover{transform:translateY(-4px);box-shadow:0 12px 40px rgba(102,126,234,0.6)}
+</style>
+</head>
+<body>
+<div id="progressBar" class="prog-bar" style="width:0%"></div>
+<button id="scrollTopBtn" class="floating-btn" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Scroll to top"><i class="fas fa-arrow-up"></i></button>
+<div class="max-w-4xl mx-auto px-4 sm:px-6 py-6 sm:py-10 relative">
+
+<div class="text-center mb-8 sm:mb-12 pt-4 sm:pt-8">
+<div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs text-gray-400 mb-4 sm:mb-6"><i class="fas fa-globe text-rose-400"></i><span>BPSC Ancient Indian History</span></div>
+<h1 class="text-3xl sm:text-5xl md:text-6xl font-black leading-tight mb-4"><span class="gradient-text">Post-Mauryan<br class="sm:hidden"> Period — Part 2</span></h1>
+<p class="text-gray-400 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed"><i class="fas fa-quote-left text-rose-400/60 mr-2"></i>Later Satavahanas, Indo-Greeks, Shakas, Parthians, Kushanas &amp; cultural impact<i class="fas fa-quote-right text-rose-400/60 ml-2"></i></p>
+<div class="flex flex-wrap justify-center gap-3 mt-5 text-xs">
+<span class="chip chip-cyan"><i class="fas fa-crown mr-1"></i> Later Satavahanas</span>
+<span class="chip chip-blue"><i class="fas fa-greek-helmet mr-1"></i> Indo-Greeks</span>
+<span class="chip chip-orange"><i class="fas fa-crown mr-1"></i> Shakas</span>
+<span class="chip chip-yellow"><i class="fas fa-crown mr-1"></i> Kushanas</span>
+</div>
+</div>
+
+<div class="mb-8">
+<div class="glow-card rounded-2xl p-4 sm:p-6 accent-indigo">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-indigo"><i class="fas fa-list"></i></div><h2 class="text-lg sm:text-xl font-bold text-white"><i class="fas fa-bars mr-2 text-indigo-400"></i>Table of Contents</h2></div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5 text-sm">
+<a href="#later-satavahana" class="toc-link"><i class="fas fa-crown w-5 text-cyan-400"></i> Later Satavahanas</a>
+<a href="#satavahana-admin" class="toc-link"><i class="fas fa-landmark w-5 text-teal-400"></i> Satavahana Admin &amp; Culture</a>
+<a href="#indo-greek" class="toc-link"><i class="fas fa-greek-helmet w-5 text-blue-400"></i> Indo-Greeks</a>
+<a href="#shakas" class="toc-link"><i class="fas fa-crown w-5 text-orange-400"></i> Shakas / Scythians</a>
+<a href="#parthians" class="toc-link"><i class="fas fa-crown w-5 text-purple-400"></i> Scytho-Parthians</a>
+<a href="#kushanas" class="toc-link"><i class="fas fa-crown w-5 text-yellow-400"></i> Kushanas</a>
+<a href="#impact" class="toc-link"><i class="fas fa-globe w-5 text-rose-400"></i> Impact of Foreign Contacts</a>
+<a href="#oneliners" class="toc-link"><i class="fas fa-star w-5 text-yellow-400"></i> BPSC One-Liners</a>
+</div>
+</div>
+</div>
+
+<section id="later-satavahana">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-cyan">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-cyan"><i class="fas fa-crown"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-cyan-400">🏛️</span> Later Satavahana Rulers</h2></div>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-4">
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-cyan-300 font-bold text-xs sm:text-sm"><i class="fas fa-crown mr-2"></i>Yajna Sri Satakarni (165–194 CE)</h4><p class="text-gray-400 text-xs">Recovered: North Konkan, Malwa. Defeated: Shakas. Ship motif on coins — indicates interest in maritime trade.</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-cyan-300 font-bold text-xs sm:text-sm"><i class="fas fa-crown mr-2"></i>Other Rulers</h4><p class="text-gray-400 text-xs">Gautamiputra Vijaya Satakarni, Chanda Satakarni, Vashishthiputra Vijaya Satakarni, Pulumavi, Hala</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-cyan-300 font-bold text-xs sm:text-sm"><i class="fas fa-feather mr-2"></i>Hala</h4><p class="text-gray-400 text-xs">Great poet king. Work: <span class="text-yellow-300">Gatha Saptasati / Gatha Sattasai</span>. Language: Maharashtri Prakrit. Collection of 700 erotic poems.</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-cyan-300 font-bold text-xs sm:text-sm"><i class="fas fa-chart-line mr-2"></i>Decline</h4><p class="text-gray-400 text-xs">Around Mid-3rd century CE</p></div>
+</div>
+
+<div>
+<input type="checkbox" id="successor-states" class="faq-checkbox">
+<label for="successor-states" class="faq-toggle flex items-center justify-between p-3 sm:p-4 rounded-xl bg-white/5 border border-white/5 hover:border-cyan-500/30 transition-all">
+<div class="flex items-center gap-3"><div class="bud-icon bud-icon-cyan"><i class="fas fa-list"></i></div><div><h3 class="text-white font-bold text-sm sm:text-base">🏛️ Successor States of Satavahanas</h3></div></div>
+<i class="fas fa-chevron-down text-gray-500 transition-transform duration-300"></i>
+</label>
+<div class="faq-content"><div class="bg-white/[0.03] rounded-xl p-4">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-cyan-300 font-bold text-xs">Deccan</span><p class="text-gray-400 text-xs">Vakatakas</p></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-cyan-300 font-bold text-xs">Mysore</span><p class="text-gray-400 text-xs">Kadambas</p></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-cyan-300 font-bold text-xs">Maharashtra</span><p class="text-gray-400 text-xs">Abhiras</p></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-cyan-300 font-bold text-xs">Andhra</span><p class="text-gray-400 text-xs">Ikshvakus</p></div>
+</div>
+</div></div>
+</div>
+</div>
+</section>
+
+<section id="satavahana-admin" class="mt-6">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-teal">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-cyan"><i class="fas fa-landmark"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-teal-400">🏛️</span> Satavahana Administration &amp; Culture</h2></div>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-4">
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-teal-300 font-bold text-xs sm:text-sm"><i class="fas fa-crown mr-2"></i>Nature of Kingship</h4><p class="text-gray-400 text-xs">King seen as: Upholder of Dharma</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-teal-300 font-bold text-xs sm:text-sm"><i class="fas fa-map mr-2"></i>Administrative Units</h4><p class="text-gray-400 text-xs">Ahara (District), Rashtra (District)</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-teal-300 font-bold text-xs sm:text-sm"><i class="fas fa-user-tie mr-2"></i>Officials</h4><p class="text-gray-400 text-xs">Amatya (Minister), Mahamatra (Advisor). Senapati acted as: Provincial governor.</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-teal-300 font-bold text-xs sm:text-sm"><i class="fas fa-campground mr-2"></i>Military Camps</h4><p class="text-gray-400 text-xs">Kataka (Military camp), Skandhavara (Military settlement)</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-teal-300 font-bold text-xs sm:text-sm"><i class="fas fa-layer-group mr-2"></i>Feudatory Grades</h4><p class="text-gray-400 text-xs">Raja, Mahabhoja, Senapati</p></div>
+</div>
+
+<div>
+<input type="checkbox" id="satavahana-material" class="faq-checkbox">
+<label for="satavahana-material" class="faq-toggle flex items-center justify-between p-3 sm:p-4 rounded-xl bg-white/5 border border-white/5 hover:border-teal-500/30 transition-all">
+<div class="flex items-center gap-3"><div class="bud-icon bud-icon-cyan"><i class="fas fa-archway"></i></div><div><h3 class="text-white font-bold text-sm sm:text-base">🏺 Material Culture &amp; Society</h3></div></div>
+<i class="fas fa-chevron-down text-gray-500 transition-transform duration-300"></i>
+</label>
+<div class="faq-content"><div class="bg-white/[0.03] rounded-xl p-4 space-y-3">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-teal-300 font-bold text-xs">Technology</span><p class="text-gray-400 text-xs">Burnt bricks, Underground drainage, Roof tiles</p></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-teal-300 font-bold text-xs">Minerals</span><p class="text-gray-400 text-xs">Iron: Karimnagar &amp; Warangal. Gold: Kolar fields.</p></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-teal-300 font-bold text-xs">Coins</span><p class="text-gray-400 text-xs">Mainly Lead. Also Copper &amp; Bronze.</p></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-teal-300 font-bold text-xs">Trade</span><p class="text-gray-400 text-xs">Andhra famous for cotton products</p></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-teal-300 font-bold text-xs">Language</span><p class="text-gray-400 text-xs">Official: Prakrit. Script: Brahmi.</p></div>
+</div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-teal-300 font-bold text-xs">Rock-cut Architecture</span><p class="text-gray-400 text-xs">Chaityas, Viharas. Sites: Karle (famous chaitya), Nashik caves (important inscriptions)</p></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-teal-300 font-bold text-xs">Buddhist Centres</span><p class="text-gray-400 text-xs">Nagarjunakonda (Andhra), Amaravati (Andhra), Nashik (Maharashtra), Junnar (Maharashtra)</p></div>
+</div></div>
+</div>
+</div>
+</section>
+
+<section id="indo-greek" class="mt-6">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-blue">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-blue"><i class="fas fa-greek-helmet"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-blue-400">🏛️</span> Indo-Greeks / Bactrian Greeks</h2></div>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-blue-300 font-bold text-xs sm:text-sm"><i class="fas fa-globe mr-2"></i>Origin</h4><p class="text-gray-400 text-xs">Bactria region. Cause of invasion: Pressure from Scythian tribes.</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-blue-300 font-bold text-xs sm:text-sm"><i class="fas fa-crown mr-2"></i>Demetrius</h4><p class="text-gray-400 text-xs">Invaded India around 190 BCE. Conflict with Pushyamitra Shunga.</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-blue-300 font-bold text-xs sm:text-sm"><i class="fas fa-crown mr-2"></i>Menander / Milinda (165–145 BCE)</h4><p class="text-gray-400 text-xs"><span class="text-yellow-300">Greatest Indo-Greek Ruler</span>. Capital: Sakala (Sialkot). Converted to Buddhism by Nagasena. Famous text: <span class="text-yellow-300">Milindapanho</span>.</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-blue-300 font-bold text-xs sm:text-sm"><i class="fas fa-crown mr-2"></i>Last Ruler</h4><p class="text-gray-400 text-xs">Hermaius. Defeated by Parthians.</p></div>
+</div>
+</div>
+</section>
+
+<section id="shakas" class="mt-6">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-orange">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-orange"><i class="fas fa-crown"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-orange-400">🏛️</span> Shakas / Scythians</h2></div>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-orange-300 font-bold text-xs sm:text-sm"><i class="fas fa-globe mr-2"></i>Origin</h4><p class="text-gray-400 text-xs">Central Asia. Patanjali's term: "Anirvasita Shudras"</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-orange-300 font-bold text-xs sm:text-sm"><i class="fas fa-crown mr-2"></i>Maues / Moga</h4><p class="text-gray-400 text-xs">First Shaka ruler in India</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-orange-300 font-bold text-xs sm:text-sm"><i class="fas fa-calendar mr-2"></i>Azes</h4><p class="text-gray-400 text-xs">Associated Era: Vikram Samvat (58 BCE)</p></div>
+</div>
+
+<div>
+<input type="checkbox" id="shaka-branches" class="faq-checkbox">
+<label for="shaka-branches" class="faq-toggle flex items-center justify-between p-3 sm:p-4 rounded-xl bg-white/5 border border-white/5 hover:border-orange-500/30 transition-all">
+<div class="flex items-center gap-3"><div class="bud-icon bud-icon-orange"><i class="fas fa-code-branch"></i></div><div><h3 class="text-white font-bold text-sm sm:text-base">🗺️ Five Shaka Branches</h3></div></div>
+<i class="fas fa-chevron-down text-gray-500 transition-transform duration-300"></i>
+</label>
+<div class="faq-content"><div class="bg-white/[0.03] rounded-xl p-4">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-orange-300 font-bold text-xs">Afghanistan</span><p class="text-gray-400 text-xs">Vonones, Spalirises</p></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-orange-300 font-bold text-xs">Punjab</span><p class="text-gray-400 text-xs">Maues</p></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-orange-300 font-bold text-xs">Mathura</span><p class="text-gray-400 text-xs">Azilises</p></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-orange-300 font-bold text-xs">Western India</span><p class="text-gray-400 text-xs">Rudradaman I</p></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-orange-300 font-bold text-xs">Deccan</span><p class="text-gray-400 text-xs">Shaka branch</p></div>
+</div>
+</div></div>
+</div>
+
+<div class="mt-3">
+<input type="checkbox" id="rudradaman" class="faq-checkbox">
+<label for="rudradaman" class="faq-toggle flex items-center justify-between p-3 sm:p-4 rounded-xl bg-white/5 border border-white/5 hover:border-orange-500/30 transition-all">
+<div class="flex items-center gap-3"><div class="bud-icon bud-icon-orange"><i class="fas fa-crown"></i></div><div><h3 class="text-white font-bold text-sm sm:text-base">👑 Rudradaman I (130–152 CE) — Greatest Shaka Ruler</h3></div></div>
+<i class="fas fa-chevron-down text-gray-500 transition-transform duration-300"></i>
+</label>
+<div class="faq-content"><div class="bg-white/[0.03] rounded-xl p-4 space-y-2">
+<p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-orange-400 mr-2"></i>Empire: Sindh, Gujarat, Konkan, Malwa, Kathiawar</p>
+<p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-orange-400 mr-2"></i>Public Work: Repaired Sudarshan Lake</p>
+<p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-orange-400 mr-2"></i>Famous Inscription: <span class="text-yellow-300">Junagadh / Girnar Inscription</span></p>
+<p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-orange-400 mr-2"></i>Defeated Gautamiputra Satakarni twice</p>
+<p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-orange-400 mr-2"></i>Marriage alliance: Daughter married Vashishthiputra Pulumavi</p>
+</div></div>
+</div>
+</div>
+</section>
+
+<section id="parthians" class="mt-6">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-purple">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-purple"><i class="fas fa-crown"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-purple-400">🏛️</span> Scytho-Parthians / Shaka-Pahlavas</h2></div>
+
+<div class="bg-white/5 rounded-xl p-4 border border-white/5">
+<h4 class="text-purple-300 font-bold text-xs sm:text-sm"><i class="fas fa-crown mr-2"></i>Gondophernes</h4>
+<p class="text-gray-400 text-xs">Famous ruler. <span class="text-yellow-300">St. Thomas</span> came to India during his reign.</p>
+</div>
+</div>
+</section>
+
+<section id="kushanas" class="mt-6">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-yellow">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-yellow"><i class="fas fa-crown"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-yellow-400">🏛️</span> Kushanas</h2></div>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-4">
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-yellow-300 font-bold text-xs sm:text-sm"><i class="fas fa-tag mr-2"></i>Other Name</h4><p class="text-gray-400 text-xs">Yueh-Chi / Yuezhi</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-yellow-300 font-bold text-xs sm:text-sm"><i class="fas fa-globe mr-2"></i>Empire Extent</h4><p class="text-gray-400 text-xs">Oxus River to Ganga River, Khorasan to Varanasi</p></div>
+</div>
+
+<div>
+<input type="checkbox" id="kushana-rulers" class="faq-checkbox">
+<label for="kushana-rulers" class="faq-toggle flex items-center justify-between p-3 sm:p-4 rounded-xl bg-white/5 border border-white/5 hover:border-yellow-500/30 transition-all">
+<div class="flex items-center gap-3"><div class="bud-icon bud-icon-yellow"><i class="fas fa-list"></i></div><div><h3 class="text-white font-bold text-sm sm:text-base">👑 Kushana Rulers</h3></div></div>
+<i class="fas fa-chevron-down text-gray-500 transition-transform duration-300"></i>
+</label>
+<div class="faq-content"><div class="bg-white/[0.03] rounded-xl p-4 space-y-3">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-yellow-300 font-bold text-xs">Kujula Kadphises (15–64 CE)</span><p class="text-gray-400 text-xs">Founder of Unified Kushana Empire. Issued copper coins. Imitated Roman aurei. Titles: Dharmathida, Sachadharmathida.</p></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-yellow-300 font-bold text-xs">Vima Kadphises (64–78 CE)</span><p class="text-gray-400 text-xs">Conquered Gandhara &amp; Mathura. Issued large number of gold coins. Devotee of Shiva. Title: Mahishvara.</p></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5 sm:col-span-2"><span class="text-yellow-300 font-bold text-xs">Kanishka (78–101 CE) — Greatest Kushana Ruler</span><p class="text-gray-400 text-xs">Empire: Central Asia, Afghanistan, NW India, Ganga valley, Malwa. Title: Devputra. Capitals: Purushapura &amp; Mathura. Shaka Era started: 78 CE. Fourth Buddhist Council at Kundalavana. Presidents: Vasumitra &amp; Ashvaghosha. Controlled Silk Route.</p></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-yellow-300 font-bold text-xs">Successors</span><p class="text-gray-400 text-xs">Vasishka, Huvishka, Kanishka II, Vasudeva I. Vasudeva I showed Kushanas became Indianised.</p></div>
+</div>
+</div></div>
+</div>
+
+<div class="mt-3">
+<input type="checkbox" id="kushana-culture" class="faq-checkbox">
+<label for="kushana-culture" class="faq-toggle flex items-center justify-between p-3 sm:p-4 rounded-xl bg-white/5 border border-white/5 hover:border-yellow-500/30 transition-all">
+<div class="flex items-center gap-3"><div class="bud-icon bud-icon-yellow"><i class="fas fa-palette"></i></div><div><h3 class="text-white font-bold text-sm sm:text-base">🎨 Kushana Patronage &amp; Art</h3></div></div>
+<i class="fas fa-chevron-down text-gray-500 transition-transform duration-300"></i>
+</label>
+<div class="faq-content"><div class="bg-white/[0.03] rounded-xl p-4 space-y-3">
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-yellow-300 font-bold text-xs">Religious Tolerance</span><p class="text-gray-400 text-xs">Coins showed Buddha, Shiva, Greek gods, Persian gods</p></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-yellow-300 font-bold text-xs">Art Patronage</span><p class="text-gray-400 text-xs">Gandhara School, Mathura School. Chinese conflict: Defeated by Pan Chao.</p></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-yellow-300 font-bold text-xs">Three Art Schools</span><p class="text-gray-400 text-xs">Gandhara (Graeco-Roman influence, curly-haired Buddha), Mathura (Brahmanical deity sculptures: Vishnu, Kartikeya, Kubera), Amaravati</p></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-yellow-300 font-bold text-xs">Literature</span><p class="text-gray-400 text-xs">Junagadh Inscription: earliest Kavya style Sanskrit inscription (Rudradaman I). Ashvaghosha patronised. Texts: Mahavastu, Divyavadana.</p></div>
+</div></div>
+</div>
+</div>
+</section>
+
+<section id="impact" class="mt-6">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-rose">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-rose"><i class="fas fa-globe"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-rose-400">🌍</span> Impact of Central Asian Contacts</h2></div>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-rose-300 font-bold text-xs sm:text-sm"><i class="fas fa-archway mr-2"></i>Pottery &amp; Architecture</h4><p class="text-gray-400 text-xs">Burnt bricks introduced. Red pottery popularised.</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-rose-300 font-bold text-xs sm:text-sm"><i class="fas fa-ship mr-2"></i>Trade</h4><p class="text-gray-400 text-xs">Gold imported from Altai mountains.</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-rose-300 font-bold text-xs sm:text-sm"><i class="fas fa-coins mr-2"></i>Coins</h4><p class="text-gray-400 text-xs">Kushanas first to issue gold coins on large scale.</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-rose-300 font-bold text-xs sm:text-sm"><i class="fas fa-shield-halved mr-2"></i>Military</h4><p class="text-gray-400 text-xs">Better cavalry system. Use of helmets, caps, boots.</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-rose-300 font-bold text-xs sm:text-sm"><i class="fas fa-landmark mr-2"></i>Administration</h4><p class="text-gray-400 text-xs">Indo-Greeks: Military governorship. Kushanas: Satrap system.</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-rose-300 font-bold text-xs sm:text-sm"><i class="fas fa-star mr-2"></i>Science &amp; Technology</h4><p class="text-gray-400 text-xs">Greek influence on astronomy &amp; astrology. Term: Horashastra from Horoscope.</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-rose-300 font-bold text-xs sm:text-sm"><i class="fas fa-dharmachakra mr-2"></i>Impact on Buddhism</h4><p class="text-gray-400 text-xs">Mahayana Buddhism expanded. Monasteries accepted gold &amp; silver donations.</p></div>
+</div>
+</div>
+</section>
+
+<div class="divider-grad my-6 sm:my-8"></div>
+
+<section id="oneliners">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-yellow border-2 border-yellow-500/20">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-yellow"><i class="fas fa-star"></i></div><h2 class="text-xl sm:text-2xl font-bold"><span class="gradient-text">🎯 Super Important BPSC One-Liners</span></h2></div>
+<p class="text-gray-400 text-xs sm:text-sm mb-4"><i class="fas fa-exclamation-triangle text-yellow-400 mr-2"></i>Most frequently asked in BPSC Prelims &amp; Mains</p>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2 sm:gap-3">
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Ship motif on Satavahana coins</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Yajna Sri Satakarni</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Gatha Saptasati written by</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Hala</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Official language of Satavahanas</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Prakrit</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Script of Satavahanas</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Brahmi</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Greatest Indo-Greek ruler</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Menander / Milinda</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Milindapanho related to</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Menander &amp; Nagasena</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Greatest Shaka ruler</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Rudradaman I</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Junagadh inscription related to</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Rudradaman I</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">St. Thomas came during</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Gondophernes reign</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Founder of Kushana Empire</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Kujula Kadphises</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Greatest Kushana ruler</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Kanishka</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Shaka era started in</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> 78 CE</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Fourth Buddhist Council held by</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Kanishka</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Kushana capitals</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Purushapura &amp; Mathura</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Kushanas controlled</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Silk Route</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Three art schools</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Gandhara, Mathura, Amaravati</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Gandhara art influenced by</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Graeco-Roman style</span></div>
+</div>
+</div>
+</section>
+
+<div class="divider-grad my-6 sm:my-8"></div>
+
+<footer class="text-center py-6 text-gray-500 text-xs sm:text-sm">
+<i class="fas fa-globe text-rose-400 mr-2"></i>BPSC Ancient Indian History — Post-Mauryan Period: Part 2
+<p class="mt-1 text-gray-600">📚 All content preserved from original notes. Interactive UI powered by Tailwind CSS &amp; Font Awesome.</p>
+</footer>
+</div>
+
+<script>
+window.onscroll=function(){var e=document.documentElement.scrollTop||document.body.scrollTop,t=document.documentElement.scrollHeight-document.documentElement.clientHeight;document.getElementById("progressBar").style.width=e/t*100+"%";document.getElementById("scrollTopBtn").classList.toggle("visible",e>300)};
+document.querySelectorAll('.faq-checkbox').forEach(function(e){e.addEventListener('change',function(){if(this.checked){document.querySelectorAll('.faq-checkbox').forEach(function(e){if(e!==this)e.checked=false},this)}})});
+</script>
+</body>
+</html>

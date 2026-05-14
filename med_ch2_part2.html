@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Turkish Invasion — Part 2 | BPSC Medieval History</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+*{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;background:#0a0a0f;background-image:radial-gradient(ellipse at 20% 50%,rgba(72,0,255,0.05) 0%,transparent 50%),radial-gradient(ellipse at 80% 50%,rgba(255,0,128,0.05) 0%,transparent 50%);min-height:100vh}
+.gradient-text{background:linear-gradient(135deg,#f093fb,#f5576c,#4facfe,#00f2fe,#43e97b);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;background-size:300% 300%;animation:gradientShift 4s ease infinite}
+@keyframes gradientShift{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+.glow-card{background:linear-gradient(145deg,rgba(255,255,255,0.05),rgba(255,255,255,0.02));backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,0.06);transition:all .4s cubic-bezier(.175,.885,.32,1.275)}
+.glow-card:hover{transform:translateY(-4px);border-color:rgba(255,255,255,0.15);box-shadow:0 20px 60px -12px rgba(0,0,0,0.5)}
+.accent-pink{border-left:3px solid #f5576c}.accent-blue{border-left:3px solid #4facfe}.accent-green{border-left:3px solid #43e97b}.accent-purple{border-left:3px solid #a855f7}.accent-orange{border-left:3px solid #fb923c}.accent-cyan{border-left:3px solid #22d3ee}.accent-yellow{border-left:3px solid #fbbf24}.accent-rose{border-left:3px solid #f43f5e}.accent-indigo{border-left:3px solid #6366f1}.accent-emerald{border-left:3px solid #34d399}
+.bud-icon{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:10px;font-size:16px}
+.bud-icon-pink{background:rgba(245,87,108,0.15);color:#f5576c}.bud-icon-blue{background:rgba(79,172,254,0.15);color:#4facfe}.bud-icon-green{background:rgba(67,233,123,0.15);color:#43e97b}.bud-icon-purple{background:rgba(168,85,247,0.15);color:#a855f7}.bud-icon-orange{background:rgba(251,146,60,0.15);color:#fb923c}.bud-icon-cyan{background:rgba(34,211,238,0.15);color:#22d3ee}.bud-icon-yellow{background:rgba(251,191,36,0.15);color:#fbbf24}.bud-icon-rose{background:rgba(244,63,94,0.15);color:#f43f5e}.bud-icon-indigo{background:rgba(99,102,241,0.15);color:#6366f1}.bud-icon-emerald{background:rgba(52,211,153,0.15);color:#34d399}
+.chip{display:inline-block;padding:.2rem .7rem;border-radius:999px;font-size:.7rem;font-weight:600;letter-spacing:.02em}
+.chip-pink{background:rgba(245,87,108,0.15);color:#f5576c;border:1px solid rgba(245,87,108,0.25)}
+.chip-blue{background:rgba(79,172,254,0.15);color:#4facfe;border:1px solid rgba(79,172,254,0.25)}
+.chip-green{background:rgba(67,233,123,0.15);color:#43e97b;border:1px solid rgba(67,233,123,0.25)}
+.chip-purple{background:rgba(168,85,247,0.15);color:#a855f7;border:1px solid rgba(168,85,247,0.25)}
+.chip-orange{background:rgba(251,146,60,0.15);color:#fb923c;border:1px solid rgba(251,146,60,0.25)}
+.chip-cyan{background:rgba(34,211,238,0.15);color:#22d3ee;border:1px solid rgba(34,211,238,0.25)}
+.chip-yellow{background:rgba(251,191,36,0.15);color:#fbbf24;border:1px solid rgba(251,191,36,0.25)}
+.chip-rose{background:rgba(244,63,94,0.15);color:#f43f5e;border:1px solid rgba(244,63,94,0.25)}
+.chip-emerald{background:rgba(52,211,153,0.15);color:#34d399;border:1px solid rgba(52,211,153,0.25)}
+.chip-indigo{background:rgba(99,102,241,0.15);color:#6366f1;border:1px solid rgba(99,102,241,0.25)}
+.divider-grad{height:2px;background:linear-gradient(90deg,transparent,rgba(255,255,255,0.1),transparent)}
+.prog-bar{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,#f5576c,#4facfe,#43e97b,#a855f7,#fbbf24);background-size:200% 100%;animation:shimmer 2s linear infinite;z-index:9999;transition:width .3s ease}
+@keyframes shimmer{0%{background-position:0% 0%}100%{background-position:200% 0%}}
+.toc-link{color:rgba(255,255,255,0.6);transition:all .3s ease;font-size:.85rem;padding:.3rem .75rem;border-radius:6px;display:block}
+.toc-link:hover{color:#fff;background:rgba(255,255,255,0.05);text-decoration:none}
+.scroll-top{position:fixed;bottom:2rem;right:2rem;width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,#f5576c,#4facfe);color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.2rem;box-shadow:0 8px 32px rgba(245,87,108,0.3);transition:all .4s ease;opacity:0;transform:translateY(20px);pointer-events:none;z-index:9999}
+.scroll-top.visible{opacity:1;transform:translateY(0);pointer-events:auto}
+.scroll-top:hover{transform:translateY(-4px);box-shadow:0 12px 40px rgba(245,87,108,0.5)}
+</style>
+</head>
+<body>
+
+<div id="progress-bar" class="prog-bar" style="width:0%"></div>
+
+<div class="max-w-5xl mx-auto px-4 py-8">
+  <div class="text-center mb-12">
+    <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10 text-xs text-white/50 mb-4">
+      <i class="fa-regular fa-bookmark text-orange-400"></i> Medieval Indian History — Chapter 2
+    </div>
+    <h1 class="text-4xl md:text-5xl font-black gradient-text leading-tight mb-3">
+      <i class="fa-solid fa-crossed-swords mr-3" style="-webkit-text-fill-color:initial;background:linear-gradient(135deg,#f093fb,#f5576c);-webkit-background-clip:text;background-clip:text"></i>
+      Turkish Invasion of India
+    </h1>
+    <p class="text-white/40 text-sm md:text-base max-w-xl mx-auto">
+      <i class="fa-regular fa-circle-info mr-1"></i> Mohammad Ghori &middot; Battles of Tarain &middot; Part 2
+    </p>
+  </div>
+
+  <div class="divider-grad my-8"></div>
+
+  <details class="bg-white/[0.03] rounded-2xl border border-white/10 mb-4 overflow-hidden group">
+    <summary class="flex items-center gap-3 p-5 cursor-pointer hover:bg-white/[0.02] transition-colors list-none marker:hidden">
+      <div class="bud-icon bud-icon-orange"><i class="fa-solid fa-list"></i></div>
+      <div class="flex-1"><span class="text-white font-semibold text-lg">Contents</span></div>
+      <i class="fa-solid fa-chevron-down text-white/30 group-open:rotate-180 transition-transform duration-300"></i>
+    </summary>
+    <div class="px-5 pb-5 grid grid-cols-1 md:grid-cols-2 gap-1">
+      <a href="#ghori" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-red-400"></i>Mohammad Ghori (1175-1206)</a>
+      <a href="#ghori-raids" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-blue-400"></i>Raids of Muhammad Ghori</a>
+      <a href="#tarain" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-green-400"></i>Battle of Tarain (1191 & 1192)</a>
+      <a href="#chandawar" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-purple-400"></i>Battle of Chandawar (1194)</a>
+      <a href="#factors" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-cyan-400"></i>Factors for Turkish Success</a>
+    </div>
+  </details>
+
+  <section id="ghori">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-red mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-pink"><i class="fa-solid fa-crown"></i></div>
+        <h2 class="text-2xl font-bold text-white">Mohammad Ghori (1175-1206)</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-star mr-2 text-red-400"></i> Many historians assert the actual founder of the Islamic Empire in India was <span class="chip chip-rose">Shahabuddin Muhammad</span>, popularly called Muhammad Ghori.</p>
+        <p><i class="fa-solid fa-crown mr-2 text-yellow-400"></i> He was the King of the Ghurid empire along with his brother <span class="chip chip-blue">Ghiyath-ud-din</span> (1173-1202).</p>
+        <p><i class="fa-regular fa-calendar mr-2 text-red-400"></i> In 1173, Muhammad Ghori ascended the throne at Ghazni while his brother ruled at Ghur.</p>
+        <p><i class="fa-solid fa-bullseye mr-2 text-red-400"></i> He was aware of India's political, religious, social, and military weaknesses and the <span class="chip chip-yellow">enormous wealth</span> India had. He also wanted to spread Islam in India.</p>
+        <p><i class="fa-solid fa-circle-info mr-2 text-blue-400"></i> He made <span class="chip chip-purple">seven invasions</span> against India.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="ghori-raids">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-blue mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-blue"><i class="fa-solid fa-map-location"></i></div>
+        <h2 class="text-2xl font-bold text-white">Raids of Muhammad Ghori</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <div class="grid grid-cols-1 gap-3">
+          <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+            <span class="chip chip-blue">Conquest of Multan & Upper Sindh (1175-1178)</span>
+            <p class="mt-1 text-sm text-white/70">First expedition against Multan - successful. Captured Uchch from Bhatti Rajputs and established a fort.</p>
+          </div>
+          <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+            <span class="chip chip-green">Conquest of Gujarat (1178)</span>
+            <p class="mt-1 text-sm text-white/70"><span class="chip chip-rose">Defeated</span> by Chalukya ruler Solanki Bhima II at the <span class="chip chip-purple">Battle of Kayadara</span> (near Mount Abu). Realised the need for a base in Punjab before further conquest.</p>
+          </div>
+        </div>
+        <p class="mt-3"><i class="fa-solid fa-flag mr-2 text-red-400"></i> In 1206, Ghori was killed near the Dhamyak district of Jhelum (now in Pakistan). The reign passed to <span class="chip chip-cyan">Qutb-ud-din Aibak</span>, who laid the foundation of the Slave Dynasty.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="tarain">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-green mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-green"><i class="fa-solid fa-crossed-swords"></i></div>
+        <h2 class="text-2xl font-bold text-white">Battle of Tarain (1191 & 1192)</h2>
+      </div>
+      <div class="space-y-4 text-white/80 leading-relaxed text-sm md:text-base">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div class="bg-white/[0.03] rounded-xl p-5 border border-white/5">
+            <div class="flex items-center gap-2 mb-3"><span class="chip chip-green">First Battle of Tarain (1191)</span></div>
+            <ul class="space-y-1 text-sm text-white/70 list-none pl-0">
+              <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i>Hindu rulers of north India formed an alliance under <span class="chip chip-rose">Prithviraj Chauhan</span></li>
+              <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i>Prithviraj <span class="chip chip-green">defeated</span> Muhammad Ghori</li>
+              <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i>Ghori was captured but later released</li>
+              <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i>Demonstrated Rajput military superiority initially</li>
+            </ul>
+          </div>
+          <div class="bg-white/[0.03] rounded-xl p-5 border border-white/5">
+            <div class="flex items-center gap-2 mb-3"><span class="chip chip-rose">Second Battle of Tarain (1192)</span></div>
+            <ul class="space-y-1 text-sm text-white/70 list-none pl-0">
+              <li><i class="fa-solid fa-circle mr-2 text-red-400" style="font-size:8px"></i>Muhammad Ghori decisively <span class="chip chip-rose">defeated</span> Prithviraj Chauhan</li>
+              <li><i class="fa-solid fa-circle mr-2 text-red-400" style="font-size:8px"></i>Prithviraj was captured and executed</li>
+              <li><i class="fa-solid fa-circle mr-2 text-red-400" style="font-size:8px"></i>A major disaster for the Rajputs</li>
+              <li><i class="fa-solid fa-circle mr-2 text-red-400" style="font-size:8px"></i>First Muslim realm firmly established in India at Ajmer</li>
+            </ul>
+          </div>
+        </div>
+        <p><i class="fa-solid fa-flag mr-2 text-yellow-400"></i> Ghori returned to Ghazni, leaving <span class="chip chip-purple">Qutb-ud-din Aibak</span> to make further conquests in India.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="chandawar">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-purple mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-purple"><i class="fa-solid fa-crossed-swords"></i></div>
+        <h2 class="text-2xl font-bold text-white">Battle of Chandawar (1194)</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-calendar mr-2 text-purple-400"></i> In 1193, Aibak arranged for another attack by Muhammad Ghori against <span class="chip chip-rose">Jayachandra Rathor</span> of Kannauj (Gahadavala dynasty).</p>
+        <p><i class="fa-solid fa-crossed-swords mr-2 text-red-400"></i> Muhammad Ghori routed Jayachandra's forces in the <span class="chip chip-green">Battle of Chandawar</span>.</p>
+        <p><i class="fa-solid fa-flag mr-2 text-yellow-400"></i> This led to the extension of the Turkish domain into the <span class="chip chip-cyan">Gangetic doab</span>, providing a strong economic base.</p>
+        <p><i class="fa-regular fa-star mr-2 text-purple-400"></i> The Battles of Tarain and Chandawar led to the <span class="chip chip-orange">establishment of Turkish rule in India</span>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="factors">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-cyan mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-cyan"><i class="fa-solid fa-list-check"></i></div>
+        <h2 class="text-2xl font-bold text-white">Factors Responsible for Success of Turks</h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-2">
+        <div class="bg-white/[0.03] rounded-xl p-5 border border-white/5">
+          <div class="flex items-center gap-2 mb-2"><i class="fa-solid fa-landmark text-blue-400"></i><h3 class="font-semibold text-white text-sm">Politico-Administrative</h3></div>
+          <ul class="space-y-1 text-sm text-white/70 list-none pl-0">
+            <li><i class="fa-solid fa-circle mr-2 text-blue-400" style="font-size:8px"></i>North India had no central authority</li>
+            <li><i class="fa-solid fa-circle mr-2 text-blue-400" style="font-size:8px"></i>Small number of Rajput states existed, no strong challenges</li>
+            <li><i class="fa-solid fa-circle mr-2 text-blue-400" style="font-size:8px"></i>No strategic consciousness among Rajputs</li>
+            <li><i class="fa-solid fa-circle mr-2 text-blue-400" style="font-size:8px"></i>Mutual enmity among Indian rulers</li>
+          </ul>
+        </div>
+        <div class="bg-white/[0.03] rounded-xl p-5 border border-white/5">
+          <div class="flex items-center gap-2 mb-2"><i class="fa-solid fa-shield-halved text-red-400"></i><h3 class="font-semibold text-white text-sm">Military</h3></div>
+          <ul class="space-y-1 text-sm text-white/70 list-none pl-0">
+            <li><i class="fa-solid fa-circle mr-2 text-red-400" style="font-size:8px"></i>Turkish army was cohesive with a central standing army</li>
+            <li><i class="fa-solid fa-circle mr-2 text-red-400" style="font-size:8px"></i>New war strategies and swift cavalry forces</li>
+            <li><i class="fa-solid fa-circle mr-2 text-red-400" style="font-size:8px"></i>Superior weapons — bow called <span class="chip chip-cyan">navaks</span></li>
+            <li><i class="fa-solid fa-circle mr-2 text-red-400" style="font-size:8px"></i>Iron stirrups & iron horseshoes (Naal)</li>
+            <li><i class="fa-solid fa-circle mr-2 text-red-400" style="font-size:8px"></i>Rajputs relied on elephants which could be terrified</li>
+          </ul>
+        </div>
+        <div class="bg-white/[0.03] rounded-xl p-5 border border-white/5">
+          <div class="flex items-center gap-2 mb-2"><i class="fa-solid fa-coins text-green-400"></i><h3 class="font-semibold text-white text-sm">Economic</h3></div>
+          <ul class="space-y-1 text-sm text-white/70 list-none pl-0">
+            <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i>Agriculture dominated; arts, crafts and trade not significant</li>
+            <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i>Limited resources meant kings couldn't maintain powerful standing army</li>
+          </ul>
+        </div>
+        <div class="bg-white/[0.03] rounded-xl p-5 border border-white/5">
+          <div class="flex items-center gap-2 mb-2"><i class="fa-solid fa-mosque text-orange-400"></i><h3 class="font-semibold text-white text-sm">Role of Religion</h3></div>
+          <ul class="space-y-1 text-sm text-white/70 list-none pl-0">
+            <li><i class="fa-solid fa-circle mr-2 text-orange-400" style="font-size:8px"></i>Jihad motivated Turkish soldiers</li>
+            <li><i class="fa-solid fa-circle mr-2 text-orange-400" style="font-size:8px"></i>Islamic identity boosted unity among Turks</li>
+            <li><i class="fa-solid fa-circle mr-2 text-orange-400" style="font-size:8px"></i>Such religious zeal was missing among Rajputs</li>
+          </ul>
+        </div>
+      </div>
+      <div class="mt-4 bg-white/[0.03] rounded-xl p-4 border border-white/5">
+        <p class="text-sm text-white/70"><i class="fa-solid fa-book mr-2 text-yellow-400"></i> <span class="chip chip-rose">Taaj-ul-Masir</span> by Hasan Nizami talks about how Aibak settled in Delhi and became its founder. Delhi was occupied in 1193. Magadha was conquered by <span class="chip chip-cyan">Bakhtiyar Khilji</span>.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider-grad my-8"></div>
+  <div class="text-center text-white/20 text-xs py-6">
+    <i class="fa-regular fa-copyright mr-1"></i> BPSC Medieval Indian History — <a href="med_ch2_part1.html" class="text-white/30 hover:text-white/60 transition">← Part 1</a> &middot; <a href="med_ch3_part1.html" class="text-white/30 hover:text-white/60 transition">Continue to Chapter 3 →</a>
+  </div>
+</div>
+
+<a id="scrollTopBtn" class="scroll-top" href="#" onclick="window.scrollTo({top:0,behavior:'smooth'});return false">
+  <i class="fa-solid fa-arrow-up"></i>
+</a>
+
+<script>
+window.addEventListener('scroll',function(){
+  var h = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+  var p = (window.scrollY / h) * 100;
+  document.getElementById('progress-bar').style.width = p + '%';
+  document.getElementById('scrollTopBtn').classList.toggle('visible', window.scrollY > 400);
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gupta Empire — Part 2 | BPSC</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+*{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;background:#0a0a0f;background-image:radial-gradient(ellipse at 20% 50%,rgba(72,0,255,0.05) 0%,transparent 50%),radial-gradient(ellipse at 80% 50%,rgba(255,0,128,0.05) 0%,transparent 50%);min-height:100vh}
+.gradient-text{background:linear-gradient(135deg,#f093fb,#f5576c,#4facfe,#00f2fe,#43e97b);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;background-size:300% 300%;animation:gradientShift 4s ease infinite}
+@keyframes gradientShift{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+.glow-card{background:linear-gradient(145deg,rgba(255,255,255,0.05),rgba(255,255,255,0.02));backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,0.06);transition:all .4s cubic-bezier(.175,.885,.32,1.275)}
+.glow-card:hover{transform:translateY(-4px);border-color:rgba(255,255,255,0.15);box-shadow:0 20px 60px -12px rgba(0,0,0,0.5)}
+.accent-pink{border-left:3px solid #f5576c}.accent-blue{border-left:3px solid #4facfe}.accent-green{border-left:3px solid #43e97b}.accent-purple{border-left:3px solid #a855f7}.accent-orange{border-left:3px solid #fb923c}.accent-cyan{border-left:3px solid #22d3ee}.accent-yellow{border-left:3px solid #fbbf24}.accent-rose{border-left:3px solid #f43f5e}.accent-indigo{border-left:3px solid #6366f1}.accent-emerald{border-left:3px solid #34d399}
+.bud-icon{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:10px;font-size:16px}
+.bud-icon-pink{background:rgba(245,87,108,0.15);color:#f5576c}.bud-icon-blue{background:rgba(79,172,254,0.15);color:#4facfe}.bud-icon-green{background:rgba(67,233,123,0.15);color:#43e97b}.bud-icon-purple{background:rgba(168,85,247,0.15);color:#a855f7}.bud-icon-orange{background:rgba(251,146,60,0.15);color:#fb923c}.bud-icon-cyan{background:rgba(34,211,238,0.15);color:#22d3ee}.bud-icon-yellow{background:rgba(251,191,36,0.15);color:#fbbf24}.bud-icon-rose{background:rgba(244,63,94,0.15);color:#f43f5e}.bud-icon-indigo{background:rgba(99,102,241,0.15);color:#6366f1}.bud-icon-emerald{background:rgba(52,211,153,0.15);color:#34d399}
+.faq-checkbox{display:none}
+.faq-content{max-height:0;overflow:hidden;transition:max-height .5s ease,opacity .4s ease;opacity:0}
+.faq-checkbox:checked~.faq-content{max-height:5000px;opacity:1}
+.faq-checkbox:checked~.faq-toggle .fa-chevron-down{transform:rotate(180deg)}
+.faq-toggle{cursor:pointer;user-select:none}
+.faq-toggle .fa-chevron-down{transition:transform .4s ease}
+.chip{display:inline-block;padding:.2rem .7rem;border-radius:999px;font-size:.7rem;font-weight:600;letter-spacing:.02em}
+.chip-pink{background:rgba(245,87,108,0.15);color:#f5576c;border:1px solid rgba(245,87,108,0.25)}
+.chip-blue{background:rgba(79,172,254,0.15);color:#4facfe;border:1px solid rgba(79,172,254,0.25)}
+.chip-green{background:rgba(67,233,123,0.15);color:#43e97b;border:1px solid rgba(67,233,123,0.25)}
+.chip-purple{background:rgba(168,85,247,0.15);color:#a855f7;border:1px solid rgba(168,85,247,0.25)}
+.chip-orange{background:rgba(251,146,60,0.15);color:#fb923c;border:1px solid rgba(251,146,60,0.25)}
+.chip-cyan{background:rgba(34,211,238,0.15);color:#22d3ee;border:1px solid rgba(34,211,238,0.25)}
+.chip-yellow{background:rgba(251,191,36,0.15);color:#fbbf24;border:1px solid rgba(251,191,36,0.25)}
+.chip-rose{background:rgba(244,63,94,0.15);color:#f43f5e;border:1px solid rgba(244,63,94,0.25)}
+.chip-emerald{background:rgba(52,211,153,0.15);color:#34d399;border:1px solid rgba(52,211,153,0.25)}
+.divider-grad{height:2px;background:linear-gradient(90deg,transparent,rgba(255,255,255,0.1),transparent)}
+.prog-bar{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,#f5576c,#4facfe,#43e97b,#a855f7,#fbbf24);background-size:200% 100%;animation:shimmer 2s linear infinite;z-index:9999;transition:width .3s ease}
+@keyframes shimmer{0%{background-position:0% 0%}100%{background-position:200% 0%}}
+.toc-link{color:rgba(255,255,255,0.6);transition:all .3s ease;font-size:.85rem;padding:.3rem .75rem;border-radius:6px}
+.toc-link:hover{color:#fff;background:rgba(255,255,255,0.05)}
+::-webkit-scrollbar{width:6px}::-webkit-scrollbar-track{background:#0a0a0f}::-webkit-scrollbar-thumb{background:rgba(255,255,255,0.1);border-radius:3px}
+.floating-btn{position:fixed;bottom:24px;right:24px;width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,#667eea,#764ba2);color:white;display:flex;align-items:center;justify-content:center;font-size:18px;box-shadow:0 8px 32px rgba(102,126,234,0.4);z-index:999;transition:all .3s ease;opacity:0;transform:translateY(20px);pointer-events:none}
+.floating-btn.visible{opacity:1;transform:translateY(0);pointer-events:auto}
+.floating-btn:hover{transform:translateY(-4px);box-shadow:0 12px 40px rgba(102,126,234,0.6)}
+</style>
+</head>
+<body>
+<div id="progressBar" class="prog-bar" style="width:0%"></div>
+<button id="scrollTopBtn" class="floating-btn" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Scroll to top"><i class="fas fa-arrow-up"></i></button>
+<div class="max-w-4xl mx-auto px-4 sm:px-6 py-6 sm:py-10 relative">
+
+<div class="text-center mb-8 sm:mb-12 pt-4 sm:pt-8">
+<div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs text-gray-400 mb-4 sm:mb-6"><i class="fas fa-feather text-cyan-400"></i><span>BPSC Ancient Indian History</span></div>
+<h1 class="text-3xl sm:text-5xl md:text-6xl font-black leading-tight mb-4"><span class="gradient-text">Gupta Empire<br class="sm:hidden"> — Part 2</span></h1>
+<p class="text-gray-400 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed"><i class="fas fa-quote-left text-cyan-400/60 mr-2"></i>Painting, literature, mathematics, astronomy, medicine &amp; Vakataka dynasty<i class="fas fa-quote-right text-cyan-400/60 ml-2"></i></p>
+<div class="flex flex-wrap justify-center gap-3 mt-5 text-xs">
+<span class="chip chip-cyan"><i class="fas fa-palette mr-1"></i> Ajanta Paintings</span>
+<span class="chip chip-purple"><i class="fas fa-feather mr-1"></i> Kalidasa</span>
+<span class="chip chip-blue"><i class="fas fa-calculator mr-1"></i> Aryabhata</span>
+<span class="chip chip-green"><i class="fas fa-stethoscope mr-1"></i> Charaka</span>
+</div>
+</div>
+
+<div class="mb-8">
+<div class="glow-card rounded-2xl p-4 sm:p-6 accent-indigo">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-indigo"><i class="fas fa-list"></i></div><h2 class="text-lg sm:text-xl font-bold text-white"><i class="fas fa-bars mr-2 text-indigo-400"></i>Table of Contents</h2></div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5 text-sm">
+<a href="#painting" class="toc-link"><i class="fas fa-palette w-5 text-pink-400"></i> Gupta Painting &amp; Art</a>
+<a href="#literature" class="toc-link"><i class="fas fa-feather w-5 text-purple-400"></i> Gupta Literature</a>
+<a href="#math" class="toc-link"><i class="fas fa-calculator w-5 text-blue-400"></i> Mathematics</a>
+<a href="#astronomy" class="toc-link"><i class="fas fa-star w-5 text-yellow-400"></i> Astronomy</a>
+<a href="#medicine" class="toc-link"><i class="fas fa-stethoscope w-5 text-green-400"></i> Medicine</a>
+<a href="#vakataka" class="toc-link"><i class="fas fa-crown w-5 text-amber-400"></i> Vakataka Dynasty</a>
+<a href="#oneliners" class="toc-link"><i class="fas fa-star w-5 text-yellow-400"></i> BPSC One-Liners</a>
+</div>
+</div>
+</div>
+
+<section id="painting">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-pink">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-pink"><i class="fas fa-palette"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-pink-400">🎨</span> Gupta Painting &amp; Art</h2></div>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-4">
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-pink-300 font-bold text-xs sm:text-sm"><i class="fas fa-star mr-2"></i>Features</h4><p class="text-gray-400 text-xs">Brilliance of colour, Rich expression, Delicate execution</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-pink-300 font-bold text-xs sm:text-sm"><i class="fas fa-map-pin mr-2"></i>Important Sites</h4><p class="text-gray-400 text-xs">Ajanta (Buddhist paintings), Bagh caves (paintings), Sittannavasal (temple paintings), Badami (cave paintings)</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-pink-300 font-bold text-xs sm:text-sm"><i class="fas fa-image mr-2"></i>Main Theme</h4><p class="text-gray-400 text-xs">Life of Buddha. Famous: "Dying Princess" (Ajanta caves)</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-pink-300 font-bold text-xs sm:text-sm"><i class="fas fa-hammer mr-2"></i>Metallurgical Skill</h4><p class="text-gray-400 text-xs"><span class="text-yellow-300">Iron Pillar</span> at Mehrauli, Delhi — Rust-resistant iron pillar</p></div>
+</div>
+</div>
+</section>
+
+<section id="literature" class="mt-6">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-purple">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-purple"><i class="fas fa-feather"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-purple-400">📚</span> Gupta Literature</h2></div>
+
+<div class="bg-white/5 rounded-xl p-3 mb-4 border border-white/5">
+<p class="text-gray-400 text-xs">Sanskrit literature flourished greatly. <span class="text-white">Harisena</span> — Great Sanskrit poet, wrote Prayag Prashasti.</p>
+</div>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-4">
+<div class="bg-white/5 rounded-xl p-4 border border-white/5 sm:col-span-2"><h4 class="text-purple-300 font-bold text-xs sm:text-sm"><i class="fas fa-crown mr-2"></i>Kalidasa — Greatest Sanskrit Poet &amp; Dramatist</h4><p class="text-gray-400 text-xs">Plays: <span class="text-yellow-300">Abhijnanasakuntalam</span>, Malavikagnimitram, Vikramorvashiyam. Mahakavyas: Raghuvamsa, Kumarasambhava. Lyric Poem: Meghaduta.</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-purple-300 font-bold text-xs sm:text-sm"><i class="fas fa-book mr-2"></i>Bharavi</h4><p class="text-gray-400 text-xs">Kiratarjuniyam</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-purple-300 font-bold text-xs sm:text-sm"><i class="fas fa-book mr-2"></i>Bhartihari</h4><p class="text-gray-400 text-xs">Nitishataka</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-purple-300 font-bold text-xs sm:text-sm"><i class="fas fa-book mr-2"></i>Sudraka</h4><p class="text-gray-400 text-xs">Mrichchhakatika</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-purple-300 font-bold text-xs sm:text-sm"><i class="fas fa-book mr-2"></i>Bhasa</h4><p class="text-gray-400 text-xs">Swapnavasavadatta</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-purple-300 font-bold text-xs sm:text-sm"><i class="fas fa-book mr-2"></i>Vishakhadatta</h4><p class="text-gray-400 text-xs">Mudrarakshasa</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-purple-300 font-bold text-xs sm:text-sm"><i class="fas fa-book mr-2"></i>Amarasimha</h4><p class="text-gray-400 text-xs">Amarakosha</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-purple-300 font-bold text-xs sm:text-sm"><i class="fas fa-book mr-2"></i>Vishnu Sharma</h4><p class="text-gray-400 text-xs">Panchatantra</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-purple-300 font-bold text-xs sm:text-sm"><i class="fas fa-book mr-2"></i>Dandin</h4><p class="text-gray-400 text-xs">Dashakumaracharita, Kavyadarsha</p></div>
+</div>
+
+<div>
+<input type="checkbox" id="smritis" class="faq-checkbox">
+<label for="smritis" class="faq-toggle flex items-center justify-between p-3 sm:p-4 rounded-xl bg-white/5 border border-white/5 hover:border-purple-500/30 transition-all">
+<div class="flex items-center gap-3"><div class="bud-icon bud-icon-purple"><i class="fas fa-scroll"></i></div><div><h3 class="text-white font-bold text-sm sm:text-base">📜 Smritis of Gupta Age</h3></div></div>
+<i class="fas fa-chevron-down text-gray-500 transition-transform duration-300"></i>
+</label>
+<div class="faq-content"><div class="bg-white/[0.03] rounded-xl p-4">
+<div class="grid grid-cols-2 sm:grid-cols-3 gap-2">
+<div class="bg-white/5 rounded-lg p-2 border border-white/5"><span class="text-purple-300 text-xs font-medium">Yajnavalkya Smriti</span></div>
+<div class="bg-white/5 rounded-lg p-2 border border-white/5"><span class="text-purple-300 text-xs font-medium">Narada Smriti</span></div>
+<div class="bg-white/5 rounded-lg p-2 border border-white/5"><span class="text-purple-300 text-xs font-medium">Katyayana Smriti</span></div>
+<div class="bg-white/5 rounded-lg p-2 border border-white/5"><span class="text-purple-300 text-xs font-medium">Brihaspati Smriti</span></div>
+<div class="bg-white/5 rounded-lg p-2 border border-white/5"><span class="text-purple-300 text-xs font-medium">Parashara Smriti</span></div>
+</div>
+</div></div>
+</div>
+
+<div class="mt-3">
+<input type="checkbox" id="philosophy" class="faq-checkbox">
+<label for="philosophy" class="faq-toggle flex items-center justify-between p-3 sm:p-4 rounded-xl bg-white/5 border border-white/5 hover:border-purple-500/30 transition-all">
+<div class="flex items-center gap-3"><div class="bud-icon bud-icon-purple"><i class="fas fa-brain"></i></div><div><h3 class="text-white font-bold text-sm sm:text-base">🧠 Philosophy</h3></div></div>
+<i class="fas fa-chevron-down text-gray-500 transition-transform duration-300"></i>
+</label>
+<div class="faq-content"><div class="bg-white/[0.03] rounded-xl p-4">
+<div class="overflow-x-auto"><table class="w-full text-xs sm:text-sm text-gray-300 border-collapse">
+<thead><tr class="border-b border-white/10"><th class="text-left py-2 pr-3 text-purple-300 font-medium">Philosopher</th><th class="text-left py-2 text-purple-300 font-medium">Work</th></tr></thead>
+<tbody>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Ishwar Krishna</td><td class="py-2 text-gray-400">Sankhyakarika</td></tr>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Vatsyayana</td><td class="py-2 text-gray-400">Nyaya Bhashya</td></tr>
+<tr><td class="py-2 pr-3 text-white">Prashastapada</td><td class="py-2 text-gray-400">Padartha Dharmasangraha</td></tr>
+</tbody></table></div>
+</div></div>
+</div>
+</div>
+</section>
+
+<section id="math" class="mt-6">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-blue">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-blue"><i class="fas fa-calculator"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-blue-400">🔢</span> Mathematics</h2></div>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-blue-300 font-bold text-xs sm:text-sm"><i class="fas fa-user mr-2"></i>Aryabhata</h4><p class="text-gray-400 text-xs">Work: <span class="text-yellow-300">Aryabhatiya</span>. Contributions: Decimal system, Value of π (pi), Area of triangle, Foundation of algebra, Trigonometry concepts.</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-blue-300 font-bold text-xs sm:text-sm"><i class="fas fa-user mr-2"></i>Brahmagupta</h4><p class="text-gray-400 text-xs">Applied algebra to astronomy. Work: <span class="text-yellow-300">Brahma Sphuta Siddhanta</span>.</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5 sm:col-span-2"><h4 class="text-blue-300 font-bold text-xs sm:text-sm"><i class="fas fa-star mr-2"></i>Three Major Contributions</h4><p class="text-gray-400 text-xs">Decimal system, Zero, Notational system. Decimal system known by 5th century CE. Important text: Surya Siddhanta.</p></div>
+</div>
+</div>
+</section>
+
+<section id="astronomy" class="mt-6">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-yellow">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-yellow"><i class="fas fa-star"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-yellow-400">🔭</span> Astronomy</h2></div>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-yellow-300 font-bold text-xs sm:text-sm"><i class="fas fa-sun mr-2"></i>Aryabhata's Discoveries</h4><p class="text-gray-400 text-xs">Cause of solar eclipse, Cause of lunar eclipse, Earth rotates around sun, Circumference of Earth calculated.</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-yellow-300 font-bold text-xs sm:text-sm"><i class="fas fa-book mr-2"></i>Varahamihira</h4><p class="text-gray-400 text-xs">Works: <span class="text-yellow-300">Brihat Samhita</span>, Panchasiddhantika. Romaka Siddhanta influenced by Greek astronomy.</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-yellow-300 font-bold text-xs sm:text-sm"><i class="fas fa-weight mr-2"></i>Law of Gravitation</h4><p class="text-gray-400 text-xs">Brahmagupta laid foundation.</p></div>
+</div>
+</div>
+</section>
+
+<section id="medicine" class="mt-6">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-green">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-green"><i class="fas fa-stethoscope"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-green-400">🩺</span> Medicine</h2></div>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-green-300 font-bold text-xs sm:text-sm"><i class="fas fa-user-md mr-2"></i>Sushruta</h4><p class="text-gray-400 text-xs">Work: <span class="text-yellow-300">Sushruta Samhita</span>. Surgery: Cataract operation, Stone disease treatment.</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-green-300 font-bold text-xs sm:text-sm"><i class="fas fa-user-md mr-2"></i>Charaka</h4><p class="text-gray-400 text-xs"><span class="text-yellow-300">Father of Indian Medicine</span></p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-green-300 font-bold text-xs sm:text-sm"><i class="fas fa-user-md mr-2"></i>Vagbhatta</h4><p class="text-gray-400 text-xs">Work: Ashtanga Hridaya</p></div>
+</div>
+</div>
+</section>
+
+<section id="vakataka" class="mt-6">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-amber">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-amber"><i class="fas fa-crown"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-amber-400">🏛️</span> Vakataka Dynasty (225–510 CE)</h2></div>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-4">
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-amber-300 font-bold text-xs sm:text-sm"><i class="fas fa-globe mr-2"></i>Region</h4><p class="text-gray-400 text-xs">Northern Maharashtra, Vidarbha (Berar)</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-amber-300 font-bold text-xs sm:text-sm"><i class="fas fa-dna mr-2"></i>Origin</h4><p class="text-gray-400 text-xs">Brahmana dynasty. Strong supporters of Brahmanism. Spread Brahmanical culture to South India.</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-amber-300 font-bold text-xs sm:text-sm"><i class="fas fa-crown mr-2"></i>Founder</h4><p class="text-gray-400 text-xs">Vindhyashakti I. Real founder: <span class="text-yellow-300">Pravarasena I</span>.</p></div>
+</div>
+
+<div>
+<input type="checkbox" id="pravarasena" class="faq-checkbox">
+<label for="pravarasena" class="faq-toggle flex items-center justify-between p-3 sm:p-4 rounded-xl bg-white/5 border border-white/5 hover:border-amber-500/30 transition-all">
+<div class="flex items-center gap-3"><div class="bud-icon bud-icon-amber"><i class="fas fa-crown"></i></div><div><h3 class="text-white font-bold text-sm sm:text-base">👑 Pravarasena I (270–330 CE)</h3></div></div>
+<i class="fas fa-chevron-down text-gray-500 transition-transform duration-300"></i>
+</label>
+<div class="faq-content"><div class="bg-white/[0.03] rounded-xl p-4 space-y-2">
+<p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-amber-400 mr-2"></i>Expanded kingdom greatly. Performed Ashvamedha &amp; Vajapeya sacrifices.</p>
+<p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-amber-400 mr-2"></i>Title: <span class="text-yellow-300">Samrat</span> — only Vakataka ruler to use this title.</p>
+<p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-amber-400 mr-2"></i>Marriage alliance: Son Gautamiputra married daughter of Bhavanaga (Naga ruler).</p>
+<p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-amber-400 mr-2"></i>After his death: Empire divided among sons into two branches: <span class="text-white">Nandivardhana</span> &amp; <span class="text-white">Vatsagulma</span>.</p>
+</div></div>
+</div>
+
+<div class="mt-3">
+<input type="checkbox" id="vakataka-branches" class="faq-checkbox">
+<label for="vakataka-branches" class="faq-toggle flex items-center justify-between p-3 sm:p-4 rounded-xl bg-white/5 border border-white/5 hover:border-amber-500/30 transition-all">
+<div class="flex items-center gap-3"><div class="bud-icon bud-icon-amber"><i class="fas fa-code-branch"></i></div><div><h3 class="text-white font-bold text-sm sm:text-base">🏛️ Two Main Branches</h3></div></div>
+<i class="fas fa-chevron-down text-gray-500 transition-transform duration-300"></i>
+</label>
+<div class="faq-content"><div class="bg-white/[0.03] rounded-xl p-4 space-y-3">
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-amber-300 font-bold text-xs">Nandivardhana Branch</span><p class="text-gray-400 text-xs">Rudrasena I (worshipper of Mahabhairava/Shiva), Prithvisena I (compared with Yudhishthira). Gupta alliance: Rudrasena II married Prabhavatigupta (Chandragupta II's daughter). Regent: Prabhavatigupta. Pravarasena II (capital Pravarapura, wrote Setubandha/Ravanavaha in Prakrit). Narendrasena faced Nala invasion. Prithvisena II revived power.</p></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-amber-300 font-bold text-xs">Vatsagulma Branch</span><p class="text-gray-400 text-xs">Founder: Sarvasena (title Dharma-Maharaja, wrote Harivijaya). Vindhyasena/Vindhyashakti II defeated Kadambas. <span class="text-yellow-300">Harisena (475–500 CE)</span> — Greatest Vakataka ruler. Conquered: Kuntala, Avanti, Kalinga, Kosala, Konkan, Andhra. Empire from Malwa to Southern Maharashtra, Bay of Bengal to Arabian Sea. Patron of Ajanta Caves. Minister: Varahadeva.</p></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-amber-300 font-bold text-xs">Decline</span><p class="text-gray-400 text-xs">After Harisena's death. Defeated by: Nalas, Kadambas, Kalachuris, Yashodharman of Malwa.</p></div>
+</div></div>
+</div>
+</div>
+</section>
+
+<div class="divider-grad my-6 sm:my-8"></div>
+
+<section id="oneliners">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-yellow border-2 border-yellow-500/20">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-yellow"><i class="fas fa-star"></i></div><h2 class="text-xl sm:text-2xl font-bold"><span class="gradient-text">🎯 Super Important BPSC One-Liners</span></h2></div>
+<p class="text-gray-400 text-xs sm:text-sm mb-4"><i class="fas fa-exclamation-triangle text-yellow-400 mr-2"></i>Most frequently asked in BPSC Prelims &amp; Mains</p>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2 sm:gap-3">
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Rust-free Iron Pillar</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Mehrauli</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Greatest Sanskrit poet of Gupta age</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Kalidasa</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Meghaduta written by</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Kalidasa</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Mudrarakshasa written by</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Vishakhadatta</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Panchatantra written by</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Vishnu Sharma</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Aryabhatiya written by</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Aryabhata</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Father of Indian Medicine</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Charaka</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Sushruta associated with</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Surgery</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Founder of Vakataka dynasty</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Vindhyashakti</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Real founder of Vakatakas</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Pravarasena I</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Only Vakataka ruler titled Samrat</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Pravarasena I</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Regent queen of Vakatakas</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Prabhavatigupta</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Setubandha written by</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Pravarasena II</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Greatest Vakataka ruler</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Harisena</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Ajanta caves patronised by</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Harisena</span></div>
+</div>
+</div>
+</section>
+
+<div class="divider-grad my-6 sm:my-8"></div>
+
+<footer class="text-center py-6 text-gray-500 text-xs sm:text-sm">
+<i class="fas fa-feather text-cyan-400 mr-2"></i>BPSC Ancient Indian History — Gupta Empire: Part 2
+<p class="mt-1 text-gray-600">📚 All content preserved from original notes. Interactive UI powered by Tailwind CSS &amp; Font Awesome.</p>
+</footer>
+</div>
+
+<script>
+window.onscroll=function(){var e=document.documentElement.scrollTop||document.body.scrollTop,t=document.documentElement.scrollHeight-document.documentElement.clientHeight;document.getElementById("progressBar").style.width=e/t*100+"%";document.getElementById("scrollTopBtn").classList.toggle("visible",e>300)};
+document.querySelectorAll('.faq-checkbox').forEach(function(e){e.addEventListener('change',function(){if(this.checked){document.querySelectorAll('.faq-checkbox').forEach(function(e){if(e!==this)e.checked=false},this)}})});
+</script>
+</body>
+</html>

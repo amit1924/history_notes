@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Indus Valley Civilization — Sites & Findings | BPSC</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+*{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;background:#0a0a0f;background-image:radial-gradient(ellipse at 20% 50%,rgba(72,0,255,0.05) 0%,transparent 50%),radial-gradient(ellipse at 80% 50%,rgba(255,0,128,0.05) 0%,transparent 50%);min-height:100vh}
+.gradient-text{background:linear-gradient(135deg,#f093fb,#f5576c,#4facfe,#00f2fe,#43e97b);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;background-size:300% 300%;animation:gradientShift 4s ease infinite}
+@keyframes gradientShift{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+.glow-card{background:linear-gradient(145deg,rgba(255,255,255,0.05),rgba(255,255,255,0.02));backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,0.06);transition:all .4s cubic-bezier(.175,.885,.32,1.275)}
+.glow-card:hover{transform:translateY(-4px);border-color:rgba(255,255,255,0.15);box-shadow:0 20px 60px -12px rgba(0,0,0,0.5)}
+.accent-pink{border-left:3px solid #f5576c}.accent-blue{border-left:3px solid #4facfe}.accent-green{border-left:3px solid #43e97b}.accent-purple{border-left:3px solid #a855f7}.accent-orange{border-left:3px solid #fb923c}.accent-cyan{border-left:3px solid #22d3ee}.accent-yellow{border-left:3px solid #fbbf24}.accent-rose{border-left:3px solid #f43f5e}.accent-indigo{border-left:3px solid #6366f1}.accent-emerald{border-left:3px solid #34d399}
+.bud-icon{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:10px;font-size:16px}
+.bud-icon-pink{background:rgba(245,87,108,0.15);color:#f5576c}.bud-icon-blue{background:rgba(79,172,254,0.15);color:#4facfe}.bud-icon-green{background:rgba(67,233,123,0.15);color:#43e97b}.bud-icon-purple{background:rgba(168,85,247,0.15);color:#a855f7}.bud-icon-orange{background:rgba(251,146,60,0.15);color:#fb923c}.bud-icon-cyan{background:rgba(34,211,238,0.15);color:#22d3ee}.bud-icon-yellow{background:rgba(251,191,36,0.15);color:#fbbf24}.bud-icon-rose{background:rgba(244,63,94,0.15);color:#f43f5e}.bud-icon-indigo{background:rgba(99,102,241,0.15);color:#6366f1}.bud-icon-emerald{background:rgba(52,211,153,0.15);color:#34d399}
+.faq-checkbox{display:none}
+.faq-content{max-height:0;overflow:hidden;transition:max-height .5s ease,opacity .4s ease;opacity:0}
+.faq-checkbox:checked~.faq-content{max-height:5000px;opacity:1}
+.faq-checkbox:checked~.faq-toggle .fa-chevron-down{transform:rotate(180deg)}
+.faq-toggle{cursor:pointer;user-select:none}
+.faq-toggle .fa-chevron-down{transition:transform .4s ease}
+.chip{display:inline-block;padding:.2rem .7rem;border-radius:999px;font-size:.7rem;font-weight:600;letter-spacing:.02em}
+.chip-pink{background:rgba(245,87,108,0.15);color:#f5576c;border:1px solid rgba(245,87,108,0.25)}
+.chip-blue{background:rgba(79,172,254,0.15);color:#4facfe;border:1px solid rgba(79,172,254,0.25)}
+.chip-green{background:rgba(67,233,123,0.15);color:#43e97b;border:1px solid rgba(67,233,123,0.25)}
+.chip-purple{background:rgba(168,85,247,0.15);color:#a855f7;border:1px solid rgba(168,85,247,0.25)}
+.chip-orange{background:rgba(251,146,60,0.15);color:#fb923c;border:1px solid rgba(251,146,60,0.25)}
+.chip-cyan{background:rgba(34,211,238,0.15);color:#22d3ee;border:1px solid rgba(34,211,238,0.25)}
+.chip-yellow{background:rgba(251,191,36,0.15);color:#fbbf24;border:1px solid rgba(251,191,36,0.25)}
+.chip-rose{background:rgba(244,63,94,0.15);color:#f43f5e;border:1px solid rgba(244,63,94,0.25)}
+.chip-emerald{background:rgba(52,211,153,0.15);color:#34d399;border:1px solid rgba(52,211,153,0.25)}
+.divider-grad{height:2px;background:linear-gradient(90deg,transparent,rgba(255,255,255,0.1),transparent)}
+.prog-bar{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,#f5576c,#4facfe,#43e97b,#a855f7,#fbbf24);background-size:200% 100%;animation:shimmer 2s linear infinite;z-index:9999;transition:width .3s ease}
+@keyframes shimmer{0%{background-position:0% 0%}100%{background-position:200% 0%}}
+.toc-link{color:rgba(255,255,255,0.6);transition:all .3s ease;font-size:.85rem;padding:.3rem .75rem;border-radius:6px}
+.toc-link:hover{color:#fff;background:rgba(255,255,255,0.05)}
+::-webkit-scrollbar{width:6px}::-webkit-scrollbar-track{background:#0a0a0f}::-webkit-scrollbar-thumb{background:rgba(255,255,255,0.1);border-radius:3px}
+.floating-btn{position:fixed;bottom:24px;right:24px;width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,#667eea,#764ba2);color:white;display:flex;align-items:center;justify-content:center;font-size:18px;box-shadow:0 8px 32px rgba(102,126,234,0.4);z-index:999;transition:all .3s ease;opacity:0;transform:translateY(20px);pointer-events:none}
+.floating-btn.visible{opacity:1;transform:translateY(0);pointer-events:auto}
+.floating-btn:hover{transform:translateY(-4px);box-shadow:0 12px 40px rgba(102,126,234,0.6)}
+</style>
+</head>
+<body>
+<div id="progressBar" class="prog-bar" style="width:0%"></div>
+<button id="scrollTopBtn" class="floating-btn" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Scroll to top"><i class="fas fa-arrow-up"></i></button>
+<div class="max-w-4xl mx-auto px-4 sm:px-6 py-6 sm:py-10 relative">
+
+<div class="text-center mb-8 sm:mb-12 pt-4 sm:pt-8">
+<div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs text-gray-400 mb-4 sm:mb-6"><i class="fas fa-table text-cyan-400"></i><span>BPSC Ancient Indian History</span></div>
+<h1 class="text-3xl sm:text-5xl md:text-6xl font-black leading-tight mb-4"><span class="gradient-text">IVC — Decline, Continuity<br class="sm:hidden"> &amp; Site Table</span></h1>
+<p class="text-gray-400 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed"><i class="fas fa-quote-left text-cyan-400/60 mr-2"></i>Decline theories, cultural continuity &amp; complete site-wise findings of Harappan Civilization<i class="fas fa-quote-right text-cyan-400/60 ml-2"></i></p>
+<div class="flex flex-wrap justify-center gap-3 mt-5 text-xs">
+<span class="chip chip-rose"><i class="fas fa-times-circle mr-1"></i> Decline Theories</span>
+<span class="chip chip-green"><i class="fas fa-infinity mr-1"></i> Cultural Continuity</span>
+<span class="chip chip-blue"><i class="fas fa-table mr-1"></i> 11 Major Sites</span>
+<span class="chip chip-purple"><i class="fas fa-digging mr-1"></i> 10 Excavators</span>
+</div>
+</div>
+
+<div class="mb-8">
+<div class="glow-card rounded-2xl p-4 sm:p-6 accent-indigo">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-indigo"><i class="fas fa-list"></i></div><h2 class="text-lg sm:text-xl font-bold text-white"><i class="fas fa-bars mr-2 text-indigo-400"></i>Table of Contents</h2></div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5 text-sm">
+<a href="#decline-theories" class="toc-link"><i class="fas fa-times-circle w-5 text-rose-400"></i> Decline Theories</a>
+<a href="#continuity" class="toc-link"><i class="fas fa-infinity w-5 text-green-400"></i> Continuity of IVC</a>
+<a href="#sites-table" class="toc-link"><i class="fas fa-table w-5 text-blue-400"></i> Important Sites & Findings</a>
+</div>
+</div>
+</div>
+
+<section id="decline-theories">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-rose">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-rose"><i class="fas fa-times-circle"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-rose-400">🏚️</span> Decline Theories of IVC</h2></div>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+<div class="bg-white/5 rounded-xl p-4 border border-white/5">
+<h4 class="text-rose-300 font-bold text-xs sm:text-sm"><i class="fas fa-water mr-2"></i>River Course Change</h4>
+<p class="text-gray-400 text-xs"><span class="text-white">H. T. Lambrick</span> pointed out Indus changed its course, moving ~30 miles eastwards, starving Mohenjodaro and its inhabitants of water.</p>
+</div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5">
+<h4 class="text-rose-300 font-bold text-xs sm:text-sm"><i class="fas fa-leaf mr-2"></i>Environmental Change</h4>
+<p class="text-gray-400 text-xs">Over-cultivation, overgrazing, excessive cutting of trees for fuel and farming. Result: decreasing soil fertility, floods, increasing soil salinity.</p>
+</div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5">
+<h4 class="text-rose-300 font-bold text-xs sm:text-sm"><i class="fas fa-gem mr-2"></i>Trade Decline</h4>
+<p class="text-gray-400 text-xs"><span class="text-white">Shereen Ratnagar (1981)</span> — decline in lapis lazuli trade with Mesopotamia was a factor in the decline of Harappan civilization.</p>
+</div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5">
+<h4 class="text-rose-300 font-bold text-xs sm:text-sm"><i class="fas fa-users mr-2"></i>Other Scholars</h4>
+<p class="text-gray-400 text-xs"><span class="text-white">Sahni</span> and later <span class="text-white">Robert L. Raikes</span> also contributed to decline theories.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="continuity" class="mt-6">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-green">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-green"><i class="fas fa-infinity"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-green-400">🔄</span> Continuity of Indus Valley Civilization</h2></div>
+
+<div class="bg-white/5 rounded-xl p-4 mb-4 border border-white/5">
+<p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-green-400 mr-2"></i>The decline does <span class="text-green-300 font-medium">not</span> mean total eclipse. Historical continuity from Harappan period to later periods.</p>
+</div>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+<div class="bg-white/5 rounded-xl p-4 border border-white/5">
+<h4 class="text-green-300 font-bold text-xs sm:text-sm"><i class="fas fa-pray mr-2"></i>Religious Continuity</h4>
+<p class="text-gray-400 text-xs">Worship of <span class="text-white">'Pashupati Shiva'</span> and <span class="text-white">'Lingam'</span> has survived. Mother Goddess, sacred tree, animals, serpent, Swastik adopted in later Hinduism.</p>
+</div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5">
+<h4 class="text-green-300 font-bold text-xs sm:text-sm"><i class="fas fa-calculator mr-2"></i>Mathematics</h4>
+<p class="text-gray-400 text-xs">Harappan civilization was the <span class="text-yellow-300">womb of mathematics</span>. Numerical and decimal systems evolved there — basis of 'Vedic mathematics'.</p>
+</div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5">
+<h4 class="text-green-300 font-bold text-xs sm:text-sm"><i class="fas fa-coins mr-2"></i>Coins & Crafts</h4>
+<p class="text-gray-400 text-xs"><span class="text-yellow-300">Punch-marked coins</span> are an important survival of IVC. Art of pottery, baked bricks, beads, jewellery, utensils adopted in Vedic civilization.</p>
+</div>
+</div>
+</div>
+</section>
+
+<div class="divider-grad my-6 sm:my-8"></div>
+
+<section id="sites-table">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-blue">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-blue"><i class="fas fa-table"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-blue-400">📍</span> Important Harappan Sites & Major Findings</h2></div>
+
+<div class="space-y-3 sm:space-y-4">
+<div class="bg-white/5 rounded-xl p-3 sm:p-4 border border-white/5 hover:border-pink-500/30 transition-all">
+<div class="flex items-start gap-3">
+<div class="min-w-[3rem] text-center"><span class="chip chip-pink text-xs">1921</span></div>
+<div class="flex-1">
+<h4 class="text-white font-bold text-sm">📍 Harappa</h4>
+<p class="text-gray-400 text-xs">Sahiwal District, Punjab — on banks of <span class="text-white">Ravi</span></p>
+<p class="text-gray-400 text-xs">Excavated by → <span class="text-white font-medium">Daya Ram Sahni</span></p>
+</div>
+</div>
+<div class="mt-2 flex flex-wrap gap-1.5">
+<span class="chip chip-cyan">Pottery with Indus Script</span>
+<span class="chip chip-cyan">Cubical Limestone Weight</span>
+<span class="chip chip-cyan">Faience Slag</span>
+<span class="chip chip-cyan">Sandstone Statues</span>
+<span class="chip chip-cyan">Copper Bullock cart</span>
+<span class="chip chip-cyan">Granaries</span>
+<span class="chip chip-yellow">Coffin burials (Only in Harappa)</span>
+<span class="chip chip-cyan">Terracotta Figurines</span>
+</div>
+</div>
+
+<div class="bg-white/5 rounded-xl p-3 sm:p-4 border border-white/5 hover:border-blue-500/30 transition-all">
+<div class="flex items-start gap-3">
+<div class="min-w-[3rem] text-center"><span class="chip chip-blue text-xs">1922</span></div>
+<div class="flex-1">
+<h4 class="text-white font-bold text-sm">📍 Mohenjo-Daro</h4>
+<p class="text-gray-400 text-xs">Larkana, Sind — on bank of <span class="text-white">Indus</span></p>
+<p class="text-gray-400 text-xs">Excavated by → <span class="text-white font-medium">R. D. Banerjee</span></p>
+</div>
+</div>
+<div class="mt-2 flex flex-wrap gap-1.5">
+<span class="chip chip-cyan">Great Bath</span>
+<span class="chip chip-cyan">Granary</span>
+<span class="chip chip-cyan">Unicorn Seals (most numbers)</span>
+<span class="chip chip-yellow">Bronze dancing girl statue</span>
+<span class="chip chip-yellow">Pashupati Seal</span>
+<span class="chip chip-cyan">Steatite statue of Bearded man</span>
+<span class="chip chip-cyan">Bronze buffalo</span>
+</div>
+</div>
+
+<div class="bg-white/5 rounded-xl p-3 sm:p-4 border border-white/5 hover:border-purple-500/30 transition-all">
+<div class="flex items-start gap-3">
+<div class="min-w-[3rem] text-center"><span class="chip chip-purple text-xs">1929</span></div>
+<div class="flex-1">
+<h4 class="text-white font-bold text-sm">📍 Sutkagendor</h4>
+<p class="text-gray-400 text-xs">Baluchistan — on <span class="text-white">Dast river</span></p>
+<p class="text-gray-400 text-xs">Excavated by → <span class="text-white font-medium">Stein</span></p>
+</div>
+</div>
+<div class="mt-2 flex flex-wrap gap-1.5">
+<span class="chip chip-cyan">Trade point between Harappa & Babylon</span>
+<span class="chip chip-cyan">Flint Blades, Shell Beads</span>
+<span class="chip chip-cyan">Stone Vessels, Stone Arrowheads</span>
+<span class="chip chip-cyan">BMAC association</span>
+<span class="chip chip-cyan">Copper-Bronze Disc</span>
+</div>
+</div>
+
+<div class="bg-white/5 rounded-xl p-3 sm:p-4 border border-white/5 hover:border-orange-500/30 transition-all">
+<div class="flex items-start gap-3">
+<div class="min-w-[3rem] text-center"><span class="chip chip-orange text-xs">1931</span></div>
+<div class="flex-1">
+<h4 class="text-white font-bold text-sm">📍 Chanhudaro</h4>
+<p class="text-gray-400 text-xs">Mullan Sandha, Sind — on <span class="text-white">Indus River</span></p>
+<p class="text-gray-400 text-xs">Excavated by → <span class="text-white font-medium">N G Majumdar</span></p>
+</div>
+</div>
+<div class="mt-2 flex flex-wrap gap-1.5">
+<span class="chip chip-cyan">Bangle Factory</span>
+<span class="chip chip-cyan">Ink-Pot</span>
+<span class="chip chip-cyan">Bead makers shop</span>
+<span class="chip chip-cyan">Footprint of dog chasing cat</span>
+<span class="chip chip-cyan">Cart with seated driver</span>
+<span class="chip chip-yellow">Only city without a citadel</span>
+</div>
+</div>
+
+<div class="bg-white/5 rounded-xl p-3 sm:p-4 border border-white/5 hover:border-green-500/30 transition-all">
+<div class="flex items-start gap-3">
+<div class="min-w-[3rem] text-center"><span class="chip chip-green text-xs">1935</span></div>
+<div class="flex-1">
+<h4 class="text-white font-bold text-sm">📍 Amri</h4>
+<p class="text-gray-400 text-xs">Close to Baluchistan — on bank of <span class="text-white">Indus River</span></p>
+<p class="text-gray-400 text-xs">Excavated by → <span class="text-white font-medium">N G Majumdar</span></p>
+</div>
+</div>
+<div class="mt-2 flex flex-wrap gap-1.5">
+<span class="chip chip-cyan">Antelope evidence</span>
+<span class="chip chip-cyan">Rhinoceros evidence</span>
+</div>
+</div>
+
+<div class="bg-white/5 rounded-xl p-3 sm:p-4 border border-white/5 hover:border-yellow-500/30 transition-all">
+<div class="flex items-start gap-3">
+<div class="min-w-[3rem] text-center"><span class="chip chip-yellow text-xs">1953</span></div>
+<div class="flex-1">
+<h4 class="text-white font-bold text-sm">📍 Kalibangan</h4>
+<p class="text-gray-400 text-xs">Hanumangarh, Rajasthan — on bank of <span class="text-white">Ghaggar river</span></p>
+<p class="text-gray-400 text-xs">Excavated by → <span class="text-white font-medium">Amlanand Ghose</span></p>
+</div>
+</div>
+<div class="mt-2 flex flex-wrap gap-1.5">
+<span class="chip chip-cyan">Lower fortified town</span>
+<span class="chip chip-cyan">Wooden drainage</span>
+<span class="chip chip-cyan">Copper Ox</span>
+<span class="chip chip-yellow">Earthquake evidence</span>
+<span class="chip chip-cyan">Wooden plough</span>
+<span class="chip chip-cyan">Camel's bone</span>
+<span class="chip chip-yellow">Fire altars</span>
+<span class="chip chip-cyan">Furrowed land</span>
+</div>
+</div>
+
+<div class="bg-white/5 rounded-xl p-3 sm:p-4 border border-white/5 hover:border-teal-500/30 transition-all">
+<div class="flex items-start gap-3">
+<div class="min-w-[3rem] text-center"><span class="chip chip-cyan text-xs">1953</span></div>
+<div class="flex-1">
+<h4 class="text-white font-bold text-sm">📍 Lothal</h4>
+<p class="text-gray-400 text-xs">Gujarat — on <span class="text-white">Bhogva River</span> near Gulf of Cambay</p>
+<p class="text-gray-400 text-xs">Excavated by → <span class="text-white font-medium">R. Rao</span></p>
+</div>
+</div>
+<div class="mt-2 flex flex-wrap gap-1.5">
+<span class="chip chip-yellow">Port Town</span>
+<span class="chip chip-cyan">Graveyard</span>
+<span class="chip chip-cyan">Ivory weight balance</span>
+<span class="chip chip-cyan">Copper dog</span>
+<span class="chip chip-yellow">First manmade port / Dockyard</span>
+<span class="chip chip-cyan">Rice husk</span>
+<span class="chip chip-cyan">Fire altars</span>
+<span class="chip chip-cyan">Chess-playing evidence</span>
+</div>
+</div>
+
+<div class="bg-white/5 rounded-xl p-3 sm:p-4 border border-white/5 hover:border-red-500/30 transition-all">
+<div class="flex items-start gap-3">
+<div class="min-w-[3rem] text-center"><span class="chip chip-rose text-xs">1964</span></div>
+<div class="flex-1">
+<h4 class="text-white font-bold text-sm">📍 Surkotada</h4>
+<p class="text-gray-400 text-xs">Gujarat</p>
+<p class="text-gray-400 text-xs">Excavated by → <span class="text-white font-medium">J P Joshi</span></p>
+</div>
+</div>
+<div class="mt-2 flex flex-wrap gap-1.5">
+<span class="chip chip-yellow">Bones of horses</span>
+<span class="chip chip-cyan">Beads</span>
+<span class="chip chip-cyan">Stone Covered Beads</span>
+</div>
+</div>
+
+<div class="bg-white/5 rounded-xl p-3 sm:p-4 border border-white/5 hover:border-indigo-500/30 transition-all">
+<div class="flex items-start gap-3">
+<div class="min-w-[3rem] text-center"><span class="chip chip-indigo text-xs">1974</span></div>
+<div class="flex-1">
+<h4 class="text-white font-bold text-sm">📍 Banawali</h4>
+<p class="text-gray-400 text-xs">Fatehabad, Haryana</p>
+<p class="text-gray-400 text-xs">Excavated by → <span class="text-white font-medium">R S Bisht</span></p>
+</div>
+</div>
+<div class="mt-2 flex flex-wrap gap-1.5">
+<span class="chip chip-cyan">Beads, Barley</span>
+<span class="chip chip-cyan">Oval shaped settlement</span>
+<span class="chip chip-yellow">Only city with radial streets</span>
+<span class="chip chip-cyan">Toy plough</span>
+<span class="chip chip-yellow">Largest number of barley grains</span>
+</div>
+</div>
+
+<div class="bg-white/5 rounded-xl p-3 sm:p-4 border border-white/5 hover:border-emerald-500/30 transition-all">
+<div class="flex items-start gap-3">
+<div class="min-w-[3rem] text-center"><span class="chip chip-emerald text-xs">1985</span></div>
+<div class="flex-1">
+<h4 class="text-white font-bold text-sm">📍 Dholavira</h4>
+<p class="text-gray-400 text-xs">Gujarat — in <span class="text-white">Rann of Kutchchh</span></p>
+<p class="text-gray-400 text-xs">Excavated by → <span class="text-white font-medium">R S Bisht</span></p>
+</div>
+</div>
+<div class="mt-2 flex flex-wrap gap-1.5">
+<span class="chip chip-yellow">Exclusive water management</span>
+<span class="chip chip-yellow">Only site divided into three parts</span>
+<span class="chip chip-cyan">Giant water reservoirs, Dams</span>
+<span class="chip chip-cyan">Unique water harnessing system</span>
+<span class="chip chip-cyan">Embankments</span>
+<span class="chip chip-cyan">Stadium</span>
+<span class="chip chip-yellow">Rock-Cut architecture</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<div class="divider-grad my-6 sm:my-8"></div>
+
+<footer class="text-center py-6 text-gray-500 text-xs sm:text-sm">
+<i class="fas fa-table text-cyan-400 mr-2"></i>BPSC Ancient Indian History — IVC: Decline, Continuity &amp; Site Table
+<p class="mt-1 text-gray-600">📚 All content preserved from original notes. Interactive UI powered by Tailwind CSS &amp; Font Awesome.</p>
+</footer>
+</div>
+
+<script>
+window.onscroll=function(){var e=document.documentElement.scrollTop||document.body.scrollTop,t=document.documentElement.scrollHeight-document.documentElement.clientHeight;document.getElementById("progressBar").style.width=e/t*100+"%";document.getElementById("scrollTopBtn").classList.toggle("visible",e>300)};
+document.querySelectorAll('.faq-checkbox').forEach(function(e){e.addEventListener('change',function(){if(this.checked){document.querySelectorAll('.faq-checkbox').forEach(function(e){if(e!==this)e.checked=false},this)}})});
+</script>
+</body>
+</html>

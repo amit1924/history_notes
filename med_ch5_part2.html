@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bhakti & Sufi Movements — Part 2 | BPSC Medieval History</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+*{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;background:#0a0a0f;background-image:radial-gradient(ellipse at 20% 50%,rgba(72,0,255,0.05) 0%,transparent 50%),radial-gradient(ellipse at 80% 50%,rgba(255,0,128,0.05) 0%,transparent 50%);min-height:100vh}
+.gradient-text{background:linear-gradient(135deg,#f093fb,#f5576c,#4facfe,#00f2fe,#43e97b);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;background-size:300% 300%;animation:gradientShift 4s ease infinite}
+@keyframes gradientShift{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+.glow-card{background:linear-gradient(145deg,rgba(255,255,255,0.05),rgba(255,255,255,0.02));backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,0.06);transition:all .4s cubic-bezier(.175,.885,.32,1.275)}
+.glow-card:hover{transform:translateY(-4px);border-color:rgba(255,255,255,0.15);box-shadow:0 20px 60px -12px rgba(0,0,0,0.5)}
+.accent-pink{border-left:3px solid #f5576c}.accent-blue{border-left:3px solid #4facfe}.accent-green{border-left:3px solid #43e97b}.accent-purple{border-left:3px solid #a855f7}.accent-orange{border-left:3px solid #fb923c}.accent-cyan{border-left:3px solid #22d3ee}.accent-yellow{border-left:3px solid #fbbf24}.accent-rose{border-left:3px solid #f43f5e}.accent-indigo{border-left:3px solid #6366f1}.accent-emerald{border-left:3px solid #34d399}
+.bud-icon{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:10px;font-size:16px}
+.bud-icon-pink{background:rgba(245,87,108,0.15);color:#f5576c}.bud-icon-blue{background:rgba(79,172,254,0.15);color:#4facfe}.bud-icon-green{background:rgba(67,233,123,0.15);color:#43e97b}.bud-icon-purple{background:rgba(168,85,247,0.15);color:#a855f7}.bud-icon-orange{background:rgba(251,146,60,0.15);color:#fb923c}.bud-icon-cyan{background:rgba(34,211,238,0.15);color:#22d3ee}.bud-icon-yellow{background:rgba(251,191,36,0.15);color:#fbbf24}.bud-icon-rose{background:rgba(244,63,94,0.15);color:#f43f5e}.bud-icon-indigo{background:rgba(99,102,241,0.15);color:#6366f1}.bud-icon-emerald{background:rgba(52,211,153,0.15);color:#34d399}
+.faq-checkbox{display:none}
+.faq-content{max-height:0;overflow:hidden;transition:max-height .5s ease,opacity .4s ease;opacity:0}
+.faq-checkbox:checked~.faq-content{max-height:5000px;opacity:1}
+.faq-checkbox:checked~.faq-toggle .fa-chevron-down{transform:rotate(180deg)}
+.faq-toggle{cursor:pointer;user-select:none}
+.faq-toggle .fa-chevron-down{transition:transform .4s ease}
+.chip{display:inline-block;padding:.2rem .7rem;border-radius:999px;font-size:.7rem;font-weight:600;letter-spacing:.02em}
+.chip-pink{background:rgba(245,87,108,0.15);color:#f5576c;border:1px solid rgba(245,87,108,0.25)}
+.chip-blue{background:rgba(79,172,254,0.15);color:#4facfe;border:1px solid rgba(79,172,254,0.25)}
+.chip-green{background:rgba(67,233,123,0.15);color:#43e97b;border:1px solid rgba(67,233,123,0.25)}
+.chip-purple{background:rgba(168,85,247,0.15);color:#a855f7;border:1px solid rgba(168,85,247,0.25)}
+.chip-orange{background:rgba(251,146,60,0.15);color:#fb923c;border:1px solid rgba(251,146,60,0.25)}
+.chip-cyan{background:rgba(34,211,238,0.15);color:#22d3ee;border:1px solid rgba(34,211,238,0.25)}
+.chip-yellow{background:rgba(251,191,36,0.15);color:#fbbf24;border:1px solid rgba(251,191,36,0.25)}
+.chip-rose{background:rgba(244,63,94,0.15);color:#f43f5e;border:1px solid rgba(244,63,94,0.25)}
+.chip-emerald{background:rgba(52,211,153,0.15);color:#34d399;border:1px solid rgba(52,211,153,0.25)}
+.chip-indigo{background:rgba(99,102,241,0.15);color:#6366f1;border:1px solid rgba(99,102,241,0.25)}
+.divider-grad{height:2px;background:linear-gradient(90deg,transparent,rgba(255,255,255,0.1),transparent)}
+.prog-bar{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,#f5576c,#4facfe,#43e97b,#a855f7,#fbbf24);background-size:200% 100%;animation:shimmer 2s linear infinite;z-index:9999;transition:width .3s ease}
+@keyframes shimmer{0%{background-position:0% 0%}100%{background-position:200% 0%}}
+.toc-link{color:rgba(255,255,255,0.6);transition:all .3s ease;font-size:.85rem;padding:.3rem .75rem;border-radius:6px;display:block}
+.toc-link:hover{color:#fff;background:rgba(255,255,255,0.05);text-decoration:none}
+.scroll-top{position:fixed;bottom:2rem;right:2rem;width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,#f5576c,#4facfe);color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.2rem;box-shadow:0 8px 32px rgba(245,87,108,0.3);transition:all .4s ease;opacity:0;transform:translateY(20px);pointer-events:none;z-index:9999}
+.scroll-top.visible{opacity:1;transform:translateY(0);pointer-events:auto}
+.scroll-top:hover{transform:translateY(-4px);box-shadow:0 12px 40px rgba(245,87,108,0.5)}
+.styled-table{width:100%;border-collapse:collapse;font-size:.85rem}
+.styled-table th{padding:.75rem .5rem;text-align:left;font-weight:600;color:#fff;background:rgba(255,255,255,0.05);border-bottom:1px solid rgba(255,255,255,0.1)}
+.styled-table td{padding:.6rem .5rem;border-bottom:1px solid rgba(255,255,255,0.04);color:rgba(255,255,255,0.8);vertical-align:top}
+.styled-table tr:hover td{background:rgba(255,255,255,0.03)}
+.styled-table .saint-name{color:#f093fb;font-weight:600}
+</style>
+</head>
+<body>
+
+<div id="progress-bar" class="prog-bar" style="width:0%"></div>
+
+<div class="max-w-5xl mx-auto px-4 py-8">
+  <div class="text-center mb-12">
+    <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10 text-xs text-white/50 mb-4">
+      <i class="fa-regular fa-bookmark text-purple-400"></i> Medieval Indian History — Chapter 5
+    </div>
+    <h1 class="text-4xl md:text-5xl font-black gradient-text leading-tight mb-3">
+      <i class="fa-solid fa-hands-praying mr-3" style="-webkit-text-fill-color:initial;background:linear-gradient(135deg,#f093fb,#f5576c);-webkit-background-clip:text;background-clip:text"></i>
+      Bhakti & Sufi Movements
+    </h1>
+    <p class="text-white/40 text-sm md:text-base max-w-xl mx-auto">
+      <i class="fa-regular fa-circle-info mr-1"></i> Sikhism &middot; Sufi Orders &middot; Saints Table &middot; Part 2
+    </p>
+  </div>
+
+  <div class="divider-grad my-8"></div>
+
+  <details class="bg-white/[0.03] rounded-2xl border border-white/10 mb-4 overflow-hidden group">
+    <summary class="flex items-center gap-3 p-5 cursor-pointer hover:bg-white/[0.02] transition-colors list-none marker:hidden">
+      <div class="bud-icon bud-icon-purple"><i class="fa-solid fa-list"></i></div>
+      <div class="flex-1"><span class="text-white font-semibold text-lg">Contents</span></div>
+      <i class="fa-solid fa-chevron-down text-white/30 group-open:rotate-180 transition-transform duration-300"></i>
+    </summary>
+    <div class="px-5 pb-5 grid grid-cols-1 md:grid-cols-2 gap-1">
+      <a href="#sikhism" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-purple-400"></i>Evolution of Sikhism</a>
+      <a href="#guru-nanak" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-pink-400"></i>Guru Nanak & His Teachings</a>
+      <a href="#ten-gurus" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-blue-400"></i>The Ten Gurus</a>
+      <a href="#sufism-intro" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-green-400"></i>Sufism Introduction</a>
+      <a href="#chishti" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-orange-400"></i>Chishti Order</a>
+      <a href="#suhrawardi" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-cyan-400"></i>Suhrawardi Order</a>
+      <a href="#qadiri" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-yellow-400"></i>Qadiri Order</a>
+      <a href="#naqshbandi" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-rose-400"></i>Naqshbandi Order</a>
+      <a href="#importance" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-emerald-400"></i>Importance of Bhakti & Sufi Movements</a>
+      <a href="#conclusion" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-indigo-400"></i>Conclusion</a>
+      <a href="#saints-table" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-purple-400"></i>Saints Comparison Table</a>
+    </div>
+  </details>
+
+  <section id="sikhism">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-purple mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-purple"><i class="fa-solid fa-khanda"></i></div>
+        <h2 class="text-2xl font-bold text-white">Evolution of Sikhism</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-star mr-2 text-purple-400"></i> A great example of the Nankana school was <span class="chip chip-purple">Guru Nanak</span> who was born in Talwandi. From an early age, he showed leanings towards spiritual life. His objective was to eliminate the existing corruption and demeaning practices in society. He showed a new path for the formation of an egalitarian social order. His disciples called themselves <span class="chip chip-rose">Sikhs</span>.</p>
+        <p><i class="fa-regular fa-star mr-2 text-purple-400"></i> Like Kabir, he was as much a social reformer as he was a religious saint. According to him, women who give birth to kings should not be spoken ill of. His vani (words) and those of other Sikh Gurus have been described in the <span class="chip chip-yellow">Guru Granth Sahib</span>, the holy book of the Sikhs.</p>
+      </div>
+
+      <div class="divider-grad my-5"></div>
+      <h3 id="guru-nanak" class="text-xl font-bold text-white mb-4"><i class="fa-solid fa-person mr-2 text-pink-400"></i>Guru Nanak & His Teachings</h3>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-solid fa-message mr-2 text-pink-400"></i> He passed the message of <span class="chip chip-purple">Universal brotherhood</span>. He asked his followers to shun five evils that lead to illusion (Maya), which eventually acted as a roadblock towards attaining salvation. The five evils are: <span class="chip chip-rose">Ego</span>, <span class="chip chip-rose">Anger</span>, <span class="chip chip-rose">Greed</span>, <span class="chip chip-rose">Attachment</span> and <span class="chip chip-rose">Lust</span>.</p>
+        <p><i class="fa-solid fa-list mr-2 text-pink-400"></i> The three duties that a Sikh must carry out can be summed up in three words: <span class="chip chip-green">Pray</span>, <span class="chip chip-green">Work</span>, <span class="chip chip-green">Give</span>.</p>
+        <p><i class="fa-regular fa-hand-peace mr-2 text-pink-400"></i> He denounced caste distinctions and rituals. His conception of religion was very much practical and firmly ethical. One of his famous sayings was <em>"Abide pure amidst the impurities of the world"</em>. His life was devoted to forming harmony between Hindus and Muslims.</p>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-3 mt-4">
+          <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+            <i class="fa-solid fa-pray text-green-400 mb-1"></i>
+            <p class="font-semibold text-white text-sm">Nam Japna</p>
+            <p class="text-xs text-white/60">Keeping God in mind at all times.</p>
+          </div>
+          <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+            <i class="fa-solid fa-briefcase text-blue-400 mb-1"></i>
+            <p class="font-semibold text-white text-sm">Kirt Karna</p>
+            <p class="text-xs text-white/60">Earning an honest living.</p>
+          </div>
+          <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+            <i class="fa-solid fa-hand-holding-heart text-orange-400 mb-1"></i>
+            <p class="font-semibold text-white text-sm">Vand Chhakna</p>
+            <p class="text-xs text-white/60">Giving to charity and caring for others.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="ten-gurus">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-blue mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-blue"><i class="fa-solid fa-people-group"></i></div>
+        <h2 class="text-2xl font-bold text-white">The Ten Gurus</h2>
+      </div>
+
+      <div class="space-y-4">
+        <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+          <div class="flex items-center gap-2 mb-1"><span class="chip chip-purple">Guru 1</span><h3 class="font-semibold text-white">Guru Nanak (1469–1539)</h3></div>
+          <p class="text-sm text-white/70">Founded Sikhism, preached unity of God and equality of all humans. Composed Japji Sahib. Established the three-fold path of Nam Japna, Kirt Karna, Vand Chhakna.</p>
+        </div>
+        <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+          <div class="flex items-center gap-2 mb-1"><span class="chip chip-purple">Guru 2</span><h3 class="font-semibold text-white">Guru Angad (1539–1552)</h3></div>
+          <p class="text-sm text-white/70">His real name was Bhai Lehna. He contributed to the standardisation and popularisation of the <span class="chip chip-yellow">Gurumukhi</span> script of the Punjabi language. He popularised and expanded the institution of <span class="chip chip-orange">Guru ka Langar</span>. He began the tradition of Mall Akhara for physical as well as spiritual development.</p>
+        </div>
+        <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+          <div class="flex items-center gap-2 mb-1"><span class="chip chip-purple">Guru 3</span><h3 class="font-semibold text-white">Guru Amardas (1552–74)</h3></div>
+          <p class="text-sm text-white/70">Reformed the Langar and gave more importance to it. Divided the spiritual empire into <span class="chip chip-cyan">22 parts called Manjis</span>, each under a Sikh and Piri system. Strengthened the langar community kitchen system. Preached against sati, advocated widow remarriage, and asked women to discard the purdah. Asked for the removal of the toll tax (pilgrim's tax) for non-Muslims while crossing the Yamuna and Ganges rivers to Akbar.</p>
+        </div>
+        <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+          <div class="flex items-center gap-2 mb-1"><span class="chip chip-purple">Guru 4</span><h3 class="font-semibold text-white">Guru Ramdas (1574–81)</h3></div>
+          <p class="text-sm text-white/70">Composed the four Lawans (stanzas) of the <span class="chip chip-pink">Anand Karaj</span>, a distinct marriage code for Sikhs separate from the orthodox Hindu Vedic system. Had cordial relations with Akbar. Akbar granted him a plot of land where later the <span class="chip chip-green">Harmandir Sahib</span> (Golden Temple) was constructed. Haji Mian Mir (a Muslim) laid the first brick of Harmandir Sahib. Laid the foundation stone of Chak Ramdas (Ramdas Pur), now called Amritsar. Strongly decried superstitions, caste systems, and pilgrimages.</p>
+        </div>
+        <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+          <div class="flex items-center gap-2 mb-1"><span class="chip chip-purple">Guru 5</span><h3 class="font-semibold text-white">Guru Arjun Dev (1581–1606)</h3></div>
+          <p class="text-sm text-white/70"><span class="chip chip-yellow">Adi Granth</span> (Guru Granth Sahib) was compiled by him and installed at Sri Harmandir Sahib. Completed the construction of Amritsar, Kartarpur and Taran. Executed by Jahangir for helping his rebellious son Khusrau; hailed as the first martyr of the Sikh religion and as <span class="chip chip-rose">Shaheedan-de-Sartaj</span> (the crown of martyrs).</p>
+        </div>
+        <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+          <div class="flex items-center gap-2 mb-1"><span class="chip chip-purple">Guru 6</span><h3 class="font-semibold text-white">Guru Har Govind (1606–1644)</h3></div>
+          <p class="text-sm text-white/70">Had the longest tenure as a Guru. Transformed Sikhs into a militant community with the establishment of the <span class="chip chip-orange">Akal Takht</span> and the fortification of Amritsar. Waged wars against Jahangir and Shah Jahan, defeated a Mughal army at Sangrama. Took the title <em>'Sachcha Padshah'</em>. Shifted headquarters to Kartarpur. Introduced the concept of <span class="chip chip-cyan">Miri and Piri</span> (keeping two knives).</p>
+        </div>
+        <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+          <div class="flex items-center gap-2 mb-1"><span class="chip chip-purple">Guru 7</span><h3 class="font-semibold text-white">Guru Har Rai (1644–1661)</h3></div>
+          <p class="text-sm text-white/70">Aurangzeb persecuted him for giving Dara Shikoh (brother of Aurangzeb and his rival to the throne). Aurangzeb framed charges of anti-Islamic blasphemy against the Guru and the Guru Granth Sahib.</p>
+        </div>
+        <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+          <div class="flex items-center gap-2 mb-1"><span class="chip chip-purple">Guru 8</span><h3 class="font-semibold text-white">Guru Har Kishan (1661–1664)</h3></div>
+          <p class="text-sm text-white/70">Under framed charges, he was forcibly summoned to Delhi, the imperial capital of Aurangzeb.</p>
+        </div>
+        <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+          <div class="flex items-center gap-2 mb-1"><span class="chip chip-purple">Guru 9</span><h3 class="font-semibold text-white">Guru Tegh Bahadur (1665–1675)</h3></div>
+          <p class="text-sm text-white/70">Beheaded before the public in Delhi's Chandni Chowk in 1675 for revolting against Aurangzeb. At the site of his martyrdom stands <span class="chip chip-rose">Sis Ganj Sahib Gurudwara</span>. Appointed Banda Bahadur as the military leader of the Sikhs. Credited with spreading Sikhism to <span class="chip chip-green">Bihar and Assam</span>.</p>
+        </div>
+        <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+          <div class="flex items-center gap-2 mb-1"><span class="chip chip-purple">Guru 10</span><h3 class="font-semibold text-white">Guru Gobind Singh (1675–1708)</h3></div>
+          <p class="text-sm text-white/70">Passed the Guruship of the Sikhs to the Guru Granth Sahib — the last Sikh Guru in human form. Born in Patna. Organised the Sikhs as a community of warriors, called them <span class="chip chip-yellow">Khalsa</span> in 1699. Died of complications from stab wounds inflicted by an Afghan sent by Wazir Khan, Mughal governor. Started practices for unity: initiation through baptism by the double-edged sword, carrying arms, wearing uncut hair, adopting the epithet <span class="chip chip-pink">Singh</span> as part of their name. Selected five persons called the <span class="chip chip-cyan">Panj Piyare</span> (the five beloved), who administered the pahul (amrit chakhha) to him. Compiled the supplementary granth — <span class="chip chip-orange">Daswan Padshan Ka Granth</span>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="sufism-intro">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-green mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-green"><i class="fa-solid fa-mosque"></i></div>
+        <h2 class="text-2xl font-bold text-white">Sufism — Introduction</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-compass mr-2 text-green-400"></i> Sufism is a mystical Islamic belief and movement. It aims to establish direct communion between God and man through the personal experience of mystery within Islam. The Sufi route could be traversed only under the strict observation of a spiritual guide (<span class="chip chip-rose">murshid, shaikh or pir</span>) who had himself successfully traversed it and consequently founded direct communion with God.</p>
+        <p><i class="fa-regular fa-user mr-2 text-green-400"></i> The disciple (<span class="chip chip-blue">murid</span>) evolved through the "stages" and "states" by practising spiritual exercises. Example: self-mortification (subjugation of desire by self-discipline), remembrance of God's name for concentration.</p>
+        <p><i class="fa-solid fa-music mr-2 text-green-400"></i> Sufi sect practised <span class="chip chip-orange">sama</span> (musical recital), which was aimed to induce a mystical state of ecstasy. <span class="chip chip-rose">Ulema</span> was hostile to this practice.</p>
+        <p><i class="fa-solid fa-sitemap mr-2 text-green-400"></i> The organisation of the Sufis into different orders (<span class="chip chip-purple">silsilah</span>). Example: Qadiri, Chishti and Suhrawardi etc. Hospice (<span class="chip chip-cyan">khanqah</span>) was the centre of the different activities of a Sufi order. Here, a pir imparted spiritual training to his disciples.</p>
+        <p><i class="fa-solid fa-brain mr-2 text-green-400"></i> Sufism emphasises self-discipline to gain knowledge of God. While orthodox Muslim followers emphasise external conduct, the Sufis lay stress on inner purity.</p>
+
+        <div class="divider-grad my-4"></div>
+
+        <h3 class="text-lg font-semibold text-white">Philosophy of Sufism</h3>
+        <p><i class="fa-regular fa-clock mr-2 text-green-400"></i> It had its beginning in Persia and spread into India in the 11th century. Sufi saints were preparing a more liberal movement within the framework of Islam rather than setting up a new religion. They, too, owed their allegiance to the Quran as much as the ulema did.</p>
+        <p><i class="fa-regular fa-star mr-2 text-green-400"></i> The most popular Indian Sufi saint was <span class="chip chip-purple">Khwaja Moinuddin Chishti</span>, who settled in Ajmer. Hence, Ajmer is called <span class="chip chip-yellow">'Mecca of India'</span>. His disciples are called Sufis of Chishti order. <span class="chip chip-pink">Nizamuddin Auliya</span> was a famous Sufi saint who belonged to the Chishti order. <span class="chip chip-blue">Shaikh Ismail of Lahore</span>, the first Sufi saint, started preaching his ideas. Another famous Sufi saint was <span class="chip chip-cyan">Shihabuddin Suhrawardi</span>. His branch of Sufi saints was called the Sufis of the Suhrawardi Order.</p>
+        <p><i class="fa-regular fa-heart mr-2 text-green-400"></i> Sufism emphasised the elements of love and devotion as valuable means of the realisation of God. Love of God was linked to the love of humanity, and so the Sufis believed service to humanity was equivalent to service to God.</p>
+        <p><i class="fa-solid fa-list mr-2 text-green-400"></i> Sufism emphasised other ideas: meditation, tolerance, good actions, repentance for sins, the performance of prayers and pilgrimages, fasting, suppression of passions by ascetic practices, and charity.</p>
+
+        <div class="divider-grad my-4"></div>
+
+        <h3 class="text-lg font-semibold text-white">Sufism in India</h3>
+        <p><i class="fa-regular fa-clock mr-2 text-green-400"></i> The onset of Sufism in India is said to be in the 11th and 12th centuries. Sufism had already taken on a definite shape before coming to India. The fundamental and moral principles, teachings and orders, along with the system of fasting, prayers and practice of living in khanqahs, had already been fixed.</p>
+        <p><i class="fa-solid fa-plane mr-2 text-green-400"></i> The Sufis came to India via Afghanistan of their own free will. Their popularity could be attributed to emphasis upon a pure life, divine love and service.</p>
+      </div>
+
+      <div class="mt-5">
+        <input type="checkbox" id="faq-sufi-orders-more" class="faq-checkbox">
+        <label for="faq-sufi-orders-more" class="faq-toggle flex items-center gap-3 p-4 rounded-xl bg-white/[0.03] border border-white/5">
+          <div class="bud-icon bud-icon-orange"><i class="fa-solid fa-sitemap"></i></div>
+          <div class="flex-1"><span class="text-white font-semibold">Sufi Orders or Silsilah</span></div>
+          <i class="fa-solid fa-chevron-down text-white/30"></i>
+        </label>
+        <div class="faq-content px-4">
+          <div class="pt-4 space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+            <p><i class="fa-regular fa-book mr-2 text-orange-400"></i> Abul Fazl, while writing the <span class="chip chip-yellow">Ain-i-Akbari</span>, speaks of <span class="chip chip-purple">14 silsilahs</span> of the Sufis. These silsilahs were divided into two types as <span class="chip chip-green">Ba-shara</span> and <span class="chip chip-rose">Be-shara</span>.</p>
+            <p><i class="fa-regular fa-check-circle mr-2 text-green-400"></i> <span class="chip chip-green">Ba-shara</span> followed the Sharia (Islamic Law) and its directives, i.e., namaz and roza. The Chishti, Suhrawardi, Qadiri, Firdawsi and Naqshbandi silsilahs were chief amongst them.</p>
+            <p><i class="fa-regular fa-circle-xmark mr-2 text-rose-400"></i> <span class="chip chip-rose">Be-shara</span> silsilahs were those who were not bound by the Sharia. The Qalandars belonged to this group.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="chishti">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-orange mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-orange"><i class="fa-solid fa-hand-holding-heart"></i></div>
+        <h2 class="text-2xl font-bold text-white">Chishti Order</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-flag mr-2 text-orange-400"></i> The Chishti order was established in a village called <span class="chip chip-purple">Khwaja Chishti</span> (near Herat). However, the Chishti silsilah in India was founded by <span class="chip chip-rose">Khwaja Muinuddin Chishti</span> (born 1142), who came to India around 1192, shortly after the defeat and death of Prithvi Raj Chauhan.</p>
+        <p><i class="fa-solid fa-location-dot mr-2 text-orange-400"></i> <span class="chip chip-yellow">Ajmer</span> was made the main centre for his teaching. Among the disciples of Shaikh Muinuddin (d. 1236) were <span class="chip chip-blue">Bakhtiyar Kaki</span> and his disciple <span class="chip chip-cyan">Faridud-Din Ganj-i-Shakar</span> (Baba Farid).</p>
+        <p><i class="fa-regular fa-map mr-2 text-orange-400"></i> Farid-ud-Din's activities extended to Hansi and Ajodhan (in modern Haryana and Punjab, respectively). His broad and humane outlook makes his verses found quoted in the <span class="chip chip-yellow">Adi-Granth</span> of the Sikhs. For him, serving mankind was the best way of devotion, and therefore, he worked amongst the oppressed.</p>
+        <p><i class="fa-regular fa-building-columns mr-2 text-orange-400"></i> Because of the frequent visits to the Sheikh's tomb by the emperors, <span class="chip chip-green">Ajmer became a leading pilgrim centre</span> during the Mughal times.</p>
+        <p><i class="fa-regular fa-landmark mr-2 text-orange-400"></i> A large number of people also visited the khanqah of <span class="chip chip-purple">Qutubuddin Bakhtiyar Kaki</span>. <span class="chip chip-rose">Qutub Minar</span> was dedicated to him by Sultan Iltutmish.</p>
+        <p><i class="fa-regular fa-star mr-2 text-orange-400"></i> Chishti silsilah was popularised by <span class="chip chip-cyan">Sheikh Fariduddin of Ajodhan</span> (Pattan in Pakistan). He opened up his door of love and generosity for everyone. He was called <span class="chip chip-yellow">Baba Farid</span> and was respected by Hindus and Muslims. His verses, composed in Punjabi, are quoted in the Adi Granth.</p>
+      </div>
+
+      <div class="mt-4 space-y-4">
+        <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+          <div class="flex items-center gap-2 mb-1"><span class="chip chip-pink">Key Saint</span><h3 class="font-semibold text-white">Shaikh Nizamuddin Auliya (1238-1325)</h3></div>
+          <p class="text-sm text-white/70">Baba Farid's most famous disciple. Made <span class="chip chip-blue">Delhi</span> a vital centre of the Chishti silsilah. He preferred to avoid the company of rulers and nobles and kept aloof from the state. For him, renunciation translated to the distribution of food and clothes to the poor. <span class="chip chip-rose">Amir Khusrau</span>, a noted writer, was amongst his followers.</p>
+        </div>
+        <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+          <div class="flex items-center gap-2 mb-1"><span class="chip chip-green">Key Saint</span><h3 class="font-semibold text-white">Sheikh Nasiruddin Mahmud (Chirag-i-Dilli)</h3></div>
+          <p class="text-sm text-white/70">Popularly known as <span class="chip chip-yellow">Nasiruddin Chirag-i-Dilli</span> (The Lamp of Delhi). His death in 1356, followed by the lack of a spiritual successor, made the disciples of the Chishti silsilah move out towards eastern and southern India.</p>
+        </div>
+        <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+          <div class="flex items-center gap-2 mb-1"><span class="chip chip-cyan">Key Saint</span><h3 class="font-semibold text-white">Amir Khusrau (1252-1325)</h3></div>
+          <p class="text-sm text-white/70">Follower of Nizamuddin Auliya. Took pride in being an Indian, looked at the history and culture of India as a part of his own tradition. Wrote verses in Hindi (Hindawi) and employed the Persian metre in Hindi. Created a new style called <span class="chip chip-purple">sabaq-i-Hindi</span>. Wrote <span class="chip chip-blue">Tuhfat-us-Sighr</span> and <span class="chip chip-blue">Khamsa</span>. By the 15th century, Hindi had begun to assume a definite shape and was used extensively by Bhakti saints such as Kabir.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="suhrawardi">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-cyan mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-cyan"><i class="fa-solid fa-people-roof"></i></div>
+        <h2 class="text-2xl font-bold text-white">Suhrawardi Order</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-flag mr-2 text-cyan-400"></i> Founded in India by <span class="chip chip-purple">Sheikh Bahauddin Zakariya (1182-1262)</span>, this silsilah was initially founded by <span class="chip chip-cyan">Sheikh Shihabuddin Suhrawardi</span>.</p>
+        <p><i class="fa-solid fa-location-dot mr-2 text-cyan-400"></i> A leading khanqah in <span class="chip chip-yellow">Multan</span> was set up by him, which was visited by rulers, high government officials and wealthy merchants. He openly took Iltutmish's side in his struggle against Qabacha, who then conferred the title <span class="chip chip-rose">Shaikhul Islam</span> (Leader of Islam).</p>
+        <p><i class="fa-regular fa-building mr-2 text-cyan-400"></i> The Suhrawardis maintained close contact with the state, unlike the Chishti saints. They accepted gifts, jagirs and government posts in the ecclesiastical department.</p>
+        <p><i class="fa-regular fa-list mr-2 text-cyan-400"></i> Besides these two silsilahs, other silsilahs such as the <span class="chip chip-green">Firdawsi Silsilah</span>, <span class="chip chip-orange">Qadiri Silsilah</span>, <span class="chip chip-pink">Shattari Silsilah</span>, and <span class="chip chip-purple">Naqshbandi Silsilah</span> also existed.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="qadiri">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-yellow mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-yellow"><i class="fa-solid fa-circle-nodes"></i></div>
+        <h2 class="text-2xl font-bold text-white">Qadiri Order</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-flag mr-2 text-yellow-400"></i> The Qadiriyya Silsilah, which was popular in <span class="chip chip-purple">Punjab</span>, was initiated during the Mughal rule under the teachings of <span class="chip chip-cyan">Sheikh Abdul Qadir</span> and his sons, <span class="chip chip-blue">Shaikh Niamtullah</span>, <span class="chip chip-green">Mukhdum Muhammad Jilani</span>, and <span class="chip chip-rose">Miyan Mir</span>, who had enrolled the Mughal princess <span class="chip chip-yellow">Jahanara</span> and her brother <span class="chip chip-yellow">Dara</span> as disciples.</p>
+        <p><i class="fa-regular fa-star mr-2 text-yellow-400"></i> Another prominent pir was <span class="chip chip-orange">Shah Badakhshani</span>. The pirs of this order supported the concept of <span class="chip chip-pink">Wahdat al-Wajud</span>, meaning "Unity of Existence" or "Unity of Being", which suggests God and his creation are one and similar. They dismissed Orthodox elements.</p>
+        <p><i class="fa-regular fa-scale-balanced mr-2 text-yellow-400"></i> For instance, the Chishtis held a liberal view and argued in favour of the assimilation of local traditions. At the same time, there were Naqshbandi Silsilah proponents who had the Orthodox view of Shariat and argued that through the other Silsilahs, the purity of Islam was being diluted.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="naqshbandi">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-rose mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-rose"><i class="fa-solid fa-star-and-crescent"></i></div>
+        <h2 class="text-2xl font-bold text-white">Naqshbandi Order</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-flag mr-2 text-rose-400"></i> This order, established in India by <span class="chip chip-purple">Khwaja Bahauddin Naqshbandi</span>, was later propagated by his successors, <span class="chip chip-blue">Sheikh Baqi Billah</span> and <span class="chip chip-rose">Shaikh Ahmad Sirhindi</span>.</p>
+        <p><i class="fa-regular fa-book mr-2 text-rose-400"></i> The mystics of this order stressed the observance of the Shariat and denounced all innovations or <span class="chip chip-orange">biddat</span>. They attempted to purge Islam from all liberal, and according to them, 'un-Islamic' practices.</p>
+        <p><i class="fa-solid fa-music mr-2 text-rose-400"></i> They opposed the listening of <span class="chip chip-yellow">sama</span> (religious music) and the practice of pilgrimage to the tombs of saints and strongly opposed interaction with Hindus and Shias. In fact, it was Baba Farid, the famous Sufi Saint, who maintained that devotional music was one way of coming close to God.</p>
+        <p><i class="fa-solid fa-building-columns mr-2 text-rose-400"></i> They criticised the liberal policies of <span class="chip chip-green">Akbar</span>, such as the high status accorded by Akbar to many non-Muslims, the withdrawal of the jizya, and the ban on cow slaughter.</p>
+        <p><i class="fa-regular fa-heart mr-2 text-rose-400"></i> Contrary to the Chishtis, they maintained that the relationship between man and God was that of the <span class="chip chip-pink">slave and the master</span> and not of the relation of a lover and beloved.</p>
+        <p><i class="fa-regular fa-circle-exclamation mr-2 text-rose-400"></i> The mission of the Naqshbandi saints was similar, but they emphasised the eradication of alien elements that crept in Islam from the native religions. Khwaja Kalan and his other compatriots propagated the teachings of their predecessors Ubaid ullah Ahrar and Baha ul-din.</p>
+        <p><i class="fa-regular fa-scale-balanced mr-2 text-rose-400"></i> <span class="chip chip-rose">Naqshbandi order was less tolerant</span> as compared to the Chishtis, Qadiris and Suhrawardis. The three above mentioned orders claimed themselves to be the descendants of <span class="chip chip-purple">Ali</span>, whereas the Naqshbandis traced their origin from the first caliph, <span class="chip chip-green">Abu Bakr</span>.</p>
+        <p><i class="fa-regular fa-coins mr-2 text-rose-400"></i> They wanted to convert India into an Islamic state and recommended that the Mughal kings impose <span class="chip chip-yellow">jaziya</span> (kind of tax) on the Hindu subjects. The Mughal kings, however, never acted upon their advice.</p>
+      </div>
+
+      <div class="mt-5">
+        <input type="checkbox" id="faq-sirhindi" class="faq-checkbox">
+        <label for="faq-sirhindi" class="faq-toggle flex items-center gap-3 p-4 rounded-xl bg-white/[0.03] border border-white/5">
+          <div class="bud-icon bud-icon-pink"><i class="fa-solid fa-person"></i></div>
+          <div class="flex-1"><span class="text-white font-semibold">Sheikh Ahmad Sirhindi (1564-1624)</span></div>
+          <i class="fa-solid fa-chevron-down text-white/30"></i>
+        </label>
+        <div class="faq-content px-4">
+          <div class="pt-4 space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+            <p><i class="fa-regular fa-star mr-2 text-pink-400"></i> Known as <span class="chip chip-yellow">Mujaddid Alf Thani</span> (Renewer of the Second Millennium). He was a prominent Naqshbandi saint who opposed the syncretic policies of Akbar's Din-i Ilahi.</p>
+            <p><i class="fa-regular fa-book mr-2 text-pink-400"></i> His major work is <span class="chip chip-purple">Maktubat-e-Imam Rabbani</span>, a collection of letters outlining his reformist ideas within Islam.</p>
+            <p><i class="fa-regular fa-circle-exclamation mr-2 text-pink-400"></i> He advocated for the purity of Islamic practice, opposed innovations (biddat), and called for the restoration of orthodox Sunni Islam.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="importance">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-emerald mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-emerald"><i class="fa-solid fa-scale-balanced"></i></div>
+        <h2 class="text-2xl font-bold text-white">Importance of Bhakti and Sufi Movements</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-hand-peace mr-2 text-emerald-400"></i> Bhakti movement, being a socio-religious movement, battled religious bigotry and social rigidities. It emphasised good character along with pure thinking. When society had become stagnant, a new life and strength were infused by the Bhakti saints. A new sense of confidence was awakened, and an attempt to redefine social and religious values was made.</p>
+        <p><i class="fa-regular fa-circle-check mr-2 text-emerald-400"></i> Bhakti and Sufi saints were critical of the ritualistic and superstitious aspects of the religion. They were for shedding the age-old superstitious elements of the faith and attaining salvation through pure devotion towards God. This helped in reforming the dogmatic nature of the religion.</p>
+        <p><i class="fa-solid fa-users mr-2 text-emerald-400"></i> Saints like <span class="chip chip-rose">Kabir</span> and <span class="chip chip-purple">Nanak</span> stressed the reordering of society along egalitarian lines. These saints were against the caste system and the dominance of Brahmans. Their disciples were from diverse backgrounds — for example, the disciples of <span class="chip chip-blue">Ramananda</span>. Many of the oppressed were attracted to their call to social equality.</p>
+        <p><i class="fa-regular fa-star mr-2 text-emerald-400"></i> There was no intention of founding new religions by Kabir and Nanak, but their supporters grouped as <span class="chip chip-cyan">Kabir panthis</span> and <span class="chip chip-yellow">Sikhs</span> after their deaths.</p>
+        <p><i class="fa-regular fa-flag mr-2 text-emerald-400"></i> The movements also led to the secularisation of the society and the promotion of Hindu-Muslim unity. Both Hindus, as well as Muslims, respected <span class="chip chip-rose">Saint Kabir</span>.</p>
+        <p><i class="fa-regular fa-building-columns mr-2 text-emerald-400"></i> Bhakti and Sufi saints created a new atmosphere that continued to affect the social, religious, and political life of India even in later times to come. <span class="chip chip-green">Akbar's liberal ideas</span> were a result of the atmosphere in which he was born and brought up.</p>
+        <p><i class="fa-regular fa-clock mr-2 text-emerald-400"></i> Passed down from generation to generation, Guru Nanak's preaching resulted in the growth of a separate religious group, with its different language and script <span class="chip chip-yellow">Gurmukhi</span> and religious book, <span class="chip chip-orange">Guru Granth Sahib</span>. The Sikhs grew into a daunting political force in the politics of North India under <span class="chip chip-rose">Maharaja Ranjit Singh</span>.</p>
+        <p><i class="fa-solid fa-dharmachakra mr-2 text-emerald-400"></i> The Sufi theory of <span class="chip chip-purple">Wahdat-al-Wujud</span> (Unity of Being) was extremely similar to that in the Hindu Upanishads. Many Sufi poet-saints preferred to use Hindi terms rather than Persian verses to explain concepts. Thus, Sufi poets such as <span class="chip chip-cyan">Malik Muhammad Jaisi</span> were found composing works in Hindi.</p>
+        <p><i class="fa-regular fa-book mr-2 text-emerald-400"></i> It was so common to use the terms Krishna, Radha, Gopi, Jamuna, Ganga etc., in the literature that an eminent Sufi, <span class="chip chip-blue">Mir Abdul Wahid</span>, wrote a treatise <span class="chip chip-pink">Haqaiq-i-Hindi</span> to explain their Islamic equivalents.</p>
+        <p><i class="fa-solid fa-music mr-2 text-emerald-400"></i> The famous verses and songs of the Bhakti saints served as a precursor for a musical renaissance. New musical compositions were written for group singing at kirtans. Even today, the Bhajans of <span class="chip chip-pink">Mira</span> and the Chaupais of <span class="chip chip-orange">Tulsidas</span> are recited at prayer meetings.</p>
+
+        <div class="divider-grad my-4"></div>
+
+        <h3 class="text-lg font-semibold text-white">Similarities Between Bhakti and Sufi Movements</h3>
+        <p><i class="fa-regular fa-handshake mr-2 text-emerald-400"></i> The Bhakti cult, along with Sufi movements, showed to people that Priests or ulemas are not necessary to feel the presence of God as the presence of God could also be experienced under the direction of a guru. Therefore, numerous people began to question the authority and domination of their religion by religious leaders.</p>
+        <p><i class="fa-regular fa-circle-xmark mr-2 text-emerald-400"></i> The Bhakti and the Sufi saints criticised the existence of rituals in Indian society.</p>
+        <p><i class="fa-regular fa-hand-holding-heart mr-2 text-emerald-400"></i> Both Sufi and Bhakti movements emphasised the feeling of <span class="chip chip-purple">universal brotherhood</span> and <span class="chip chip-green">religious tolerance</span>. Due to this, an environment of mutual love and respect was formed among various sections of society.</p>
+        <p><i class="fa-solid fa-language mr-2 text-emerald-400"></i> As the Bhakti and Sufi saints preached their teachings in the local language, it spurred the development of the local and vernacular languages and corresponding literature.</p>
+        <p><i class="fa-regular fa-hand-holding-hand mr-2 text-emerald-400"></i> Both the movements were functional in promoting the idea of charity and social service.</p>
+        <p><i class="fa-regular fa-building-columns mr-2 text-emerald-400"></i> Both Bhakti and Sufi saints were very popular among people. So, their shrine and tombs became a place of pilgrimage visited by both Hindus and Muslims.</p>
+      </div>
+
+      <div class="mt-5">
+        <input type="checkbox" id="faq-impact-sufi" class="faq-checkbox">
+        <label for="faq-impact-sufi" class="faq-toggle flex items-center gap-3 p-4 rounded-xl bg-white/[0.03] border border-white/5">
+          <div class="bud-icon bud-icon-purple"><i class="fa-solid fa-circle-info"></i></div>
+          <div class="flex-1"><span class="text-white font-semibold">Impact of Sufism</span></div>
+          <i class="fa-solid fa-chevron-down text-white/30"></i>
+        </label>
+        <div class="faq-content px-4">
+          <div class="pt-4 space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+            <p><i class="fa-regular fa-star mr-2 text-purple-400"></i> The Sufi movement had given a valuable contribution to Indian society. Just like the Bhakti saints were functional in breaking down the Hinduism barriers, the Sufis also worked on infusing a new liberal stance within Islam.</p>
+            <p><i class="fa-regular fa-handshake mr-2 text-purple-400"></i> The interaction among early Bhakti and Sufi ideas laid the formation for more liberal movements of the 15th century. Sant Kabir and Guru Nanak preached a non-sectarian religion on the basis of universal love.</p>
+            <p><i class="fa-regular fa-book mr-2 text-purple-400"></i> For the Sufi saints, the concept of <span class="chip chip-yellow">Wahdat-ul-Wajud</span> (Unity of Being) was a prominent idea which was promoted by <span class="chip chip-cyan">Ibn-i-Arabi (1165-1240)</span>. Ibn-i-Arabi opined that all beings are essentially one. Different religions were identical.</p>
+            <p><i class="fa-regular fa-dharmachakra mr-2 text-purple-400"></i> The Sufis and Indian yogis had quite the exchange of ideas between them. In fact, the <span class="chip chip-green">Amrita Kunda</span>, a hatha-yoga treatise, was translated into Arabic and Persian.</p>
+            <p><i class="fa-regular fa-hand-holding-heart mr-2 text-purple-400"></i> A significant contribution of the Sufis was their service towards the poorer and downtrodden people. While the Sultan and ulema were often aloof from the day-to-day problems of the people, the Sufi saints maintained close contact with the common people.</p>
+            <p><i class="fa-regular fa-user mr-2 text-purple-400"></i> <span class="chip chip-rose">Nizamuddin Auliya</span> was infamous for the distribution of gifts amongst the needy people irrespective of religion or caste. It is said that he did not take rest until he heard every visitor at the khanqah. The highest form of devotion to God, according to Sufis, was the service of mankind. They treated Hindus and Muslims alike.</p>
+            <p><i class="fa-regular fa-quote-right mr-2 text-purple-400"></i> It was said by <span class="chip chip-blue">Amir Khusrau</span> that, <em>"Though the Hindu is not like me in religion, he believes in the same things that I do"</em>.</p>
+            <p><i class="fa-regular fa-equals mr-2 text-purple-400"></i> The Sufi movement encouraged equality and brotherhood. It may be noted that the Islamic emphasis upon equality was acknowledged far more by the Sufis than by the ulema. The Sufis also denounced the ulema as their belief was such that the ulema had succumbed to the world by temptations and was moving away from the original democratic and egalitarian principles of the Quran.</p>
+            <p><i class="fa-solid fa-scale-balanced mr-2 text-purple-400"></i> A wave of social reforms was also brought about by Sufi saints.</p>
+            <p><i class="fa-solid fa-language mr-2 text-purple-400"></i> Most of the Sufi saints, who were poets, chose to write in local languages and hence contributed greatly to the growth of a rich regional literature, just like the Bhakti saints.</p>
+            <p><i class="fa-regular fa-pen-to-square mr-2 text-purple-400"></i> <span class="chip chip-orange">Baba Farid</span> recommended the usage of Punjabi for religious writings. <span class="chip chip-cyan">Shaikh Hamiduddin</span>, before him, wrote in Hindawi, with his verses being the best examples of early Hindawi translation of Persian mystical poetry. <span class="chip chip-pink">Syed Gesu Daraz</span>, who found Hindi more expressive than Persian to explain mysticism, was the first writer of Deccani Hindi.</p>
+            <p><i class="fa-regular fa-book mr-2 text-purple-400"></i> Many Sufi works written in Bengali include one of the most notable writers, <span class="chip chip-rose">Amir Khusrau (1252-1325)</span>, the follower of Nizamuddin Auliya.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="conclusion">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-indigo mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-indigo"><i class="fa-solid fa-flag-checkered"></i></div>
+        <h2 class="text-2xl font-bold text-white">Conclusion</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-star mr-2 text-indigo-400"></i> A socio-cultural movement which spanned more than 500 years — First Bhakti came from North to South then went from South to North — the process went on for several hundred years — gave rise to <span class="chip chip-yellow">Composite Culture</span> — Unity, Commonness, Identity — Nation Building.</p>
+        <p><i class="fa-regular fa-handshake mr-2 text-indigo-400"></i> The Bhakti and Sufi movements together wove a fabric of syncretic culture that transcended religious boundaries. They proved that devotion, love, and service to humanity are the truest forms of worship, irrespective of creed or caste.</p>
+        <p><i class="fa-regular fa-building-columns mr-2 text-indigo-400"></i> These movements laid the ideological foundation for a composite Indian identity, influencing not only religious thought but also literature, music, language, and social reform for centuries to come.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="saints-table">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-purple mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-purple"><i class="fa-solid fa-table"></i></div>
+        <h2 class="text-2xl font-bold text-white">Saints Comparison Table</h2>
+      </div>
+      <p class="text-white/60 text-sm mb-4">Comprehensive list of Bhakti and Sufi saints with their region, period, philosophy, and notable works.</p>
+      <div class="overflow-x-auto">
+        <table class="styled-table">
+          <thead>
+            <tr><th>Saint</th><th>Region</th><th>Period</th><th>Philosophy</th><th>Notable Works</th></tr>
+          </thead>
+          <tbody>
+            <tr><td class="saint-name">Adi Shankaracharya</td><td>Kerala</td><td>788-820</td><td>Advaita Vedanta, non-dualism</td><td>Brahmasutra Bhashya, Upanishad Bhashyas, Vivekachudamani</td></tr>
+            <tr><td class="saint-name">Ramanujacharya</td><td>Tamil Nadu</td><td>1017-1137</td><td>Vishishtadvaita (qualified non-dualism)</td><td>Sri Bhashya, Vedartha Sangraha, Gita Bhashya</td></tr>
+            <tr><td class="saint-name">Gnyaneshwar</td><td>Maharashtra</td><td>1275-1296</td><td>Unity of God and individual soul</td><td>Dnyaneshwari, Amrutanubhav</td></tr>
+            <tr><td class="saint-name">Namdev</td><td>Maharashtra</td><td>1270-1350</td><td>Devotion to Vithoba (Krishna)</td><td>Abhangas</td></tr>
+            <tr><td class="saint-name">Baba Farid</td><td>Punjab</td><td>1173-1266</td><td>Inner purity, devotion to God, Chishti Order</td><td>Verses in Adi Granth</td></tr>
+            <tr><td class="saint-name">Khwaja Moinuddin Chishti</td><td>Ajmer, Rajasthan</td><td>1141-1236</td><td>Love, tolerance, openness, Chishti Order of Sufism</td><td>—</td></tr>
+            <tr><td class="saint-name">Nizamuddin Auliya</td><td>Delhi</td><td>1238-1325</td><td>Love for God and all creations, charity, humility</td><td>Fawaid-ul-Fuad</td></tr>
+            <tr><td class="saint-name">Amir Khusro</td><td>Delhi</td><td>1253-1325</td><td>Sufi mysticism combined with local culture</td><td>Tuhfat-us-Sighr, Khamsa</td></tr>
+            <tr><td class="saint-name">Ramananda</td><td>North India</td><td>1300-1380</td><td>Worship of Lord Rama and Vishnu, rejection of caste distinctions</td><td>—</td></tr>
+            <tr><td class="saint-name">Kabir</td><td>Varanasi, North India</td><td>1440-1518</td><td>Nirguna (formless) concept of God, criticism of rituals and caste system</td><td>Kabir Bijak, Kabir Granthavali</td></tr>
+            <tr><td class="saint-name">Ravidas</td><td>Varanasi, North India</td><td>1450-1520</td><td>Casteless society, devotion to a formless God</td><td>Numerous bhajans</td></tr>
+            <tr><td class="saint-name">Meera Bai</td><td>Rajasthan</td><td>1498-1547</td><td>Devotion to Lord Krishna, expressed love through poems and songs</td><td>Numerous bhajans</td></tr>
+            <tr><td class="saint-name">Surdas</td><td>North India</td><td>1478-1583</td><td>Devotion to Lord Krishna</td><td>Sursagar, Sur Saravali, Sahitya Lahari</td></tr>
+            <tr><td class="saint-name">Tulsidas</td><td>North India</td><td>1532-1623</td><td>Devotion to Lord Rama, emphasized bhakti</td><td>Ramcharitmanas, Hanuman Chalisa</td></tr>
+            <tr><td class="saint-name">Chaitanya Mahaprabhu</td><td>Bengal and Odisha</td><td>1486-1534</td><td>Worship of Lord Krishna, congregational chanting (sankirtan)</td><td>Siksastakam</td></tr>
+            <tr><td class="saint-name">Eknath</td><td>Maharashtra</td><td>1533-1599</td><td>Unity of God, devotion, self-realization</td><td>Eknathi Bhagavata, Rukmini Swayamvara</td></tr>
+            <tr><td class="saint-name">Sheikh Salim Chishti</td><td>Fatehpur Sikri, U.P.</td><td>1478-1572</td><td>Blessings and prophecies, Chishti Order</td><td>—</td></tr>
+            <tr><td class="saint-name">Sheikh Ahmad Sirhindi</td><td>Punjab</td><td>1564-1624</td><td>Reformist ideas within Islam, opposed syncretism of Akbar's Din-i Ilahi</td><td>Maktubat-e-Imam Rabbani</td></tr>
+            <tr><td class="saint-name">Hazrat Shah Jalal</td><td>Sylhet, Bengal</td><td>1271-1346</td><td>Promoted Islam through teachings and simplicity</td><td>—</td></tr>
+            <tr><td class="saint-name">Tukaram</td><td>Maharashtra</td><td>1608-1649</td><td>Devotion to Vithoba (Krishna), emphasized the simplicity of devotion</td><td>Various Abhangas</td></tr>
+            <tr><td class="saint-name">Guru Nanak</td><td>Punjab</td><td>1469-1539</td><td>Founded Sikhism, preached unity of God and equality of all humans</td><td>Japji Sahib</td></tr>
+            <tr><td class="saint-name">Shankaradeva</td><td>Assam</td><td>1449-1568</td><td>Promoted devotion to Lord Krishna, rejected caste distinctions</td><td>Kirtan Ghosa, Bhakti Ratnavali</td></tr>
+            <tr><td class="saint-name">Ramprasad Sen</td><td>Bengal</td><td>1718-1775</td><td>Devotion to Goddess Kali, expressed through devotional songs</td><td>Various devotional songs (Shyama Sangeet)</td></tr>
+            <tr><td class="saint-name">Bulleh Shah</td><td>Punjab</td><td>1680-1757</td><td>Promoted Sufi philosophy of divine love and human equality</td><td>Kafi poetry</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider-grad my-8"></div>
+  <div class="text-center text-white/20 text-xs py-6">
+    <i class="fa-regular fa-copyright mr-1"></i> BPSC Medieval Indian History — <a href="med_ch5_part1.html" class="text-white/30 hover:text-white/60 transition">← Chapter 5 Part 1</a> &middot; <a href="med_ch6_part1.html" class="text-white/30 hover:text-white/60 transition">Chapter 6 Part 1 →</a>
+  </div>
+</div>
+
+<a id="scrollTopBtn" class="scroll-top" href="#" onclick="window.scrollTo({top:0,behavior:'smooth'});return false">
+  <i class="fa-solid fa-arrow-up"></i>
+</a>
+
+<script>
+window.addEventListener('scroll',function(){
+  var h = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+  var p = (window.scrollY / h) * 100;
+  document.getElementById('progress-bar').style.width = p + '%';
+  document.getElementById('scrollTopBtn').classList.toggle('visible', window.scrollY > 400);
+});
+</script>
+</body>
+</html>

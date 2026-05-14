@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mughal Empire — Part 2 | BPSC Medieval History</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+*{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;background:#0a0a0f;background-image:radial-gradient(ellipse at 20% 50%,rgba(72,0,255,0.05) 0%,transparent 50%),radial-gradient(ellipse at 80% 50%,rgba(255,0,128,0.05) 0%,transparent 50%);min-height:100vh}
+.gradient-text{background:linear-gradient(135deg,#f093fb,#f5576c,#4facfe,#00f2fe,#43e97b);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;background-size:300% 300%;animation:gradientShift 4s ease infinite}
+@keyframes gradientShift{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+.glow-card{background:linear-gradient(145deg,rgba(255,255,255,0.05),rgba(255,255,255,0.02));backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,0.06);transition:all .4s cubic-bezier(.175,.885,.32,1.275)}
+.glow-card:hover{transform:translateY(-4px);border-color:rgba(255,255,255,0.15);box-shadow:0 20px 60px -12px rgba(0,0,0,0.5)}
+.accent-pink{border-left:3px solid #f5576c}.accent-blue{border-left:3px solid #4facfe}.accent-green{border-left:3px solid #43e97b}.accent-purple{border-left:3px solid #a855f7}.accent-orange{border-left:3px solid #fb923c}.accent-cyan{border-left:3px solid #22d3ee}.accent-yellow{border-left:3px solid #fbbf24}.accent-rose{border-left:3px solid #f43f5e}.accent-indigo{border-left:3px solid #6366f1}.accent-emerald{border-left:3px solid #34d399}
+.bud-icon{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:10px;font-size:16px}
+.bud-icon-pink{background:rgba(245,87,108,0.15);color:#f5576c}.bud-icon-blue{background:rgba(79,172,254,0.15);color:#4facfe}.bud-icon-green{background:rgba(67,233,123,0.15);color:#43e97b}.bud-icon-purple{background:rgba(168,85,247,0.15);color:#a855f7}.bud-icon-orange{background:rgba(251,146,60,0.15);color:#fb923c}.bud-icon-cyan{background:rgba(34,211,238,0.15);color:#22d3ee}.bud-icon-yellow{background:rgba(251,191,36,0.15);color:#fbbf24}.bud-icon-rose{background:rgba(244,63,94,0.15);color:#f43f5e}.bud-icon-indigo{background:rgba(99,102,241,0.15);color:#6366f1}.bud-icon-emerald{background:rgba(52,211,153,0.15);color:#34d399}
+.faq-checkbox{display:none}
+.faq-content{max-height:0;overflow:hidden;transition:max-height .5s ease,opacity .4s ease;opacity:0}
+.faq-checkbox:checked~.faq-content{max-height:5000px;opacity:1}
+.faq-checkbox:checked~.faq-toggle .fa-chevron-down{transform:rotate(180deg)}
+.faq-toggle{cursor:pointer;user-select:none}
+.faq-toggle .fa-chevron-down{transition:transform .4s ease}
+.chip{display:inline-block;padding:.2rem .7rem;border-radius:999px;font-size:.7rem;font-weight:600;letter-spacing:.02em}
+.chip-pink{background:rgba(245,87,108,0.15);color:#f5576c;border:1px solid rgba(245,87,108,0.25)}
+.chip-blue{background:rgba(79,172,254,0.15);color:#4facfe;border:1px solid rgba(79,172,254,0.25)}
+.chip-green{background:rgba(67,233,123,0.15);color:#43e97b;border:1px solid rgba(67,233,123,0.25)}
+.chip-purple{background:rgba(168,85,247,0.15);color:#a855f7;border:1px solid rgba(168,85,247,0.25)}
+.chip-orange{background:rgba(251,146,60,0.15);color:#fb923c;border:1px solid rgba(251,146,60,0.25)}
+.chip-cyan{background:rgba(34,211,238,0.15);color:#22d3ee;border:1px solid rgba(34,211,238,0.25)}
+.chip-yellow{background:rgba(251,191,36,0.15);color:#fbbf24;border:1px solid rgba(251,191,36,0.25)}
+.chip-rose{background:rgba(244,63,94,0.15);color:#f43f5e;border:1px solid rgba(244,63,94,0.25)}
+.chip-emerald{background:rgba(52,211,153,0.15);color:#34d399;border:1px solid rgba(52,211,153,0.25)}
+.chip-indigo{background:rgba(99,102,241,0.15);color:#6366f1;border:1px solid rgba(99,102,241,0.25)}
+.divider-grad{height:2px;background:linear-gradient(90deg,transparent,rgba(255,255,255,0.1),transparent)}
+.prog-bar{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,#f5576c,#4facfe,#43e97b,#a855f7,#fbbf24);background-size:200% 100%;animation:shimmer 2s linear infinite;z-index:9999;transition:width .3s ease}
+@keyframes shimmer{0%{background-position:0% 0%}100%{background-position:200% 0%}}
+.toc-link{color:rgba(255,255,255,0.6);transition:all .3s ease;font-size:.85rem;padding:.3rem .75rem;border-radius:6px;display:block}
+.toc-link:hover{color:#fff;background:rgba(255,255,255,0.05);text-decoration:none}
+.scroll-top{position:fixed;bottom:2rem;right:2rem;width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,#f5576c,#4facfe);color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.2rem;box-shadow:0 8px 32px rgba(245,87,108,0.3);transition:all .4s ease;opacity:0;transform:translateY(20px);pointer-events:none;z-index:9999}
+.scroll-top.visible{opacity:1;transform:translateY(0);pointer-events:auto}
+.scroll-top:hover{transform:translateY(-4px);box-shadow:0 12px 40px rgba(245,87,108,0.5)}
+</style>
+</head>
+<body>
+
+<div id="progress-bar" class="prog-bar" style="width:0%"></div>
+
+<div class="max-w-5xl mx-auto px-4 py-8">
+  <div class="text-center mb-12">
+    <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10 text-xs text-white/50 mb-4">
+      <i class="fa-regular fa-bookmark text-orange-400"></i> Medieval Indian History — Chapter 6
+    </div>
+    <h1 class="text-4xl md:text-5xl font-black gradient-text leading-tight mb-3">
+      <i class="fa-solid fa-chess-king mr-3" style="-webkit-text-fill-color:initial;background:linear-gradient(135deg,#f093fb,#f5576c);-webkit-background-clip:text;background-clip:text"></i>
+      Mughal Empire &mdash; Part 2
+    </h1>
+    <p class="text-white/40 text-sm md:text-base max-w-xl mx-auto">
+      <i class="fa-regular fa-circle-info mr-1"></i> Jahangir &middot; Shah Jahan &middot; Aurangzeb &middot; Administration &middot; Decline &middot; Part 2
+    </p>
+  </div>
+
+  <div class="divider-grad my-8"></div>
+
+  <details class="bg-white/[0.03] rounded-2xl border border-white/10 mb-4 overflow-hidden group">
+    <summary class="flex items-center gap-3 p-5 cursor-pointer hover:bg-white/[0.02] transition-colors list-none marker:hidden">
+      <div class="bud-icon bud-icon-orange"><i class="fa-solid fa-list"></i></div>
+      <div class="flex-1"><span class="text-white font-semibold text-lg">Contents</span></div>
+      <i class="fa-solid fa-chevron-down text-white/30 group-open:rotate-180 transition-transform duration-300"></i>
+    </summary>
+    <div class="px-5 pb-5 grid grid-cols-1 md:grid-cols-2 gap-1">
+      <a href="#jahangir" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-pink-400"></i>Jahangir (1605–1627)</a>
+      <a href="#jahangir-nur" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-pink-400"></i>Nur Jahan &amp; Court Factions</a>
+      <a href="#jahangir-rebellion" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-pink-400"></i>Khurram's Revolt</a>
+      <a href="#shah-jahan" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-blue-400"></i>Shah Jahan (1627–1658)</a>
+      <a href="#shah-jahan-art" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-blue-400"></i>Art, Culture &amp; Architecture</a>
+      <a href="#shah-jahan-succession" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-blue-400"></i>War of Succession &amp; Decline</a>
+      <a href="#aurangzeb" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-green-400"></i>Aurangzeb (1658–1707)</a>
+      <a href="#aurangzeb-deccan" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-green-400"></i>Deccan Policy</a>
+      <a href="#aurangzeb-religious" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-green-400"></i>Religious Policy</a>
+      <a href="#aurangzeb-rajput" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-green-400"></i>Rajput Policy</a>
+      <a href="#ahom-conflicts" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-green-400"></i>Ahom-Mughal Conflicts</a>
+      <a href="#later-mughals" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-rose-400"></i>The Later Mughals (1707–1858)</a>
+      <a href="#mughal-admin" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-purple-400"></i>Mughal Administration</a>
+      <a href="#mughal-economy" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-orange-400"></i>Mughal Economy &amp; Trade</a>
+      <a href="#mughal-foreign" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-orange-400"></i>Mughal Foreign Policy</a>
+      <a href="#art-architecture" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-cyan-400"></i>Art &amp; Architecture</a>
+      <a href="#mughal-painting" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-cyan-400"></i>Mughal Painting</a>
+      <a href="#music" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-cyan-400"></i>Music in the Mughal Empire</a>
+      <a href="#literature" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-cyan-400"></i>Literature</a>
+      <a href="#downfall" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-rose-400"></i>Downfall of the Mughal Empire</a>
+    </div>
+  </details>
+
+  <section id="jahangir">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-pink mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-pink"><i class="fa-solid fa-crown"></i></div>
+        <h2 class="text-2xl font-bold text-white">Jahangir (1605–1627)</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-calendar mr-2 text-pink-400"></i> After Akbar died in 1605, Prince Salim succeeded with the title <span class="chip chip-rose">Jahangir (Conqueror of World)</span>. His reign witnessed several rebellions. His son <span class="chip chip-cyan">Khusrau</span> revolted but was defeated and imprisoned. Jahangir beheaded the fifth Sikh guru, <span class="chip chip-purple">Guru Arjun</span>. He established friendly relations with Mewar, and thus finally, all Rajput kingdoms accepted Mughal Sovereignty.</p>
+        <p><i class="fa-solid fa-flag mr-2 text-pink-400"></i> Mughals permanently lost <span class="chip chip-blue">Kandahar</span> to Persians during Jahangir's rule. In <span class="chip chip-green">1608</span>, the East India Company (EIC) sent <span class="chip chip-purple">Captain William Hawkins</span> to the court of the Mughal king Jahangir to obtain royal patronage. He succeeded in getting a royal permit to set up its factories at several places on the Western Indian coast. After that, in <span class="chip chip-blue">1615</span>, <span class="chip chip-purple">Sir Thomas Roe</span> was sent by King James I of England to Jahangir's court with a request for more concession for the company. Roe was very diplomatic and thus successfully secured a royal charter providing the Company freedom to trade in the entire territory of Mughal.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="jahangir-nur">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-pink mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-pink"><i class="fa-solid fa-venus"></i></div>
+        <h2 class="text-2xl font-bold text-white">Nur Jahan &amp; Court Factions</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-calendar mr-2 text-pink-400"></i> In <span class="chip chip-green">1611</span>, Jahangir married <span class="chip chip-rose">Mehrunnisa</span>, called as <span class="chip chip-purple">Nur Jahan (Light of World)</span>. Her father <span class="chip chip-cyan">Itimaduddauala</span>, was a respected person. He was offered the post of chief diwan. Other members of her family additionally benefited from this alliance. Nur Jahan's elder brother <span class="chip chip-blue">Asaf Khan</span> was given the post of Khan-i-Saman, a post reserved for the nobles. In <span class="chip chip-green">1612</span>, Asaf Khan's daughter, Arjumand Banu lady (later called <span class="chip chip-rose">Mumtaj</span>), married Jahangir's third son, <span class="chip chip-purple">Khurram</span> (later known as Shah Jahan). Some historians believed that Nur Jahan formed a group of "junta", leading to two factions in the Mughal court. This drove Shah Jahan into revolt against his father in <span class="chip chip-blue">1622</span> as he felt that Jahangir was fully under Nur Jahan's influence. However, it is clear that Nur Jahan led the royal household and set new fashions based on Persian traditions. She persuaded Persian art and culture in the court. She was a persistent companion of Jahangir and even joined him in his hunting.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="jahangir-rebellion">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-pink mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-pink"><i class="fa-solid fa-handcuffs"></i></div>
+        <h2 class="text-2xl font-bold text-white">Khurram's Revolt</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-star mr-2 text-pink-400"></i> The rise of Shah Jahan was owing to his ambitions. He rose in rebellion against his father, who instructed him to go to Kandahar. This rebellion disturbed the activities of the empire for four years. After Jahangir died in <span class="chip chip-rose">1627</span>, Shah Jahan reached Agra with the help of the nobles and the army. Nur Jahan was granted a pension and lived a retired life till her death eighteen years later.</p>
+      </div>
+
+      <details class="mt-4 bg-white/[0.03] rounded-xl border border-white/5 overflow-hidden">
+        <summary class="flex items-center gap-3 p-4 cursor-pointer hover:bg-white/[0.02] transition-colors list-none marker:hidden">
+          <i class="fa-regular fa-circle-question text-pink-400"></i>
+          <span class="text-white/80 text-sm font-medium">Jahangir's Artistic Patronage</span>
+          <i class="fa-solid fa-chevron-down text-white/30 ml-auto transition-transform duration-300"></i>
+        </summary>
+        <div class="px-4 pb-4 text-white/60 text-sm space-y-2">
+          <p>Jahangir was a great patron of the arts, especially painting. During his time, portrait painting and the painting of animals had developed. <span class="chip chip-cyan">Mansur</span> was a great name in this field. The mausoleum of Akbar at Sikandra near Agra, started by Akbar and completed by Jahangir, includes some Buddhist architectural elements. The tomb of <span class="chip chip-purple">Itimad-Ud-Daulah</span> (father of Nur Jahan), built by Mughal queen Nur Jahan during Jahangir's reign, was the first Mughal building built entirely with white marble. Jahangir wrote his autobiography as <span class="chip chip-rose">Tuzuk-i-Jahangir</span>.</p>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <section id="shah-jahan">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-blue mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-blue"><i class="fa-solid fa-crown"></i></div>
+        <h2 class="text-2xl font-bold text-white">Shah Jahan (1627–1658)</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-calendar mr-2 text-blue-400"></i> The French traveller <span class="chip chip-purple">Tavernier</span> paid a visit during Shah Jahan's reign. He described Shah Jahan as the king who had a Universal sense of security as well as a sense of justice. Since he was a jeweller by profession, he calculated the cost of the Peacock Throne of Shah Jahan around <span class="chip chip-rose">6.5 million sterling</span>.</p>
+        <p><i class="fa-solid fa-handcuffs mr-2 text-blue-400"></i> Shah Jahan also executed his brothers and nephews to rule without having to face any competition.</p>
+        <p><i class="fa-solid fa-flag mr-2 text-blue-400"></i> He launched a prolonged campaign in the northwest frontier to recover <span class="chip chip-rose">Kandahar</span> and other ancestral lands but failed. The Mughal army lost more than five thousand lives during the successive invasions between <span class="chip chip-blue">1639 and 1647</span>. His Deccan policy was more or less successful. Shah Jahan defeated the forces of Ahmadnagar and annexed the region. Both Bijapur and Golkonda signed a treaty with the emperor. He carved four Mughal provinces in the Deccan — <span class="chip chip-purple">Khandesh, Berar, Telangana and Daulatabad</span> and put them under the control of his son <span class="chip chip-cyan">Aurangazeb</span>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="shah-jahan-art">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-blue mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-blue"><i class="fa-solid fa-palette"></i></div>
+        <h2 class="text-2xl font-bold text-white">Art, Culture &amp; Architecture of Shah Jahan</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-star mr-2 text-blue-400"></i> Shah Jahan was a great patron of the arts. During his reign, the Mughal Empire became a prosperous centre of arts, crafts and architecture. The emperor's love for architecture is legendary; some of the nation's most well-known architectural and artistic accomplishments were undertaken during his reign.</p>
+        <p><i class="fa-solid fa-building-columns mr-2 text-blue-400"></i> The Red Fort, Taj Mahal, the Jama Masjid in Delhi, and the Shalimar Gardens of Lahore are examples of Mughal architecture that survive today.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="shah-jahan-succession">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-blue mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-blue"><i class="fa-solid fa-people-arrows"></i></div>
+        <h2 class="text-2xl font-bold text-white">War of Succession &amp; Decline</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-clock mr-2 text-blue-400"></i> Towards the end of <span class="chip chip-rose">1657</span>, Shah Jahan fell ill at Delhi for some time but later recovered. However, the princes started fighting for the Mughal throne. The last years of Shah Jahan's rule were shadowed by a war of succession among his sons — <span class="chip chip-purple">Dara Shikoh</span> (crown prince), <span class="chip chip-cyan">Aurangazeb</span> (governor of Deccan), <span class="chip chip-green">Shuja</span> (governor of Bengal), and <span class="chip chip-orange">Murad Baksh</span> (governor of Malwa and Gujarat). Aurangazeb emerged victorious in this struggle and forced Shah Jahan to surrender. He entered the Agra fort after overcoming Dara. He forced Shah Jahan to surrender. Shah Jahan was cramped to the female apartments in the Agra fort and strictly put under vigil. However, he was not ill-treated. Shah Jahan lived for eight long years where his daughter <span class="chip chip-rose">Jahanara</span> lived with together. He died in <span class="chip chip-rose">1666</span> and was buried beside his wife's grave in the Taj Mahal.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="aurangzeb">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-green mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-green"><i class="fa-solid fa-crown"></i></div>
+        <h2 class="text-2xl font-bold text-white">Aurangzeb (1658–1707)</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-calendar mr-2 text-green-400"></i> Aurangzeb was considered one of the ablest of the Mughal kings. He adopted the regnal title <span class="chip chip-rose">Alamgir (Persian: "Conqueror of the World")</span>. His military campaigns in his first to ten years of reign were an excellent success. He suppressed the minor revolts, but he faced severe difficulties within the latter part of his reign. The <span class="chip chip-purple">Jats and Satnamis</span> and conjointly the <span class="chip chip-cyan">Sikhs</span> revolted against him. His harsh religious policy induced these revolts.</p>
+        <p><i class="fa-solid fa-person mr-2 text-green-400"></i> In his private life, Aurangzeb was diligent and disciplined. He was very simple in food and dress. He earned money for his personal expenses by copying the Quran and selling those copies. He did not drink wine. He was learned and skilled in Arabic and Persian languages. He was a book lover. He was devoted to his religion and performed prayers five times a day. He strictly observed Ramzan fasting.</p>
+        <p><i class="fa-solid fa-book mr-2 text-green-400"></i> The <span class="chip chip-purple">Fatawa-e-Alamgiri</span> was compiled by Aurangzeb. Aurangzeb was among the few monarchs to have fully established Sharia law and Islamic economics throughout the Indian subcontinent. Aurangzeb was called <span class="chip chip-rose">"Zinda Pir"</span> due to his simple living and high thinking.</p>
+        <p><i class="fa-solid fa-triangle-exclamation mr-2 text-yellow-400"></i> In the political field, Aurangzeb committed serious mistakes. He misjudged the true nature of the Maratha movement and antagonised them. Also, he failed to resolve the Maratha problem and left an open sore. His policy towards the Shia Deccan Sultanates also turned out to be wrong. His religious policy was also not productive. Aurangzeb was an orthodox Sunni Muslim. However, his move to apply his religious thought rigidly in a non-Muslim society was a failure. His aggressive policies towards non-Muslims did not help him to support the Muslims to his side. On the other hand, it reinforced the political enemies of the Mughal Empire. Under his reign, the Mughal Empire reached its greatest extent, although his policies helped lead to its dissolution. When Aurangzeb died after a rule of nearly <span class="chip chip-rose">49 years</span>. The Mughal Empire was confronted with several challenging problems. His successors failed to cope with them, which led to the empire's collapse in the mid-18th century.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="aurangzeb-deccan">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-green mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-green"><i class="fa-solid fa-map-location-dot"></i></div>
+        <h2 class="text-2xl font-bold text-white">Deccan Policy of Aurangzeb</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-star mr-2 text-green-400"></i> During the reign of Aurangzeb, the Mughal Deccan policy was characterised by elements of continuity and change. For the first three decades of his reign, the Deccan policy remained primarily similar to his predecessors, and after that, some changes were witnessed. He had lived in Deccan for many years as Mughal governor. Hence, he was aware of the geopolitical scenario prevailing in Deccan. During the reign of Aurangzeb, the rise of Marathas influenced the Mughal Deccan policy. Under the leadership of <span class="chip chip-rose">Shivaji</span>, the Marathas emerged as the dominant political force. Hence Mughals had to launch several military campaigns against Marathas.</p>
+        <p><i class="fa-regular fa-handshake mr-2 text-green-400"></i> In <span class="chip chip-blue">1665</span> <span class="chip chip-purple">Raja Jaya Singh</span> signed the 'Treaty of Purandhar' with Shivaji; this treaty revealed the possibility of a Deccan challenge, but when Shivaji visited Agra, the short-sighted and high-handed behaviour of Aurangzeb ruined the relations badly. Aurangzeb applied his great-grandfather Akbar's recipe for conquest: defeat one's enemies, reconcile them and place them in imperial service. Thus, Shivaji was defeated, called to Agra for reconciliation (<span class="chip chip-green">1666</span>), and given an imperial rank. The plan broke down, however; Shivaji fled to the Deccan and died, in <span class="chip chip-rose">1680</span>, as the ruler of an independent Maratha kingdom. In <span class="chip chip-blue">1686</span>, Bizapur and in <span class="chip chip-blue">1687</span> Golkonda were annexed by Aurangzeb because they believed that these states supported Marathas to keep the Mughals busy and away from their territories. The annexation of Bijapur and Golkonda allowed Marathas to gain greater political influence.</p>
+        <p><i class="fa-solid fa-crossed-swords mr-2 text-green-400"></i> In <span class="chip chip-blue">1689</span>, Maratha king <span class="chip chip-cyan">Sambaji</span> was captured by Aurangzeb. This was the height of Aurangzeb's success in Deccan, but the unmindful act of executing Sambaji pushed the Mughal empire into a serious crisis known as <span class="chip chip-rose">Deccan Ulcer</span>. The combined effect of all these developments seriously affected the peace and stability in the Mughal Empire and triggered its disintegration.</p>
+        <p><i class="fa-regular fa-clock mr-2 text-green-400"></i> In the first half of his rule, which lasted until about <span class="chip chip-blue">1680</span>, Aurangzeb was a Muslim monarch of a mixed Hindu-Muslim empire. Though he was generally disliked by many for his ruthlessness and orthodox policies, still he was feared and respected by many for his vigour and skill. During this period, he diverted his attention towards safeguarding the northwest region from Central Asian Turks and Persians and less so with the Maratha chief Shivaji, who twice plundered the great port of <span class="chip chip-purple">Surat (1664, 1670)</span>. Then, to contain the spread of the Marathas, Aurangzeb decided to invade Bijapur and Golconda in <span class="chip chip-cyan">1686-87</span>. Aurangzeb defeated Sikandar Shah of Bijapur and annexed the Bijapur kingdom. After this, he proceeded against Golkonda and eliminated the Qutb Shahi dynasty. Destruction of Deccan Kingdoms brought Mughals and Marathas face to face, which ensued confrontation between these two powers. In addition, his Deccan campaigns exhausted the Mughal treasury.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="aurangzeb-religious">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-green mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-green"><i class="fa-solid fa-hands-praying"></i></div>
+        <h2 class="text-2xl font-bold text-white">Religious Policy of Aurangzeb</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-star mr-2 text-green-400"></i> He was an ardent Sunni Muslim and a champion of Sunni orthodoxy and not tolerant towards Shia. This prompted him to enforce the Quranic laws strictly. To his mind, every pious Muslim must carry on <span class="chip chip-rose">Jihad</span>, i.e., holy war against <span class="chip chip-blue">Dar-ul-Harb</span>, i.e., the land of the non-Muslims, till they were turned into <span class="chip chip-green">Dar-ul-Islam</span>, i.e. land of Islam. He established a separate department to enforce moral codes under an officer called <span class="chip chip-purple">Muhtasib</span>. The use of bhang and other drugs was prohibited. Drinking was prohibited. Aurangazeb forbade music in the Mughal court. He discontinued the practice of <span class="chip chip-rose">Jharokha darshan</span> (addressing the public from the balcony). He discontinued the practice of inscribing the Kalima on the coins. He also banned the <span class="chip chip-cyan">Nauroj festival</span> (a Parsi New Year's Day). At first, he banned the construction of new Hindu temples and the repair of old temples. Then started destroying it. The celebrated temples at Benares and Mathura lost their charms. He re-imposed <span class="chip chip-rose">jizya and pilgrim tax</span>. Aurangzeb even punished the Sufi saints because of their liberal religious views. Aurangzeb was also against the Sikhs, and he executed the ninth Sikh Guru <span class="chip chip-purple">Guru Teg Bahadur</span>. Because of his religious policy, the Rajputs, the Jats of Mathura, the Satnamis of Mewars, the Marathas and Sikhs turned into the enemies of the Mughal Empire. Aurangzeb made the grave mistake of identifying his religion with the state, which generated a feeling of discontent among different sections of the people. Even during his lifetime, it distracted his energies and became the major cause of the decline and fall of the empire.</p>
+      </div>
+
+      <details class="mt-4 bg-white/[0.03] rounded-xl border border-white/5 overflow-hidden">
+        <summary class="flex items-center gap-3 p-4 cursor-pointer hover:bg-white/[0.02] transition-colors list-none marker:hidden">
+          <i class="fa-regular fa-circle-question text-green-400"></i>
+          <span class="text-white/80 text-sm font-medium">Impact of Aurangzeb's Religious Policy</span>
+          <i class="fa-solid fa-chevron-down text-white/30 ml-auto transition-transform duration-300"></i>
+        </summary>
+        <div class="px-4 pb-4 text-white/60 text-sm space-y-2">
+          <p>Aurangzeb's religious policy reversed Akbar's policy of religious tolerance. Key impacts: (1) Re-imposition of jizya alienated Hindus; (2) Temple destruction at Benares and Mathura caused deep resentment; (3) Execution of Guru Teg Bahadur turned Sikhs into enemies; (4) Ban on music, Jharokha darshan, and Nauroj reduced cultural patronage; (5) The Rajputs, Marathas, Jats, Satnamis, and Sikhs all turned against the Mughal Empire; (6) Identifying religion with the state proved disastrous for the unity of the multi-religious empire.</p>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <section id="aurangzeb-rajput">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-green mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-green"><i class="fa-solid fa-handshake"></i></div>
+        <h2 class="text-2xl font-bold text-white">Aurangzeb's Rajput Policy</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-clock mr-2 text-green-400"></i> Aurangzeb was the last prominent Mughal Emperor. He ruled for almost 50 years. He was one of the most capable Mughal emperors, and several changes were witnessed in the policies and outlook. Rajput relations also witnessed some changes, but these changes didn't represent a sharp break from the past.</p>
+        <p><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i> <strong class="text-white/90">Phase I (1658-67):</strong> Friendly and cordial relation was maintained. Rajputs fought against Aurangzeb taking the side of Dara. Aurangzeb emerged victoriously, and they were pardoned. Degree of warmth in Mughal-Rajput relations in the first ten years.</p>
+        <p><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i> <strong class="text-white/90">Phase II (1667-78):</strong> Elements of distrust emerged because of the suspicious mindset of Aurangzeb. In <span class="chip chip-cyan">1660</span> Rana Raj Singh of Mewar attacked Mughal protected his neighbouring Kishanghar, and forcibly married the sister of Raja of Kishangarh. In <span class="chip chip-cyan">1663</span>, Shivaji attacked the Mughal camp in Pune. Commander Sayesta Khan got injured. Jaswant Singh was responsible for the safety of Mughal Camp. In <span class="chip chip-cyan">1666</span>, Shivaji escaped from Agra, where he was kept in captivity of Kumar Ram Singh, son of Raja Jaya Singh. In <span class="chip chip-cyan">1667</span>, Raja Jaya Singh died. He was the most capable Rajput noble. During this period, the Mughal empire started facing new challenges in the form of revolts of Jats, Satnamis, and Ahoms. Rajput nobles were sent away from the capital. Ram Singh was sent to Bengal. Jaswant Singh was sent to North-West Frontier Province. Though distrust in heart and mind is not reflected much externally.</p>
+        <p><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i> <strong class="text-white/90">Phase III (1678-78):</strong> Mughal-Rajput relations reach their lowest point during this time. Distrust prevailing in mind and heart converted into full-fledged military conflict. In <span class="chip chip-cyan">1678</span>, Raja Jashwanth Singh died without leaving any male heir. According to Mughal practice, the state of Mewar was annexed by Aurangzeb, and he tried to sell it to the opponent of the Jaswant family. After a few months, posthumous son <span class="chip chip-rose">Ajit Singh</span> was born to Jashwanth Singh, but Aurangzeb refused to accept him as a genuine heir. This attitude triggered the anti-Mughal revolt in Mewar.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="ahom-conflicts">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-green mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-green"><i class="fa-solid fa-crossed-swords"></i></div>
+        <h2 class="text-2xl font-bold text-white">Ahom-Mughal Conflicts</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-star mr-2 text-green-400"></i> In the 13th century, Tai people migrated to the Brahmaputra valley, establishing the Ahom kingdom. In the 16th century, they expanded their territory by absorbing neighbouring kingdoms. The Ahoms' relationship with the Mughals was hostile due to Mughal alliances with Ahom enemies and their advance in the northeast. Ahom–Mughal conflicts refers to the series of 17th-century conflicts between the Ahoms and the Mughals over the control of the Brahmaputra valley. It began soon after the eastern branch of the Kamata kingdom then under the Koch dynasty, Koch Hajo, collapsed after a sustained Mughal campaign bringing it face-to-face with the eastern Ahoms. After nearly seventy years of sustained efforts, the Mughals were finally ousted in the <span class="chip chip-rose">Battle of Itakhuli in 1682</span>. The Mughals since then maintained interest in the region west of the River via zamindars, till they were ousted from Bengal by the British about a hundred years later.</p>
+        <p><i class="fa-regular fa-calendar mr-2 text-green-400"></i> <strong class="text-white/90">During Shah Jahan's reign:</strong> During Shah Jahan's reign, Ahom-Mughal relations were marked by renewed conflict and intermittent peace. The conflict arose due to the Ahoms granting asylum to hill chiefs against Bengal's ill-treatment and the treachery of Satrajit, who allied with Balinarayan to attack Kamrup. Initial success favoured the Ahoms, but a decisive defeat in <span class="chip chip-blue">1637</span> shifted fortune in favour of the Mughals. Subsequent rounds of conflict ensued, leading to a treaty of peace in <span class="chip chip-blue">1639</span>. Western Assam came under Mughal control, while the Ahoms acknowledged Mughal overlordship in Kamrup. Despite the treaty, tensions persisted, with accusations and disputes continuing. In <span class="chip chip-blue">1648</span>, during Shah Jahan's illness and the Mughal war of succession, Ahom King <span class="chip chip-cyan">Jayadhwaj Singha</span> expelled the Mughals from Gauhati and raided Mughal territories, escalating tensions further.</p>
+        <p><i class="fa-regular fa-calendar mr-2 text-green-400"></i> <strong class="text-white/90">During Aurangzeb's reign:</strong> During Aurangzeb's reign, <span class="chip chip-purple">Mir Jumla</span> was tasked with restoring Mughal authority in eastern India by invading Cooch Behar and Assam. In <span class="chip chip-blue">1662</span>, Mir Jumla's invasion of Assam faced minimal resistance due to internal dissatisfaction among the Assamese ranks. The Ahoms lost ground, and Mir Jumla captured key territories, including the Ahom capital, <span class="chip chip-rose">Garhgaon</span>. However, Mir Jumla failed to fully conquer the Ahom kingdom, facing logistical challenges and resistance during the monsoon season. The Ahoms capitalized on Mughal vulnerabilities, eventually regaining control of their territory by <span class="chip chip-blue">1663</span>. A treaty at <span class="chip chip-purple">Ghilajharighat</span> saw the Ahoms cede western Assam to the Mughals, but subsequent disputes arose over war indemnity payments. King <span class="chip chip-cyan">Chakradhwaj Singha</span> led a successful campaign to expel the Mughals from western Assam in <span class="chip chip-blue">1667</span>, restoring Ahom's prestige and territory. This victory marked a significant chapter in the Ahom-Mughal conflicts during Aurangzeb's reign.</p>
+        <p><i class="fa-solid fa-crossed-swords mr-2 text-green-400"></i> <strong class="text-white/90">Ram Singh's campaign:</strong> Ram Singh's campaign against the Ahoms culminated in the <span class="chip chip-rose">Battle of Saraighat</span>, where the Assamese secured a decisive victory in <span class="chip chip-blue">1671</span>. Weakened by losses, Ram Singh retreated, and the Mughals were evicted from Kamrup. The Ahoms reinforced their defences and remained in undisputed control of their territories until <span class="chip chip-blue">1679</span>.</p>
+        <p><i class="fa-solid fa-people-arrows mr-2 text-green-400"></i> In <span class="chip chip-blue">1679</span>, a conspiracy led by <span class="chip chip-orange">Laluk Barphukan</span> invited <span class="chip chip-purple">Muhammad Azam Shah</span>, the Nawab of Bengal, to seize the fort at Saraighat. Gauhati was handed over to the Mughals in exchange for promised rewards and support for Laluk's claim to the Assamese throne. However, in <span class="chip chip-blue">1681</span>, <span class="chip chip-cyan">Gadapani</span> was installed as sovereign of Assam, known as <span class="chip chip-rose">Gadadhar Singha</span>, and swiftly moved to reclaim Gauhati in <span class="chip chip-blue">1682</span>. The Battle of Itakhuli saw the expulsion of Mughal forces and the restoration of Ahom control over territories extending up to the Manaha River, which remained Assam's western boundary until British occupation in <span class="chip chip-rose">1826</span>.</p>
+      </div>
+
+      <details class="mt-4 bg-white/[0.03] rounded-xl border border-white/5 overflow-hidden">
+        <summary class="flex items-center gap-3 p-4 cursor-pointer hover:bg-white/[0.02] transition-colors list-none marker:hidden">
+          <i class="fa-regular fa-circle-question text-green-400"></i>
+          <span class="text-white/80 text-sm font-medium">Key Events — Ahom-Mughal Conflicts</span>
+          <i class="fa-solid fa-chevron-down text-white/30 ml-auto transition-transform duration-300"></i>
+        </summary>
+        <div class="px-4 pb-4 text-white/60 text-sm space-y-2">
+          <p><span class="chip chip-rose">1. Initial Aggression (1616-1636):</span> The Mughals initiated aggressive moves towards Assam, leading to resistance from the Ahoms. Treaty of Asurar Ali in <span class="chip chip-blue">1639</span> acknowledged Mughal control over western Assam.</p>
+          <p><span class="chip chip-blue">2. Ahom Resistance (1648-1663):</span> Ahom king Jayadhwaj Singha expelled Mughals from Gauhati in 1648. Mir Jumla's invasion of Assam in 1662 led to the Treaty of Ghilajharighat in 1663, establishing Mughal control over parts of Assam.</p>
+          <p><span class="chip chip-green">3. Renewed Conflict (1667-1671):</span> Ahom recapture of Guwahati in 1667 under Chakradhwaj Singha. Raja Ramsingh I's invasion of Assam in 1669, leading to battles including the Battle of Saraighat in 1671, where Ahoms secured a decisive victory.</p>
+          <p><span class="chip chip-purple">4. Political Intrigues (1679-1682):</span> Laluk Barphukan's conspiracy with Mughals in 1679. Gadadhar Singha's expulsion of Mughals from Gauhati in 1682, culminating in the Battle of Itakhuli.</p>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <section id="later-mughals">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-rose mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-rose"><i class="fa-solid fa-clock"></i></div>
+        <h2 class="text-2xl font-bold text-white">The Later Mughals (1707–1858)</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-star mr-2 text-rose-400"></i> The Aura of the mighty Mughal empire started declining after Aurangzeb's death in <span class="chip chip-rose">1707</span>. The successors of Aurangzeb proved weak, and it caused the disintegration of the Mughal Empire.</p>
+
+        <p><i class="fa-solid fa-crown mr-2 text-rose-400"></i> <strong class="text-white/90">Bahadur Shah (1707-1712):</strong> In <span class="chip chip-blue">1707</span>, Mu'azzam ascended the throne after having killed his brothers in the battle under the title of <span class="chip chip-rose">Bahadur Shah</span> (or even Shah Alam-I). He was a person of a mild temper, learned and dignified but was too old. Bahadur Shah released <span class="chip chip-cyan">Shahuji</span>, son of Shambhaji, who was the elder son of Shivaji. Bahadur Shah failed to prevent the downfall of the empire due to his sudden death in <span class="chip chip-blue">1712</span>.</p>
+
+        <p><i class="fa-solid fa-crown mr-2 text-rose-400"></i> <strong class="text-white/90">Jahandar Shah (1712-1713):</strong> After Bahadur Shah's death, there was a fresh war of succession among his four sons, Azim-us-Shah, Jahandar Shah, Rafi-is-Shah and Jahan Shah. Jahandar Shah was able to kill his brothers and managed to ascend the throne. But within a year, <span class="chip chip-purple">Farrukhsiyar</span> killed Jahandar Shah and ascended the throne.</p>
+
+        <p><i class="fa-solid fa-crown mr-2 text-rose-400"></i> <strong class="text-white/90">Farrukhsiyar (1713-1719):</strong> Farrukhsiyar was cowardly, feeble and contemptible. In <span class="chip chip-blue">1717</span> he granted a Farman to the English East India Company, granting them duty-free trading rights for Bengal; the notable <span class="chip chip-cyan">Murshid Quli Khan</span> repudiated the Farman. He was deposed, blinded and brutally killed by his own Sayyid ministers (the King-makers).</p>
+
+        <p><i class="fa-solid fa-crown mr-2 text-rose-400"></i> <strong class="text-white/90">Rafi-ud-Darajat and Rafi-ud-Dallah (1719):</strong> The Sayyid brothers, <span class="chip chip-purple">Abdullah and Hussain Ali</span> raised two less capable kings, Rafi-Ud-Darajat and Rafi-ud-Dallah, sons of Rafi-us-Shan. But within a few months, the Sayyid brothers, who were determined to rule through the imperial puppets, thought that <span class="chip chip-rose">Roshan Akhtar</span>, son of Jahan Shah, could be a better docile agent of them.</p>
+
+        <p><i class="fa-solid fa-crown mr-2 text-rose-400"></i> <strong class="text-white/90">Muhammad Shah (Rangeela) (1719-1748):</strong> In <span class="chip chip-blue">1719</span> Muhammad Shah (Roshan Akhtar) ascended the throne. Muhammad Shah killed the Sayyid brothers with the help of <span class="chip chip-purple">Nizam-ul-Mulk</span>, who later founded the Hyderabad city in <span class="chip chip-blue">1724</span>. Because of their luxurious life and lavish expenditure on clothing and entertainment, he was also called <span class="chip chip-rose">'Rangeela'</span>. Among the successors of Aurangzeb, Muhammad Shah's reign lasted for a long time, but he was not an able administrator or ruler. During his reign, the actual breakup of the Mughal empire took roots. Jats became independent near Agra. The Marathas established their power again. The Ruhelas founded Ruhelkand. Sikhs became active in Punjab. In <span class="chip chip-rose">1739</span>, <span class="chip chip-purple">Nadir Shah</span> invaded India and defeated the Mughals in the <span class="chip chip-rose">Battle of Karnal</span>. This was a major blow to Mughal Authority. As the number of independent states or regions came to the horizon, the cracks in the Mughal power started to widen.</p>
+
+        <p><i class="fa-solid fa-crown mr-2 text-rose-400"></i> <strong class="text-white/90">Ahmad Shah (1748-1754):</strong> Ahmad Shah, son of Muhammad Shah, failed to hold the forces together that had grown so enormously. In <span class="chip chip-blue">1754</span> The Emperor was deposed and blinded by the wazir <span class="chip chip-rose">Ghazi-ud-din</span>, a grandson of deceased Nizam-ul-Mulk of the Deccan who now became the kingmaker.</p>
+
+        <p><i class="fa-solid fa-crown mr-2 text-rose-400"></i> <strong class="text-white/90">Alamgir-II (1754-1759):</strong> Alamgir-II ('Aziz-ud-din'), the son of Jahandar Shah, was placed on the throne by Ghazi-ud-din. He adopted the same title as Aurangzeb and called himself <span class="chip chip-rose">'Alamgir-II'</span>. He was a kind of 'prisoner on the throne' in the hand of the kingmaker. Alamgir II was put to death by <span class="chip chip-purple">Ghazi-uddin Imad-ul-Mulk</span> when he tried to free himself from Ghazi-ud-din Imadul-Mulk.</p>
+
+        <p><i class="fa-solid fa-crown mr-2 text-rose-400"></i> <strong class="text-white/90">Shah Alam-II (1759-1806):</strong> Shah Alam-II, the son and the successor of Alamgir-II, moved as a wanderer from place to place because of the hostility of the evil and ambitious wazir. He fought against the British East India Company during the <span class="chip chip-rose">Battle of Buxar</span>. Afghan chief <span class="chip chip-purple">Gulam Qadir</span> blinded Shah Alam-II, but the Maratha Sindhia saved him. After <span class="chip chip-blue">1803</span>, when the British took control of Delhi, Shah Alam II lived under the protection of the British, and till his death in <span class="chip chip-blue">1806</span>, he lived as their pensioner.</p>
+
+        <p><i class="fa-solid fa-crown mr-2 text-rose-400"></i> <strong class="text-white/90">Akbar II (1806-1837) &amp; Bahadur Shah-II (1837-1858):</strong> With British control, all that remained for the emperors Akbar-II and Bahadur Shah-II as an empire was their shabby residence in the Red Fort of Delhi. The Great Mughal, a sign of the resilience of a once glorious empire, was still officially known as the potentate. British maintained the authority of the puppet dynasty to legitimise their presence in India. But in <span class="chip chip-rose">1857</span>, during the Sepoy uprising, it shot them back. The Sepoys proclaimed <span class="chip chip-rose">Bahadur Shah-II</span> emperor of India to fight British power. But in the mutiny at Meerut British emerged victoriously, and Bahadur Shah-II was suspected of disruption, treason and rebellion. He was condemned to exile in <span class="chip chip-purple">Rangun, Myanmar (then Burma)</span>. The descendants were killed, and therefore the glorious Mughal empire was demolished.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="mughal-admin">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-purple mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-purple"><i class="fa-solid fa-building-columns"></i></div>
+        <h2 class="text-2xl font-bold text-white">Mughal Administration</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-star mr-2 text-purple-400"></i> Mughal administration is called Persio-Arabic set up in the Indian environment. The Mughal Empire was divided into <span class="chip chip-rose">Subas (Provinces)</span>, subdivided into <span class="chip chip-blue">Sarkar, Pargana, and Gram</span>. The central government of Akbar was based on the structure that had developed since the Delhi Sultanate. Still, by formulating comprehensive regulations for their operation, the functions of different departments were carefully reorganised.</p>
+        <p><i class="fa-solid fa-user-tie mr-2 text-purple-400"></i> <span class="chip chip-purple">Wazir</span> was responsible for all finances and management of the Jagir and Inam lands and headed the revenue department. <span class="chip chip-cyan">Mir Bakshi</span> was the head of the military called the Mir Bakshi and was chosen from among the court's leading nobles. Mir Bakshi was in charge of collecting intelligence and made recommendations for military appointments and promotions to the emperor. The imperial household, including the harems, was under the charge of <span class="chip chip-rose">Mir Saman</span> and oversaw the running of the court and royal bodyguards. The judiciary was a distinct institution led by a chief <span class="chip chip-green">Qazi</span>, responsible for religious beliefs and practice. Sometimes a dignitary superior to the wazir and other ministers was also appointed called the <span class="chip chip-orange">Wakil</span>. He acted as the deputy to the sultanate (naib). <span class="chip chip-blue">Amil and Khakori</span> were the special revenue officials at the Pargana level. <span class="chip chip-rose">Mansabdari</span> was the feudalistic mechanism of the Mughals.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="mughal-economy">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-orange mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-orange"><i class="fa-solid fa-coins"></i></div>
+        <h2 class="text-2xl font-bold text-white">Mughal Economy &amp; Trade</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-star mr-2 text-orange-400"></i> The Indian trading classes were large in numbers, well-spread throughout the country and were well organised and highly professional. <span class="chip chip-cyan">Seth, Bohra</span> traders specialised in long-distance trade while local traders were called <span class="chip chip-purple">Banik</span>. Another class of traders known as <span class="chip chip-rose">banjaras</span>, specialised in carrying bulk goods and used to move to long distances with their goods on the back of oxen. Interestingly, the trading community did not belong to one caste or religion. For instance, the Gujarati merchants included Hindus, Jains, and Muslims, in Rajasthan Oswals, Maheshwaris, and Agarwals came to be called the <span class="chip chip-purple">Marwaris</span>, while in south India, the <span class="chip chip-cyan">Chettis</span> on the Coromandel coast and the Muslim merchants of Malabar formed important trading communities.</p>
+        <p><i class="fa-solid fa-ship mr-2 text-orange-400"></i> Bengal exported <span class="chip chip-rose">sugar, rice, as well as delicate muslin and silk</span>. The Coromandel coast became a centre of textile production. Gujarat was an entry point for foreign goods. From there, fine textiles and silk were taken to north India. <span class="chip chip-purple">Indigo and food grains</span> were exported from north India through Gujarat. It was also the distribution centre for the luxury products of Kashmir such as <span class="chip chip-cyan">shawls and carpets</span>. India, during the Mughal period, witnessed further intensification of her foreign trade owing to the advent of the European trading companies and their direct participation in the Euro-Asian and Intra-Asian trade. India had trade relations with Central Asia, Persia, and Europe. Her major exports included <span class="chip chip-rose">textiles, saltpetre, sugar, opium and spices</span>. In comparison to her exports, her imports were limited to select commodities like <span class="chip chip-blue">war horses, luxury items such as ivory, silver, silk, porcelain, good quality wine, carpets, perfume, glass, watches, silver utensils, tin and copper, etc.</span></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="mughal-foreign">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-orange mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-orange"><i class="fa-solid fa-globe"></i></div>
+        <h2 class="text-2xl font-bold text-white">Mughal Foreign Policy</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-star mr-2 text-orange-400"></i> Mughal maintained cordial relations with <span class="chip chip-purple">Safavid (Iran), Uzbek (Central Asia) and Ottoman Rulers</span>. They promoted trade and commerce through friendly relations with neighbouring countries. By maintaining <span class="chip chip-rose">Kabul, Kandahar, Ghazni border</span>, they also secured the defence of the country. Their foreign policy was based on equality.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="art-architecture">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-cyan mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-cyan"><i class="fa-solid fa-building-columns"></i></div>
+        <h2 class="text-2xl font-bold text-white">Art and Architecture during Mughals</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-star mr-2 text-cyan-400"></i> The Mughal era in India witnessed remarkable developments in art, architecture, literature, and painting. Mughal art and architecture showcased a unique blend of <span class="chip chip-rose">Persian, Indian, and Central Asian</span> influences.</p>
+        <p><i class="fa-solid fa-mosque mr-2 text-cyan-400"></i> <strong class="text-white/90">Babur and Humayun:</strong> The mosques built during the time of Babur and Humayun are not of much architectural significance.</p>
+        <p><i class="fa-solid fa-mosque mr-2 text-cyan-400"></i> <strong class="text-white/90">Sur dynasty:</strong> The Sur dynasty left behind a few spectacular specimens: the <span class="chip chip-rose">Purana Qila at Delhi</span> and the tombs of <span class="chip chip-purple">Sher Shah and Islam Shah at Sasaram in Bihar</span>. The Purana Qila, with a raised citadel and the tombs on a terraced platform surrounded by large tanks, were novel features.</p>
+        <p><i class="fa-solid fa-mosque mr-2 text-cyan-400"></i> <strong class="text-white/90">Akbar's contribution:</strong> During his reign, <span class="chip chip-rose">Humayun's tomb</span> was enclosed with gardens and placed on a raised platform. Built by Indian artisans and designed by Persian architects, it set a pattern to follow. The <span class="chip chip-blue">Agra Fort</span>, built with red sandstone, is a specimen where Rajput architectural styles were incorporated. The new capital city of Akbar <span class="chip chip-purple">Fatehpur Sikri</span> enclosed within its walls several inspiring buildings. The magnificent gateway to Fatehpur Sikri, the <span class="chip chip-rose">Buland Darwaza</span>, built by Akbar with red sandstone and marble, is considered a perfect architectural achievement.</p>
+        <p><i class="fa-solid fa-mosque mr-2 text-cyan-400"></i> <strong class="text-white/90">Jahangir's Contribution:</strong> The mausoleum of Akbar at <span class="chip chip-blue">Sikandra near Agra</span>, started by Akbar and completed by Jahangir, includes some Buddhist architectural elements. The tomb of <span class="chip chip-purple">Itimad-Ud-Daulah</span> (father of Nurjahan), built by Mughal queen Nur Jahan during Jahangir's reign, was the first Mughal building built entirely with white marble.</p>
+        <p><i class="fa-solid fa-mosque mr-2 text-cyan-400"></i> <strong class="text-white/90">Shah Jahan's Contribution:</strong> Mughal architecture reached its apex during the reign of Shah Jahan. The <span class="chip chip-rose">Taj Mahal</span> is a marble structure on an elevated platform, the bulbous dome in the centre rising on a recessed gateway with four cupolas around the dome and with four free-standing minarets at each of its corners is a monument of universal fame. The <span class="chip chip-purple">Red Fort</span> in Delhi, encompassed by magnificent buildings like <span class="chip chip-cyan">Diwan-i Aam, Diwan-i-Khas, Moti Mahal and Hira Mahal</span>, reflect the architectural skills of the times of Shah Jahan. The <span class="chip chip-green">Moti Masjid</span> inside the Agra Fort is made exclusively of marble; the <span class="chip chip-blue">Jama Masjid</span> in Delhi, with its lofty gateway, series of domes and tall and slender minarets, are the two significant mosques built by Shah Jahan. He also established a new township, <span class="chip chip-rose">Shahjahanabad</span>, where Red Fort and Jama Masjid are located.</p>
+        <p><i class="fa-solid fa-mosque mr-2 text-cyan-400"></i> <strong class="text-white/90">Aurangzeb's contribution:</strong> Aurangzeb's reign witnessed the construction of <span class="chip chip-rose">Badshahi mosque in Lahore</span> and the marble tomb of Rabia ud Daurani, known as <span class="chip chip-purple">Bibi-ka-maqbara (Tomb of the Lady) at Aurangabad</span>. Badshahi Mosque was the largest mosque in the world at the time of completion in <span class="chip chip-blue">1673</span>. It was built during the reign of Aurangzeb.</p>
+        <p><i class="fa-solid fa-tree mr-2 text-cyan-400"></i> <strong class="text-white/90">Shalimar Gardens:</strong> The Shalimar Gardens of Jahangir and Shah Jahan are showpieces of Indian horticulture.</p>
+        <p><i class="fa-solid fa-road mr-2 text-cyan-400"></i> <strong class="text-white/90">Civil works:</strong> Apart from the massive structures, the Mughals contributed many civil works of public utility, the greatest being the <span class="chip chip-purple">bridge over the Gomati River at Jaunpur</span>. The most impressive feat is the <span class="chip chip-cyan">West Yamuna Canal</span> which provided water to Delhi.</p>
+        <p><i class="fa-solid fa-archway mr-2 text-cyan-400"></i> <strong class="text-white/90">Influence on regional architecture:</strong> Mughal architecture influenced even temple construction in different parts of the country. The temple of <span class="chip chip-rose">Govind Dev at Vrindavan</span> near Mathura and <span class="chip chip-blue">Bir Singh's temple of Chaturbhuj at Orchha (Madhya Pradesh)</span> displays Mughal influence.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="mughal-painting">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-cyan mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-cyan"><i class="fa-solid fa-palette"></i></div>
+        <h2 class="text-2xl font-bold text-white">Mughal Painting</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-star mr-2 text-cyan-400"></i> The Mughals achieved international recognition in painting. Ancient Indian painting traditions kept alive in provinces like <span class="chip chip-purple">Malwa and Gujarat</span>, along with the Central Asian influences, created a profound impact on the world of painting. The masters of miniature painting, <span class="chip chip-rose">Abdu's Samad and Mir Sayyid Ali</span>, who had come to India from Central Asia along with Humayun, inspired Indian painters. The primary objective of painting was to illustrate literary works.</p>
+        <p><i class="fa-regular fa-image mr-2 text-cyan-400"></i> <strong class="text-white/90">Miniature painting:</strong> Mughal miniatures are an important part of the museums of the world. Various painters illustrated the Persian text of <span class="chip chip-blue">Mahabharata and Akbar Namah</span> with paintings. <span class="chip chip-rose">Daswant and Basawan</span> were famous painters of Akbar's court. European painting was introduced in Akbar's court by Portuguese priests. During Jahangir's time, portrait painting and the painting of animals had developed. <span class="chip chip-purple">Mansur</span> was a great name in this field. Mughal miniatures influenced the great Dutch painter <span class="chip chip-rose">Rembrandt</span>. While Shah Jahan continued the tradition of painting, Aurangzeb's indifference to painting led to the dispersal of the painters to different parts of the country, thereby promoting painting in the provinces.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="music">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-cyan mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-cyan"><i class="fa-solid fa-music"></i></div>
+        <h2 class="text-2xl font-bold text-white">Music in the Mughal Empire</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-star mr-2 text-cyan-400"></i> Mughals were great patrons of Music. It was another field in which Hindus and Muslims collaborated. Akbar was a great fan of music and was a patron of all those who practised it. Akbar was an accomplished musician. He continued his studies in Hindu vocalisation with <span class="chip chip-cyan">Lal Kalawant</span>, who taught him "every breathing and sound that pertains to the Hindi language". According to <span class="chip chip-rose">Ain-i-Akbari</span> (written by Abdul-Fazl ibn Mubarak), there were <span class="chip chip-blue">36 high-level musicians</span> in the Mughal court of Akbar. <span class="chip chip-purple">Tansen</span> (also known as Mian Tansen), regarded as one of India's greatest musicians, held a position of great importance in Akbar's court. Tansen invented several new ragas and was even credited with having the ability to stop the flow of the Yamuna with his music. <span class="chip chip-cyan">Baba Ram Das</span> was another well-known musician. He appears to have been attached to Bairam Khan, who was so pleased with him on one occasion that he bestowed a large reward upon him. <span class="chip chip-purple">Baba Hari Das</span>, a contemporary of Tansen and Akbar, was another equally, if not more famous, singer. Akbar is said to have paid him an unannounced visit at his hermitage in Vrindaban. <span class="chip chip-rose">Sur Das</span>, son of the celebrated singer Ram Das and one of the greatest Hindi poets of all time was also a court musician during Akbar's reign. The emperor's interest in and patronage of music resulted in significant advancements in both the instrumental and vocal arts. The Mughals are credited with bringing two disparate musical systems (Hindu and Muslim) together and giving birth to national Indian music.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="literature">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-cyan mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-cyan"><i class="fa-solid fa-book"></i></div>
+        <h2 class="text-2xl font-bold text-white">Literature during Mughal Rule</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-star mr-2 text-cyan-400"></i> Persian, Sanskrit and regional languages developed during the Mughal rule. Persian was the language of administration in the Mughal Empire. The greatest contribution to the field of literature during the Mughal rule was the development of <span class="chip chip-rose">Urdu</span> as a common language of communication for people speaking different dialects.</p>
+        <p><i class="fa-solid fa-feather mr-2 text-cyan-400"></i> Babur wrote his autobiography, <span class="chip chip-purple">Tuzuk-i-Baburi</span> in the Turki language. This autobiography gives details of flora and fauna in India. <span class="chip chip-cyan">Babarnama</span> (translation of tuzuk-i-baburi) was written in Persian by <span class="chip chip-rose">Abdul Rahim Khan</span>. <span class="chip chip-purple">Abdul Fazl</span> has written <span class="chip chip-rose">Akbarnama</span> (history of Akbar) and <span class="chip chip-rose">Ain-i-Akbari</span> (administration book). Jahangir has written his autobiography as <span class="chip chip-cyan">Tuzuk-i-Jahangir</span>. <span class="chip chip-purple">Mutamid Khan</span> has written a biography of Jahangir as <span class="chip chip-rose">Iqbalnamah-i-Jahangir</span>. Shahjahan's biography <span class="chip chip-cyan">Padshanamah</span> was written by two authors. They were <span class="chip chip-purple">Abdul Hamid Lahori</span> and <span class="chip chip-rose">Inayat Khan</span>. Inayat khan wrote <span class="chip chip-cyan">shahjahan namah</span>. Persian literature was enriched by translations of Sanskrit works. The Mahabharata was translated under the supervision of <span class="chip chip-purple">Abul Faizi</span>, brother of Abul Fazal and a court poet of Akbar. <span class="chip chip-cyan">Dara Shikoh</span> translated the Bhagavat Gita and Upanishads into the Persian language. His most famous work, <span class="chip chip-rose">Majma-ul-Bahrain</span>. <span class="chip chip-purple">Badauni</span> was a bitter critic of Akbar. He translated Mahabharata into Persian as <span class="chip chip-cyan">Razanamah</span>.</p>
+        <p><i class="fa-solid fa-book-open mr-2 text-cyan-400"></i> The Sanskrit works produced during the Mughal rule are impressive. Sanskrit literature of this period is noted for the kavyas and historical poetry. <span class="chip chip-purple">Rajavalipataka</span>, a kavya written by <span class="chip chip-rose">Prajna Bhatta</span>, which completed the history of Kashmir, belonged to the reign of Akbar. Graeco-Arabic learning was transmitted to India through Persian works in the form of Sanskrit translations. Akbar's astronomer <span class="chip chip-cyan">Nilakantha</span> wrote the <span class="chip chip-purple">Tajika Neelakanthi</span>, an astrological treatise. Shah Jahan's court poet <span class="chip chip-rose">Jaganatha Panditha</span> wrote the monumental <span class="chip chip-cyan">Rasagangadhara</span>.</p>
+        <p><i class="fa-solid fa-language mr-2 text-cyan-400"></i> Regional languages such as <span class="chip chip-purple">Bengali, Oriya, Rajasthani and Gujarathi</span> had also developed during this period. From the time of Akbar, Hindi poets were attached to the Mughal court. The most influential Hindi poet was <span class="chip chip-rose">Tulsidas</span>, who wrote the Hindi version of the Ramayana, the <span class="chip chip-cyan">Ramcharitmanas</span>. <span class="chip chip-purple">Jaganath Pandithraya</span>, court poet of Shahjahan has written two Sanskrit books <span class="chip chip-blue">Ganga Lahari</span> and <span class="chip chip-rose">Rasagangadharam</span>. <span class="chip chip-cyan">Abdur Rahim Khan-e-Khanan</span> composed Bhakti poetry blending Persian ideas of life and human relations in the Brij form of Hindi. Tulsidas, who wrote in Awadhi, the Hindi dialect spoken in eastern Uttar Pradesh, was very popular for his devotional ideals. Marathi literature had an upsurge due to the literary contribution of <span class="chip chip-purple">Eknath, Tukaram, Ramdas and Mukteshwar</span> during this period. Eknath questioned the superiority of Sanskrit over other languages. The verses of Tukaram kindled monotheism. Mukteshwar composed <span class="chip chip-cyan">Ramayana and Mahabharata</span> in literary Marathi.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="downfall">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-rose mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-rose"><i class="fa-solid fa-skull"></i></div>
+        <h2 class="text-2xl font-bold text-white">Downfall of the Mughal Empire</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-solid fa-crown mr-2 text-rose-400"></i> <strong class="text-white/90">Weak Successors:</strong> The successors of Aurangzeb were weak and had become victims of the intrigues and conspiracies of the faction-ridden nobles. They were inefficient generals and incapable of repressing revolts. The absence of a powerful ruler, efficient administrator and strong army created the Mughal Empire weakly.</p>
+        <p><i class="fa-solid fa-users mr-2 text-rose-400"></i> <strong class="text-white/90">Degeneration of the Mughal Nobility:</strong> The history of Asian country of the time of Akbar, Jahangir and Shahjahan was created by Bairam Khan, Munim Khan, Muzaffar Khan and Abdur Rahim Khan Khana, Itmad Ud daulah and Mahababat Khan, Asaf Khan and Saadulla khan. However, with the decline in the character of the later Mughal emperors, physical, ethical and intellectual degeneration overtook the governing sections.</p>
+        <p><i class="fa-solid fa-right-left mr-2 text-rose-400"></i> <strong class="text-white/90">Invasions:</strong> Foreign invasions demolished the remaining strength of the Mughals and hastened the method of disintegration. The invasions of <span class="chip chip-rose">Nadir Shah</span> and <span class="chip chip-rose">Ahmad Shah Abdali</span> resulted in the drainage of wealth, hampering the empire's stability.</p>
+        <p><i class="fa-solid fa-map-location-dot mr-2 text-rose-400"></i> <strong class="text-white/90">Rise of Regional Kingdoms:</strong> Due to unsuccessful political control by later Mughals, many officials and governors declared themselves independent, i.e, <span class="chip chip-purple">Nizam-ul-Mulk Asaf Jah in Hyderabad, Murshid Quali Khan in Bengal and Saadath Khan in Oudh</span>. The empire, in name, however, remained on until <span class="chip chip-rose">1857</span>. The British even wiped out its name after the rebellion of 1857 and assumed de jure as well as India's de facto sovereignty.</p>
+        <p><i class="fa-solid fa-hands-praying mr-2 text-rose-400"></i> <strong class="text-white/90">Aurangzeb's religious persecution of the Hindus:</strong> Aurangzeb failed to realise that the vast Mughal Empire depended on the enthusiastic support of the people. He lost the support of the Sikhs, the Marathas, the Jats and the Rajputs. Frequent wars also drained the resources of the Mughal Empire.</p>
+        <p><i class="fa-solid fa-map mr-2 text-rose-400"></i> <strong class="text-white/90">Aurangzeb's Deccan Policy:</strong> Aurangzeb Deccan's policy that destroyed the most effective army and undermined the Mughul prestige beyond repair contributed materially to the downfall.</p>
+        <p><i class="fa-solid fa-shield mr-2 text-rose-400"></i> <strong class="text-white/90">The demoralisation of the Mughal Army:</strong> From the end of the seventeenth century, it became the habit of the Mughal officers to be in treacherous correspondence with the enemy. Because the emperor and the Mir Bakshi themselves lacked ability and firmness of character, they might not have enforced correct discipline within the army that was reduced to a well-armed mob. Military crimes were unnoticed even by Aurangzeb, and no regular punishments were inflicted for dereliction of duty.</p>
+        <p><i class="fa-solid fa-coins mr-2 text-rose-400"></i> <strong class="text-white/90">Economic Bankruptcy:</strong> Shah Jahan's zeal for construction activities had depleted the treasury. On the other hand, Shah Jahan and Aurangzeb's long war within the south had additionally drained the treasury. Bankruptcy began to stare at the Mughal government in the face of Aurangzeb and his successors, who had to fight several wars to achieve the throne and retain it. The economic collapse came within the time of <span class="chip chip-rose">Alamgir II (1754-1759)</span>.</p>
+      </div>
+
+      <details class="mt-4 bg-white/[0.03] rounded-xl border border-white/5 overflow-hidden">
+        <summary class="flex items-center gap-3 p-4 cursor-pointer hover:bg-white/[0.02] transition-colors list-none marker:hidden">
+          <i class="fa-regular fa-circle-question text-rose-400"></i>
+          <span class="text-white/80 text-sm font-medium">Summary — Causes of Mughal Decline</span>
+          <i class="fa-solid fa-chevron-down text-white/30 ml-auto transition-transform duration-300"></i>
+        </summary>
+        <div class="px-4 pb-4 text-white/60 text-sm space-y-2">
+          <p>The Mughal Empire declined due to a combination of factors: (1) Weak successors after Aurangzeb; (2) Degeneration of nobility and court intrigues; (3) Foreign invasions by Nadir Shah (1739) and Ahmad Shah Abdali; (4) Rise of regional powers — Hyderabad, Bengal, Oudh, Marathas, Jats, Sikhs; (5) Aurangzeb's religious policies alienating Rajputs, Sikhs, Marathas, Jats; (6) Draining Deccan wars and economic bankruptcy; (7) Demoralisation of the army; (8) British East India Company's growing power after Plassey (1757) and Buxar (1764). By 1857, the Mughal Empire was formally ended by the British after the Revolt of 1857.</p>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <div class="divider-grad my-8"></div>
+  <div class="text-center text-white/20 text-xs py-6">
+    <i class="fa-regular fa-copyright mr-1"></i> BPSC Medieval Indian History — <a href="med_ch6_part1.html" class="text-white/30 hover:text-white/60 transition">← Chapter 6 Part 1</a> &middot; <a href="med_ch7_part1.html" class="text-white/30 hover:text-white/60 transition">Chapter 7 Part 1 →</a>
+  </div>
+</div>
+
+<a id="scrollTopBtn" class="scroll-top" href="#" onclick="window.scrollTo({top:0,behavior:'smooth'});return false">
+  <i class="fa-solid fa-arrow-up"></i>
+</a>
+
+<script>
+window.addEventListener('scroll',function(){
+  var h = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+  var p = (window.scrollY / h) * 100;
+  document.getElementById('progress-bar').style.width = p + '%';
+  document.getElementById('scrollTopBtn').classList.toggle('visible', window.scrollY > 400);
+});
+</script>
+</body>
+</html>

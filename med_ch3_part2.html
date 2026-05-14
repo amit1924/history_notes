@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Delhi Sultanate — Part 2 | BPSC Medieval History</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+*{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;background:#0a0a0f;background-image:radial-gradient(ellipse at 20% 50%,rgba(72,0,255,0.05) 0%,transparent 50%),radial-gradient(ellipse at 80% 50%,rgba(255,0,128,0.05) 0%,transparent 50%);min-height:100vh}
+.gradient-text{background:linear-gradient(135deg,#f093fb,#f5576c,#4facfe,#00f2fe,#43e97b);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;background-size:300% 300%;animation:gradientShift 4s ease infinite}
+@keyframes gradientShift{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+.glow-card{background:linear-gradient(145deg,rgba(255,255,255,0.05),rgba(255,255,255,0.02));backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,0.06);transition:all .4s cubic-bezier(.175,.885,.32,1.275)}
+.glow-card:hover{transform:translateY(-4px);border-color:rgba(255,255,255,0.15);box-shadow:0 20px 60px -12px rgba(0,0,0,0.5)}
+.accent-pink{border-left:3px solid #f5576c}.accent-blue{border-left:3px solid #4facfe}.accent-green{border-left:3px solid #43e97b}.accent-purple{border-left:3px solid #a855f7}.accent-orange{border-left:3px solid #fb923c}.accent-cyan{border-left:3px solid #22d3ee}.accent-yellow{border-left:3px solid #fbbf24}.accent-rose{border-left:3px solid #f43f5e}.accent-indigo{border-left:3px solid #6366f1}.accent-emerald{border-left:3px solid #34d399}
+.bud-icon{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:10px;font-size:16px}
+.bud-icon-pink{background:rgba(245,87,108,0.15);color:#f5576c}.bud-icon-blue{background:rgba(79,172,254,0.15);color:#4facfe}.bud-icon-green{background:rgba(67,233,123,0.15);color:#43e97b}.bud-icon-purple{background:rgba(168,85,247,0.15);color:#a855f7}.bud-icon-orange{background:rgba(251,146,60,0.15);color:#fb923c}.bud-icon-cyan{background:rgba(34,211,238,0.15);color:#22d3ee}.bud-icon-yellow{background:rgba(251,191,36,0.15);color:#fbbf24}.bud-icon-rose{background:rgba(244,63,94,0.15);color:#f43f5e}.bud-icon-indigo{background:rgba(99,102,241,0.15);color:#6366f1}.bud-icon-emerald{background:rgba(52,211,153,0.15);color:#34d399}
+.faq-checkbox{display:none}
+.faq-content{max-height:0;overflow:hidden;transition:max-height .5s ease,opacity .4s ease;opacity:0}
+.faq-checkbox:checked~.faq-content{max-height:5000px;opacity:1}
+.faq-checkbox:checked~.faq-toggle .fa-chevron-down{transform:rotate(180deg)}
+.faq-toggle{cursor:pointer;user-select:none}
+.faq-toggle .fa-chevron-down{transition:transform .4s ease}
+.chip{display:inline-block;padding:.2rem .7rem;border-radius:999px;font-size:.7rem;font-weight:600;letter-spacing:.02em}
+.chip-pink{background:rgba(245,87,108,0.15);color:#f5576c;border:1px solid rgba(245,87,108,0.25)}
+.chip-blue{background:rgba(79,172,254,0.15);color:#4facfe;border:1px solid rgba(79,172,254,0.25)}
+.chip-green{background:rgba(67,233,123,0.15);color:#43e97b;border:1px solid rgba(67,233,123,0.25)}
+.chip-purple{background:rgba(168,85,247,0.15);color:#a855f7;border:1px solid rgba(168,85,247,0.25)}
+.chip-orange{background:rgba(251,146,60,0.15);color:#fb923c;border:1px solid rgba(251,146,60,0.25)}
+.chip-cyan{background:rgba(34,211,238,0.15);color:#22d3ee;border:1px solid rgba(34,211,238,0.25)}
+.chip-yellow{background:rgba(251,191,36,0.15);color:#fbbf24;border:1px solid rgba(251,191,36,0.25)}
+.chip-rose{background:rgba(244,63,94,0.15);color:#f43f5e;border:1px solid rgba(244,63,94,0.25)}
+.chip-emerald{background:rgba(52,211,153,0.15);color:#34d399;border:1px solid rgba(52,211,153,0.25)}
+.chip-indigo{background:rgba(99,102,241,0.15);color:#6366f1;border:1px solid rgba(99,102,241,0.25)}
+.divider-grad{height:2px;background:linear-gradient(90deg,transparent,rgba(255,255,255,0.1),transparent)}
+.prog-bar{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,#f5576c,#4facfe,#43e97b,#a855f7,#fbbf24);background-size:200% 100%;animation:shimmer 2s linear infinite;z-index:9999;transition:width .3s ease}
+@keyframes shimmer{0%{background-position:0% 0%}100%{background-position:200% 0%}}
+.toc-link{color:rgba(255,255,255,0.6);transition:all .3s ease;font-size:.85rem;padding:.3rem .75rem;border-radius:6px;display:block}
+.toc-link:hover{color:#fff;background:rgba(255,255,255,0.05);text-decoration:none}
+.scroll-top{position:fixed;bottom:2rem;right:2rem;width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,#f5576c,#4facfe);color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.2rem;box-shadow:0 8px 32px rgba(245,87,108,0.3);transition:all .4s ease;opacity:0;transform:translateY(20px);pointer-events:none;z-index:9999}
+.scroll-top.visible{opacity:1;transform:translateY(0);pointer-events:auto}
+.scroll-top:hover{transform:translateY(-4px);box-shadow:0 12px 40px rgba(245,87,108,0.5)}
+</style>
+</head>
+<body>
+
+<div id="progress-bar" class="prog-bar" style="width:0%"></div>
+
+<div class="max-w-5xl mx-auto px-4 py-8">
+  <div class="text-center mb-12">
+    <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10 text-xs text-white/50 mb-4">
+      <i class="fa-regular fa-bookmark text-orange-400"></i> Medieval Indian History — Chapter 3
+    </div>
+    <h1 class="text-4xl md:text-5xl font-black gradient-text leading-tight mb-3">
+      <i class="fa-solid fa-landmark mr-3" style="-webkit-text-fill-color:initial;background:linear-gradient(135deg,#f093fb,#f5576c);-webkit-background-clip:text;background-clip:text"></i>
+      Delhi Sultanate — Part 2
+    </h1>
+    <p class="text-white/40 text-sm md:text-base max-w-xl mx-auto">
+      <i class="fa-regular fa-circle-info mr-1"></i> 1414 — 1526 CE · Sayyid · Lodi · Administration · Part 2
+    </p>
+  </div>
+
+  <div class="divider-grad my-8"></div>
+
+  <details class="bg-white/[0.03] rounded-2xl border border-white/10 mb-4 overflow-hidden group">
+    <summary class="flex items-center gap-3 p-5 cursor-pointer hover:bg-white/[0.02] transition-colors list-none marker:hidden">
+      <div class="bud-icon bud-icon-orange"><i class="fa-solid fa-list"></i></div>
+      <div class="flex-1"><span class="text-white font-semibold text-lg">Contents</span></div>
+      <i class="fa-solid fa-chevron-down text-white/30 group-open:rotate-180 transition-transform duration-300"></i>
+    </summary>
+    <div class="px-5 pb-5 grid grid-cols-1 md:grid-cols-2 gap-1">
+      <a href="#sayyid" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-purple-400"></i>Sayyid Dynasty (1414-1451)</a>
+      <a href="#buhlul-lodi" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-orange-400"></i>Buhlul Lodi (1451-1489)</a>
+      <a href="#sikandar-lodi" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-orange-400"></i>Sikandar Lodi (1489-1517)</a>
+      <a href="#ibrahim-lodi" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-orange-400"></i>Ibrahim Lodi (1517-1526)</a>
+      <a href="#decline" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-rose-400"></i>Decline of Delhi Sultanate</a>
+      <a href="#administration" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-cyan-400"></i>Administration During Sultanate</a>
+      <a href="#iqta" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-cyan-400"></i>Iqta System</a>
+      <a href="#economy" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-cyan-400"></i>Economy</a>
+      <a href="#social-life" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-cyan-400"></i>Social Life</a>
+      <a href="#technology" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-cyan-400"></i>Technological Advancement</a>
+      <a href="#architecture" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-rose-400"></i>Art and Architecture</a>
+      <a href="#literature" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-emerald-400"></i>Literature</a>
+    </div>
+  </details>
+
+  <section id="sayyid">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-purple mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-purple"><i class="fa-solid fa-crown"></i></div>
+        <h2 class="text-2xl font-bold text-white">Sayyid Dynasty (1414-1451)</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-clock mr-2 text-purple-400"></i> Before leaving India, <span class="chip chip-rose">Timur</span> appointed <span class="chip chip-blue">Khizr Khan</span> as Governor of Multan. He captured Delhi and founded his own Sayyid dynasty in <span class="chip chip-green">1414</span>.</p>
+        <p><i class="fa-solid fa-hashtag mr-2 text-purple-400"></i> He attempted to consolidate the Delhi Sultanate but was not successful. He died in <span class="chip chip-blue">1421</span>.</p>
+        <p><i class="fa-solid fa-people-arrows mr-2 text-purple-400"></i> He was succeeded by his son <span class="chip chip-rose">Mubarak Shah</span>.</p>
+        <p><i class="fa-regular fa-user mr-2 text-purple-400"></i> <span class="chip chip-rose">Muhammad Shah</span>, the successor of Mubarak Shah, was always busy against conspirators and gradually lost control over his nobles. Muhammad Shah died in <span class="chip chip-blue">1445</span>.</p>
+        <p><i class="fa-regular fa-star mr-2 text-purple-400"></i> He was succeeded by his son <span class="chip chip-rose">Alam Shah (1445-1451)</span>. Alam Shah was the weakest ruler of the Sayyid dynasty.</p>
+        <p><i class="fa-solid fa-arrow-right mr-2 text-purple-400"></i> He passed the throne to <span class="chip chip-orange">Buhlul Lodi</span> and retired. He then returned to <span class="chip chip-yellow">Badaun</span>.</p>
+        <div class="bg-white/[0.03] rounded-xl p-5 border border-white/5 mt-4">
+          <div class="flex items-center gap-2 mb-3"><i class="fa-solid fa-list-check text-purple-400"></i><h3 class="font-semibold text-white text-sm">Sayyid Rulers at a Glance</h3></div>
+          <ul class="space-y-2 text-sm text-white/70 list-none pl-0">
+            <li><i class="fa-solid fa-circle mr-2 text-purple-400" style="font-size:8px"></i><span class="chip chip-blue">1414-1421</span> — Khizr Khan (founder; gov. of Multan under Timur)</li>
+            <li><i class="fa-solid fa-circle mr-2 text-purple-400" style="font-size:8px"></i><span class="chip chip-blue">1421-?</span> — Mubarak Shah (son of Khizr Khan)</li>
+            <li><i class="fa-solid fa-circle mr-2 text-purple-400" style="font-size:8px"></i><span class="chip chip-blue">?-1445</span> — Muhammad Shah (lost control over nobles)</li>
+            <li><i class="fa-solid fa-circle mr-2 text-purple-400" style="font-size:8px"></i><span class="chip chip-blue">1445-1451</span> — Alam Shah (weakest; abdicated to Buhlul Lodi)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="buhlul-lodi">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-orange mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-orange"><i class="fa-solid fa-crown"></i></div>
+        <h2 class="text-2xl font-bold text-white">Buhlul Lodi (1451-1489)</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-star mr-2 text-orange-400"></i> <span class="chip chip-orange">Buhlul Lodi</span> was the first <span class="chip chip-rose">Afghan</span> ruler, whereas all his predecessors were Turks. He died in <span class="chip chip-blue">1489</span>.</p>
+        <p><i class="fa-solid fa-arrow-right mr-2 text-orange-400"></i> His successor was his son <span class="chip chip-yellow">Sikandar Lodi</span>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="sikandar-lodi">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-orange mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-orange"><i class="fa-solid fa-crown"></i></div>
+        <h2 class="text-2xl font-bold text-white">Sikandar Lodi (1489-1517)</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-star mr-2 text-yellow-400"></i> Sikandar Lodi was the <span class="chip chip-rose">greatest ruler</span> of the Lodi dynasty.</p>
+        <p><i class="fa-solid fa-map-location-dot mr-2 text-orange-400"></i> He brought the whole of <span class="chip chip-green">Bihar</span> under the control of the Delhi Sultanate.</p>
+        <p><i class="fa-solid fa-shield-halved mr-2 text-orange-400"></i> During this time, many <span class="chip chip-purple">Rajput chiefs</span> were defeated by him.</p>
+        <p><i class="fa-solid fa-building-columns mr-2 text-orange-400"></i> Sikandar Lodi transferred the capital of his kingdom to <span class="chip chip-blue">Agra</span>.</p>
+        <p><i class="fa-solid fa-crosshairs mr-2 text-orange-400"></i> He attacked <span class="chip chip-rose">Bengal</span>, and he forced the Bengal ruler to conclude a treaty with him.</p>
+        <p><i class="fa-solid fa-expand mr-2 text-orange-400"></i> He extended his empire from <span class="chip chip-green">Punjab to Bihar</span> and made the Sultanate stronger.</p>
+        <p><i class="fa-regular fa-circle-check mr-2 text-green-400"></i> He was a <span class="chip chip-cyan">good administrator</span>. Roads were built, and many irrigation facilities were developed.</p>
+        <p><i class="fa-solid fa-circle-exclamation mr-2 text-red-400"></i> Despite certain good qualities, he was a <span class="chip chip-rose">religious bigot</span>. He demolished many Hindu temples and imposed many restrictions on the Hindus. He was a staunch Sunni and a Muslim fanatic. He lacked religious tolerance and levied <span class="chip chip-yellow">Jizya</span> and <span class="chip chip-yellow">Pilgrimage tax</span> on Hindus.</p>
+        <p><i class="fa-solid fa-ruler mr-2 text-orange-400"></i> He introduced a new scale for land measurement known as <span class="chip chip-purple">Gaz-i-Sikandari</span>.</p>
+        <p><i class="fa-solid fa-eye mr-2 text-orange-400"></i> He set up an efficient <span class="chip chip-cyan">espionage system</span> and introduced the system of <span class="chip chip-blue">auditing the accounts</span>.</p>
+        <p><i class="fa-solid fa-chart-line mr-2 text-green-400"></i> He relaxed restrictions on trade, which greatly promoted the economic prosperity of the people.</p>
+        <p><i class="fa-solid fa-feather-pointed mr-2 text-orange-400"></i> He was a fond patron of art and letters. He wrote verses in <span class="chip chip-rose">Persian</span> under the pen name of <span class="chip chip-purple">Gulrukhi</span>, meaning <span class="chip chip-yellow">"Rose Faced"</span>.</p>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-4">
+          <div class="bg-white/[0.03] rounded-xl p-5 border border-white/5">
+            <div class="flex items-center gap-2 mb-2"><i class="fa-solid fa-circle-check text-green-400"></i><h3 class="font-semibold text-white text-sm">Achievements</h3></div>
+            <ul class="space-y-1 text-sm text-white/70 list-none pl-0">
+              <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i>Greatest ruler of Lodi dynasty</li>
+              <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i>Brought Bihar under Delhi Sultanate</li>
+              <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i>Transferred capital to Agra</li>
+              <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i>Extended empire from Punjab to Bihar</li>
+              <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i>Built roads and irrigation facilities</li>
+              <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i>Introduced Gaz-i-Sikandari</li>
+              <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i>Efficient espionage and auditing system</li>
+              <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i>Relaxed trade restrictions → economic prosperity</li>
+              <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i>Patron of art and letters; poet Gulrukhi</li>
+            </ul>
+          </div>
+          <div class="bg-white/[0.03] rounded-xl p-5 border border-white/5">
+            <div class="flex items-center gap-2 mb-2"><i class="fa-solid fa-circle-xmark text-red-400"></i><h3 class="font-semibold text-white text-sm">Negative Aspects</h3></div>
+            <ul class="space-y-1 text-sm text-white/70 list-none pl-0">
+              <li><i class="fa-solid fa-circle mr-2 text-red-400" style="font-size:8px"></i>Religious bigot — staunch Sunni fanatic</li>
+              <li><i class="fa-solid fa-circle mr-2 text-red-400" style="font-size:8px"></i>Demolished many Hindu temples</li>
+              <li><i class="fa-solid fa-circle mr-2 text-red-400" style="font-size:8px"></i>Imposed restrictions on Hindus</li>
+              <li><i class="fa-solid fa-circle mr-2 text-red-400" style="font-size:8px"></i>Levied Jizya and Pilgrimage tax</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="ibrahim-lodi">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-orange mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-orange"><i class="fa-solid fa-crown"></i></div>
+        <h2 class="text-2xl font-bold text-white">Ibrahim Lodi (1517-1526)</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-user mr-2 text-orange-400"></i> <span class="chip chip-rose">Ibrahim Lodi</span>, the arrogant eldest son of Sikandar Lodi, succeeded him.</p>
+        <p><i class="fa-solid fa-face-angry mr-2 text-red-400"></i> He insulted the nobles openly in court and humiliated them. Those who revolted against him were put to death.</p>
+        <p><i class="fa-regular fa-hand mr-2 text-orange-400"></i> <span class="chip chip-purple">Daulat Khan Lodi</span>, the Governor of Punjab, was insulted, and disaffection between the King and courtiers became a very common phenomenon.</p>
+        <p><i class="fa-solid fa-people-arrows mr-2 text-orange-400"></i> Greatly displeased due to the arrogance of Ibrahim, Daulat Khan Lodi invited <span class="chip chip-rose">Babur</span> to invade India.</p>
+        <p><i class="fa-solid fa-crossed-swords mr-2 text-red-400"></i> Then, in the <span class="chip chip-yellow">first battle of Panipat (1526 AD)</span>, Babur defeated Ibrahim Lodi and killed him. He then became the master of Delhi and Agra.</p>
+        <p><i class="fa-solid fa-flag-checkered mr-2 text-red-400"></i> This, as such, ended the Sultanate and gave rise to the <span class="chip chip-blue">Mughal dynasty</span> in India.</p>
+        <p><i class="fa-regular fa-clock mr-2 text-orange-400"></i> The Afghan kingdom continued for only <span class="chip chip-rose">seventy-five years</span>.</p>
+
+        <div class="bg-white/[0.03] rounded-xl p-5 border border-white/5 mt-4">
+          <div class="flex items-center gap-2 mb-3"><i class="fa-solid fa-list-check text-orange-400"></i><h3 class="font-semibold text-white text-sm">First Battle of Panipat (1526 AD)</h3></div>
+          <ul class="space-y-2 text-sm text-white/70 list-none pl-0">
+            <li><i class="fa-solid fa-circle mr-2 text-orange-400" style="font-size:8px"></i>Fought between <span class="chip chip-rose">Babur</span> (Mughal) and <span class="chip chip-rose">Ibrahim Lodi</span> (Lodi)</li>
+            <li><i class="fa-solid fa-circle mr-2 text-orange-400" style="font-size:8px"></i>Ibrahim Lodi was defeated and killed</li>
+            <li><i class="fa-solid fa-circle mr-2 text-orange-400" style="font-size:8px"></i>Ended the Delhi Sultanate (1206-1526)</li>
+            <li><i class="fa-solid fa-circle mr-2 text-orange-400" style="font-size:8px"></i>Marked the beginning of the Mughal Empire in India</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="decline">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-rose mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-rose"><i class="fa-solid fa-chart-line"></i></div>
+        <h2 class="text-2xl font-bold text-white">Decline of Delhi Sultanate</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-solid fa-arrow-down mr-2 text-red-400"></i> Gradually Delhi Sultanate started to disintegrate further. Many provinces like <span class="chip chip-purple">Malwa</span> and <span class="chip chip-purple">Gujarat</span> announced their independence.</p>
+        <p><i class="fa-solid fa-skull mr-2 text-red-400"></i> The invasion of <span class="chip chip-rose">Timur in 1398</span> further deteriorated the situation. When Timur entered Delhi, there was no such opposition, and he devastated Delhi in three days murdering thousands of people and looting enormous wealth.</p>
+        <p><i class="fa-solid fa-arrow-right mr-2 text-red-400"></i> He went back from India in <span class="chip chip-blue">1399</span>, and his invasion delivered a <span class="chip chip-rose">death blow</span> to the Tughlaq dynasty.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="administration">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-cyan mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-cyan"><i class="fa-solid fa-landmark"></i></div>
+        <h2 class="text-2xl font-bold text-white">Administration During Sultanate</h2>
+      </div>
+
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-star mr-2 text-cyan-400"></i> Delhi Sultanate Rule brought about many changes in India's socio-economic and political conditions. A <span class="chip chip-rose">centralised state</span> replaced the 'feudal', multi-centred polity.</p>
+        <p><i class="fa-solid fa-crown mr-2 text-cyan-400"></i> The King enjoyed practically unlimited powers. While the <span class="chip chip-purple">rais, ranas and thakuras</span> failed to unite the country, Turks succeeded in establishing an all-India administration by bringing the chief cities and the great routes under the control of the government of Delhi.</p>
+      </div>
+
+      <div class="mt-5 space-y-4">
+        <div class="bg-white/[0.03] rounded-xl p-5 border border-white/5">
+          <div class="flex items-center gap-2 mb-3"><i class="fa-solid fa-scale-balanced text-cyan-400"></i><h3 class="font-semibold text-white">Shariah & Zawabit</h3></div>
+          <p class="text-sm text-white/70"><i class="fa-regular fa-circle-right mr-2 text-cyan-400" style="font-size:8px"></i>In a theoretical or formal way, the Delhi Sultanate recognised the supremacy of the Islamic law known as <span class="chip chip-purple">Shariah</span> and tried not to disobey the open violation of Shariah. However, these rulers had to supplement it by framing secular regulations (<span class="chip chip-yellow">zawabit</span>) to rule effectively and efficiently.</p>
+        </div>
+
+        <div class="bg-white/[0.03] rounded-xl p-5 border border-white/5">
+          <div class="flex items-center gap-2 mb-3"><i class="fa-solid fa-sitemap text-cyan-400"></i><h3 class="font-semibold text-white">Central Administration</h3></div>
+          <p class="text-sm text-white/70"><i class="fa-regular fa-circle-right mr-2 text-cyan-400" style="font-size:8px"></i>The central administrative machinery of the Sultanate consisted of the nobles controlling various offices with the sultan at the helm of affairs.</p>
+          <p class="text-sm text-white/70 mt-2"><i class="fa-regular fa-circle-right mr-2 text-cyan-400" style="font-size:8px"></i>The Sultans were the representatives of the <span class="chip chip-blue">Caliph</span>. They considered the name of the Caliph in the <span class="chip chip-yellow">khutba</span> of Friday prayer and inscribed the same on the coins.</p>
+          <p class="text-sm text-white/70 mt-2"><i class="fa-regular fa-circle-right mr-2 text-cyan-400" style="font-size:8px"></i><span class="chip chip-rose">Balban</span> called himself the <span class="chip chip-purple">shadow of God (zil-i-ilahi)</span>, although he continued to practice including the Caliph's name in the khutba and the coins.</p>
+          <p class="text-sm text-white/70 mt-2"><i class="fa-regular fa-circle-right mr-2 text-cyan-400" style="font-size:8px"></i><span class="chip chip-rose">Iltutmish</span>, <span class="chip chip-rose">Muhammad bin Tughlaq</span> and <span class="chip chip-rose">Firoz Shah Tughlaq</span> obtained the letter of permission (<span class="chip chip-purple">Mansur</span>) from the Caliph.</p>
+          <p class="text-sm text-white/70 mt-2"><i class="fa-regular fa-circle-right mr-2 text-cyan-400" style="font-size:8px"></i>The sultan's office was the most important in the entire administration. He was the supreme authority for the military, legal and political activities.</p>
+          <p class="text-sm text-white/70 mt-2"><i class="fa-regular fa-circle-right mr-2 text-cyan-400" style="font-size:8px"></i>There was no specific law for succession. All the successors had equal claim to the throne. <span class="chip chip-rose">Iltutmish</span> even nominated his daughter as his successor, not his sons. Such nominations were to be accepted by the nobles. However, the military supremacy decided the matters of succession.</p>
+        </div>
+
+        <div class="bg-white/[0.03] rounded-xl p-5 border border-white/5">
+          <div class="flex items-center gap-2 mb-3"><i class="fa-solid fa-building-columns text-cyan-400"></i><h3 class="font-semibold text-white">Departments of the Sultanate</h3></div>
+          <ul class="space-y-2 text-sm text-white/70 list-none pl-0">
+            <li><i class="fa-solid fa-circle mr-2 text-cyan-400" style="font-size:8px"></i><span class="chip chip-purple">Diwan-i-Wizarat</span> — Finance department headed by Wizarat, the most important figure in central administration. Assisted by <span class="chip chip-blue">mushrif-i-mumalik</span> (accountant general) and <span class="chip chip-blue">mustaufi-i-mumalik</span> (auditor general).</li>
+            <li><i class="fa-solid fa-circle mr-2 text-cyan-400" style="font-size:8px"></i><span class="chip chip-purple">Diwan-i-Arz</span> — Military department headed by <span class="chip chip-blue">Ariz-i-Mumalik</span>, responsible for military affairs. He inspected troops maintained by iqta holders, supervised commissariat duties of the sultan's army. Army consisted of troops maintained by nobles as well as the standing army (<span class="chip chip-yellow">hashm-i-qalb</span>) of the sultan.</li>
+            <li><i class="fa-solid fa-circle mr-2 text-cyan-400" style="font-size:8px"></i><span class="chip chip-purple">Diwan-i-Insha</span> — State correspondence, headed by <span class="chip chip-blue">Dahir-i-Mumalik</span>. Dealt with correspondence between sultan and other rulers, provincial governments, and officials. Issued farmans and received letters from subordinate officials.</li>
+            <li><i class="fa-solid fa-circle mr-2 text-cyan-400" style="font-size:8px"></i><span class="chip chip-purple">Barid-i-Mumalik</span> — President of the State news agency. Kept informed of all things happening in the Sultanate. Administrative subdivisions had local <span class="chip chip-blue">barids</span> who sent regular news letters. Barids reported wars, rebellions, local affairs, finances, state of agriculture, etc. Apart from barids, another set of reporters known as <span class="chip chip-purple">munhiyan</span> existed.</li>
+            <li><i class="fa-solid fa-circle mr-2 text-cyan-400" style="font-size:8px"></i><span class="chip chip-purple">Diwan-i-Risalat</span> — Highest religious office, headed by <span class="chip chip-blue">Sadr-Us-Sudur</span>. Took care of ecclesiastical affairs and appointed a <span class="chip chip-rose">qazi</span>. Approved grants like <span class="chip chip-yellow">waqf</span> for religious and educational institutions and <span class="chip chip-yellow">wazifa</span> and <span class="chip chip-yellow">idrar</span> to the learned and the poor.</li>
+          </ul>
+        </div>
+
+        <div class="bg-white/[0.03] rounded-xl p-5 border border-white/5">
+          <div class="flex items-center gap-2 mb-3"><i class="fa-solid fa-gavel text-cyan-400"></i><h3 class="font-semibold text-white">Judiciary</h3></div>
+          <p class="text-sm text-white/70"><i class="fa-regular fa-circle-right mr-2 text-cyan-400" style="font-size:8px"></i>Sultan was the head of judiciary and was the final court of appeal in both civil and criminal matters.</p>
+          <p class="text-sm text-white/70 mt-2"><i class="fa-regular fa-circle-right mr-2 text-cyan-400" style="font-size:8px"></i>Next to him was the <span class="chip chip-blue">Qazi-Ul-Mumalik</span> (or Qazi-Ul-Quzzat), the chief judge of the Sultanate. Often, the offices of <span class="chip chip-rose">Sadr-Us-Sudur</span> and <span class="chip chip-rose">Qazi-Ul-Mumalik</span> were held by the same person.</p>
+          <p class="text-sm text-white/70 mt-2"><i class="fa-regular fa-circle-right mr-2 text-cyan-400" style="font-size:8px"></i>Chief Qazi headed the legal system and heard appeals from the lower courts.</p>
+          <p class="text-sm text-white/70 mt-2"><i class="fa-regular fa-circle-right mr-2 text-cyan-400" style="font-size:8px"></i><span class="chip chip-purple">Muhtasib</span> — public censors who helped the judicial department. Their main work was to see that there was no public infringement of the tenets of Islam.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="iqta">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-cyan mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-cyan"><i class="fa-solid fa-coins"></i></div>
+        <h2 class="text-2xl font-bold text-white">Iqta System</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-star mr-2 text-cyan-400"></i> In the early Islamic world, this institution was in force as a form of reward for services to the state. This played an important role in maintaining centralised administration.</p>
+        <p><i class="fa-solid fa-arrow-right mr-2 text-cyan-400"></i> To consolidate, Turkish rulers made revenue assignments (<span class="chip chip-purple">iqta</span>) instead of cash to their nobles called <span class="chip chip-rose">umma</span>.</p>
+        <p><i class="fa-regular fa-circle-right mr-2 text-cyan-400"></i> Assignees (<span class="chip chip-blue">muqti</span> and <span class="chip chip-blue">wali</span>) collected land revenue from this area, met their own expenses, paid the troops maintained by them, and sent the surplus (known as <span class="chip chip-yellow">fawazil</span>) to the centre.</p>
+        <p><i class="fa-regular fa-circle-right mr-2 text-cyan-400"></i> The grant of iqta did not imply any right to the land, and it was not hereditary though the holders of Iqta started to acquire hereditary rights during the reign of <span class="chip chip-rose">Feroz Tughlaq</span>.</p>
+        <p><i class="fa-regular fa-circle-right mr-2 text-cyan-400"></i> These revenue assignments were transferable; the iqta holder used to get transferred from one region to another region every three to four years.</p>
+        <p><i class="fa-regular fa-circle-right mr-2 text-cyan-400"></i> Therefore, iqta ought not to be likened with the fief of archaic medieval Europe, which was genetic and non-adaptable.</p>
+        <p><i class="fa-regular fa-circle-right mr-2 text-cyan-400"></i> The tasks could be huge (an entire area or a section). Tasks even to aristocrats conveyed regulatory, military and income gathering obligations.</p>
+        <p><i class="fa-regular fa-circle-right mr-2 text-cyan-400"></i> Thus, the provincial administration used to be headed by <span class="chip chip-purple">muqti</span> or <span class="chip chip-purple">wali</span>. He had to maintain an army consisting of horsemen (cavalry) and foot soldiers (infantry).</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="economy">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-cyan mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-cyan"><i class="fa-solid fa-chart-pie"></i></div>
+        <h2 class="text-2xl font-bold text-white">Economy</h2>
+      </div>
+
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <div class="bg-white/[0.03] rounded-xl p-5 border border-white/5">
+          <div class="flex items-center gap-2 mb-3"><i class="fa-solid fa-tree text-cyan-400"></i><h3 class="font-semibold text-white">Land Classification</h3></div>
+          <ul class="space-y-2 text-sm text-white/70 list-none pl-0">
+            <li><i class="fa-solid fa-circle mr-2 text-cyan-400" style="font-size:8px"></i><span class="chip chip-purple">Iqta Land</span> — assigned to Muqtis</li>
+            <li><i class="fa-solid fa-circle mr-2 text-cyan-400" style="font-size:8px"></i><span class="chip chip-yellow">Khalisa Land</span> — under direct control of the sultan</li>
+            <li><i class="fa-solid fa-circle mr-2 text-cyan-400" style="font-size:8px"></i><span class="chip chip-green">Inam Land</span> — granted to religious institutions</li>
+          </ul>
+        </div>
+
+        <div class="bg-white/[0.03] rounded-xl p-5 border border-white/5">
+          <div class="flex items-center gap-2 mb-3"><i class="fa-solid fa-people-robbery text-cyan-400"></i><h3 class="font-semibold text-white">Revenue Collection</h3></div>
+          <p class="text-sm text-white/70"><i class="fa-regular fa-circle-right mr-2 text-cyan-400" style="font-size:8px"></i>Three groups of rural aristocracy — <span class="chip chip-rose">khut</span>, <span class="chip chip-rose">muqaddam</span>, and <span class="chip chip-rose">chaudhuri</span> — collected land revenue (<span class="chip chip-yellow">kharaj</span>) from the peasants on behalf of the state and deposited it with the officials of the diwan-i-wizarat.</p>
+          <p class="text-sm text-white/70 mt-2"><i class="fa-regular fa-circle-right mr-2 text-cyan-400" style="font-size:8px"></i>Apart from land revenue (kharaj), every cultivator had to pay <span class="chip chip-purple">house tax (ghari)</span> and <span class="chip chip-purple">cattle or grazing tax (charai)</span>.</p>
+          <p class="text-sm text-white/70 mt-2"><i class="fa-regular fa-circle-right mr-2 text-cyan-400" style="font-size:8px"></i>The peasants paid one-third of their produce as land revenue and sometimes even one-half of their produce. They led miserable lives during this period.</p>
+          <p class="text-sm text-white/70 mt-2"><i class="fa-regular fa-circle-right mr-2 text-cyan-400" style="font-size:8px"></i>Nevertheless, Sultans like <span class="chip chip-rose">Muhammad bin Tughlaq</span> and <span class="chip chip-rose">Firoz Tughlaq</span> took efforts to enhance agricultural production by providing irrigational facilities and providing <span class="chip chip-purple">'takkavi' loans</span>. They also encouraged the farmers to grow superior crops like <span class="chip chip-yellow">wheat in place of barley</span>.</p>
+          <p class="text-sm text-white/70 mt-2"><i class="fa-regular fa-circle-right mr-2 text-cyan-400" style="font-size:8px"></i>Firoz Tughlaq encouraged the growth of <span class="chip chip-green">horticulture</span> in his era.</p>
+          <p class="text-sm text-white/70 mt-2"><i class="fa-regular fa-circle-right mr-2 text-cyan-400" style="font-size:8px"></i>Muhammad bin Tughlaq established a separate agricultural department, <span class="chip chip-purple">Diwani Kohi</span>.</p>
+        </div>
+
+        <hr class="border-white/10 my-4">
+
+        <div class="bg-white/[0.03] rounded-xl p-5 border border-white/5">
+          <div class="flex items-center gap-2 mb-3"><i class="fa-solid fa-city text-cyan-400"></i><h3 class="font-semibold text-white">Urbanisation & Trade</h3></div>
+          <p class="text-sm text-white/70"><i class="fa-regular fa-circle-right mr-2 text-cyan-400" style="font-size:8px"></i>During the Sultanate period, the process of urbanisation gained momentum. A number of cities and towns had evolved during this period.</p>
+          <p class="text-sm text-white/70 mt-2"><i class="fa-regular fa-circle-right mr-2 text-cyan-400" style="font-size:8px"></i>Important cities: <span class="chip chip-rose">Lahore</span>, <span class="chip chip-rose">Multan</span>, <span class="chip chip-rose">Anhilwara</span>, <span class="chip chip-rose">Broach</span>, <span class="chip chip-rose">Laknauti</span>, <span class="chip chip-rose">Delhi</span>, <span class="chip chip-rose">Daulatabad</span>, and <span class="chip chip-rose">Jaunpur</span>.</p>
+          <p class="text-sm text-white/70 mt-2"><i class="fa-regular fa-circle-right mr-2 text-cyan-400" style="font-size:8px"></i>The development of exchange and business saw India send out an enormous number of items to different nations. Grain and textile were the prominent items of export.</p>
+          <p class="text-sm text-white/70 mt-2"><i class="fa-regular fa-circle-right mr-2 text-cyan-400" style="font-size:8px"></i>Overseas trade was under the control of <span class="chip chip-purple">Multanis</span> and <span class="chip chip-purple">Afghani Muslims</span>.</p>
+          <p class="text-sm text-white/70 mt-2"><i class="fa-regular fa-circle-right mr-2 text-cyan-400" style="font-size:8px"></i><span class="chip chip-yellow">Muslim Bohra</span> merchants and <span class="chip chip-yellow">Gujarati Marwari</span> merchants dominated inland trade inside Indian lands.</p>
+          <p class="text-sm text-white/70 mt-2"><i class="fa-regular fa-circle-right mr-2 text-cyan-400" style="font-size:8px"></i>Road construction and their maintenance favoured smooth transport and communication systems.</p>
+          <p class="text-sm text-white/70 mt-2"><i class="fa-regular fa-circle-right mr-2 text-cyan-400" style="font-size:8px"></i>Contemporary writers described the growth of trade and commerce. India exported many commodities to the <span class="chip chip-blue">Persian Gulf</span>, <span class="chip chip-blue">West Asia</span>, and <span class="chip chip-blue">South-East Asian</span> countries.</p>
+          <p class="text-sm text-white/70 mt-2"><i class="fa-regular fa-circle-right mr-2 text-cyan-400" style="font-size:8px"></i>Other crafts such as <span class="chip chip-purple">leather-making</span>, <span class="chip chip-purple">metal-crafts</span> and <span class="chip chip-purple">carpet-weaving</span> flourished due to increasing demand.</p>
+          <p class="text-sm text-white/70 mt-2"><i class="fa-regular fa-circle-right mr-2 text-cyan-400" style="font-size:8px"></i><span class="chip chip-yellow">Sarai</span> or rest houses on the highways were maintained for the convenience of the travellers.</p>
+          <p class="text-sm text-white/70 mt-2"><i class="fa-regular fa-circle-right mr-2 text-cyan-400" style="font-size:8px"></i>The cotton material and silk industry prospered. <span class="chip chip-purple">Sericulture</span> was presented for an enormous scope.</p>
+          <p class="text-sm text-white/70 mt-2"><i class="fa-regular fa-circle-right mr-2 text-cyan-400" style="font-size:8px"></i>The <span class="chip chip-purple">Paper industry</span> developed and there was broad utilisation of paper from the fourteenth and fifteenth hundreds of years.</p>
+          <p class="text-sm text-white/70 mt-2"><i class="fa-regular fa-circle-right mr-2 text-cyan-400" style="font-size:8px"></i>The imperial <span class="chip chip-rose">karkhanas</span> provided the products expected by the King and his family.</p>
+        </div>
+
+        <hr class="border-white/10 my-4">
+
+        <div class="bg-white/[0.03] rounded-xl p-5 border border-white/5">
+          <div class="flex items-center gap-2 mb-3"><i class="fa-solid fa-coins text-cyan-400"></i><h3 class="font-semibold text-white">Coinage System</h3></div>
+          <p class="text-sm text-white/70"><i class="fa-regular fa-circle-right mr-2 text-cyan-400" style="font-size:8px"></i>The arrangement of coinage had likewise evolved during the Delhi Sultanate.</p>
+          <p class="text-sm text-white/70 mt-2"><i class="fa-regular fa-circle-right mr-2 text-cyan-400" style="font-size:8px"></i><span class="chip chip-rose">Iltutmish</span> issued various types of <span class="chip chip-yellow">silver tankas</span>. One silver tanka was equal to <span class="chip chip-blue">48 jitals</span> during the Khalji rule and <span class="chip chip-blue">50 jitals</span> during the Tughlaq rule.</p>
+          <p class="text-sm text-white/70 mt-2"><i class="fa-regular fa-circle-right mr-2 text-cyan-400" style="font-size:8px"></i>Gold coins or <span class="chip chip-yellow">dinars</span> got famous during the rule of <span class="chip chip-rose">Alauddin Khilji</span> after his South Indian successes.</p>
+          <p class="text-sm text-white/70 mt-2"><i class="fa-regular fa-circle-right mr-2 text-cyan-400" style="font-size:8px"></i>Copper coins were less in number and dateless.</p>
+          <p class="text-sm text-white/70 mt-2"><i class="fa-regular fa-circle-right mr-2 text-cyan-400" style="font-size:8px"></i>It was only <span class="chip chip-rose">Muhammad bin Tughlaq</span> who experimented with <span class="chip chip-purple">token currency</span> but also issued several types of gold and silver coins. They were minted at <span class="chip chip-blue">eight different places</span>. He issued at least <span class="chip chip-blue">twenty-five varieties</span> of gold coins.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="social-life">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-cyan mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-cyan"><i class="fa-solid fa-users"></i></div>
+        <h2 class="text-2xl font-bold text-white">Social Life</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-circle-right mr-2 text-cyan-400"></i> Society of this period was of great inequalities. It was reflected in the Muslim society even more than in the Hindu, predominantly rural, where inequalities were less marked.</p>
+        <p><i class="fa-regular fa-circle-right mr-2 text-cyan-400"></i> In towns, the Muslim nobility led a life of great ostentation.</p>
+        <p><i class="fa-regular fa-circle-right mr-2 text-cyan-400"></i> During the Sultanate period, Muslim society was divided into various racial and ethnic groups. The <span class="chip chip-purple">Iranians</span>, <span class="chip chip-purple">Turks</span>, <span class="chip chip-purple">Afghans</span> and the <span class="chip chip-purple">Indian Muslims</span> grew solely, and there were no intermarriages between these gatherings.</p>
+        <p><i class="fa-regular fa-circle-right mr-2 text-cyan-400"></i> The Muslim aristocrats were involved in high workplaces, and once in a while, the Hindu aristocrats were given a high situation in the public authority.</p>
+        <p><i class="fa-regular fa-circle-right mr-2 text-cyan-400"></i> The Hindus were considered <span class="chip chip-yellow">zimmis</span> or ensured individuals for which they had to pay an expense called <span class="chip chip-rose">Jizya</span>.</p>
+        <p><i class="fa-regular fa-circle-right mr-2 text-cyan-400"></i> <span class="chip chip-rose">Muhammed bin Tughlaq</span> was probably the only ruler who included Hindus and lowborn people in the nobility.</p>
+        <p><i class="fa-regular fa-circle-right mr-2 text-cyan-400"></i> <span class="chip chip-rose">Firoz Tughlaq</span> separated it from the land revenue and collected Jizya as a separate tax. Sometimes <span class="chip chip-purple">Brahmins</span> were exempted from paying Jizya.</p>
+        <p><i class="fa-regular fa-circle-right mr-2 text-cyan-400"></i> Muhammed bin Tuglaqh also included <span class="chip chip-purple">Sufis</span> in the administration.</p>
+        <p><i class="fa-regular fa-circle-right mr-2 text-cyan-400"></i> There was just a small change that happened in the structure of Hindu society during this period. The traditional caste system, which was derived from the <span class="chip chip-yellow">chaturvarna system</span> with the Brahmins on the top layer of society, was prevalent.</p>
+        <p><i class="fa-regular fa-circle-right mr-2 text-cyan-400"></i> The subordinate position of women also continued, and the practice of <span class="chip chip-rose">Sati</span> was widely prevalent in India.</p>
+        <p><i class="fa-regular fa-circle-right mr-2 text-cyan-400"></i> The isolation of women and the <span class="chip chip-purple">purdah system</span> became so common that even Hindu women followed it.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="technology">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-cyan mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-cyan"><i class="fa-solid fa-microchip"></i></div>
+        <h2 class="text-2xl font-bold text-white">Technological Advancement</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-circle-right mr-2 text-cyan-400"></i> The Muslims brought new techniques and crafts to India like <span class="chip chip-purple">Saqiya</span> (water wheel), <span class="chip chip-purple">spinning wheel</span>, <span class="chip chip-purple">pit-loom</span>, <span class="chip chip-purple">lime mortar</span>, <span class="chip chip-purple">true arches</span>, <span class="chip chip-purple">dome</span>, <span class="chip chip-purple">paper and bookbinding</span>, <span class="chip chip-purple">stirrup</span>, <span class="chip chip-purple">horseshoe</span>, <span class="chip chip-purple">gunpowder</span>, <span class="chip chip-purple">tin coating</span> and <span class="chip chip-purple">mariner's compass</span>.</p>
+        <p><i class="fa-regular fa-circle-right mr-2 text-cyan-400"></i> The Indians accepted all these without hesitation or opposition.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="architecture">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-rose mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-rose"><i class="fa-solid fa-building-columns"></i></div>
+        <h2 class="text-2xl font-bold text-white">Art and Architecture</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-circle-right mr-2 text-rose-400"></i> The art and architecture of the Delhi Sultanate were distinct from the Indian style.</p>
+        <p><i class="fa-regular fa-circle-right mr-2 text-rose-400"></i> The Turkish rulers introduced <span class="chip chip-purple">arches</span>, <span class="chip chip-purple">domes</span>, <span class="chip chip-purple">lofty towers</span> and ornaments using the <span class="chip chip-yellow">Arabic script</span>.</p>
+        <p><i class="fa-regular fa-circle-right mr-2 text-rose-400"></i> The skill of the Indian stone cutters was also used.</p>
+        <p><i class="fa-regular fa-circle-right mr-2 text-rose-400"></i> The Turks also put colour to their buildings by using <span class="chip chip-purple">marbles</span>, and <span class="chip chip-purple">red and yellow sandstones</span>.</p>
+        <p><i class="fa-regular fa-circle-right mr-2 text-rose-400"></i> Initially, they converted temples and other structures demolished into mosques. For instance, the <span class="chip chip-blue">Quwwat-ul-Islam Mosque</span> near Qutub Minar in Delhi was built using materials taken from destroying many Hindu and Jain temples.</p>
+        <p><i class="fa-regular fa-circle-right mr-2 text-rose-400"></i> However, they later began to construct new structures.</p>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-4">
+          <div class="bg-white/[0.03] rounded-xl p-5 border border-white/5">
+            <div class="flex items-center gap-2 mb-2"><i class="fa-solid fa-circle-check text-rose-400"></i><h3 class="font-semibold text-white text-sm">Key Structures</h3></div>
+            <ul class="space-y-1 text-sm text-white/70 list-none pl-0">
+              <li><i class="fa-solid fa-circle mr-2 text-rose-400" style="font-size:8px"></i><span class="chip chip-yellow">Qutub Minar</span> — Started by Aibek, completed by Iltutmish. 71-metre tower dedicated to Sufi saint <span class="chip chip-purple">Qutbuddin Bakthiyar Kaki</span>. Balconies projected from main building.</li>
+              <li><i class="fa-solid fa-circle mr-2 text-rose-400" style="font-size:8px"></i><span class="chip chip-yellow">Alai Darwaza</span> — Entrance added by Alauddin Khalji to Qutub Minar. Dome built on scientific lines.</li>
+              <li><i class="fa-solid fa-circle mr-2 text-rose-400" style="font-size:8px"></i><span class="chip chip-yellow">Hauz Khas</span> — Built by Alauddin Khilji.</li>
+              <li><i class="fa-solid fa-circle mr-2 text-rose-400" style="font-size:8px"></i>Tughlaq buildings — Built by combining arch and dome. Used cheaper grey colour stones.</li>
+              <li><i class="fa-solid fa-circle mr-2 text-rose-400" style="font-size:8px"></i><span class="chip chip-yellow">Tughlaqabad Fort</span> — Palace with beautiful lake, constructed during Ghyasuddin Tughlaq.</li>
+              <li><i class="fa-solid fa-circle mr-2 text-rose-400" style="font-size:8px"></i><span class="chip chip-yellow">Tomb of Ghyasuddin</span> — Constructed by Muhammad bin Tughlaq on a high platform.</li>
+              <li><i class="fa-solid fa-circle mr-2 text-rose-400" style="font-size:8px"></i><span class="chip chip-yellow">Kotla Fort</span> — Built by Firoz Shah Tughlaq at Delhi.</li>
+              <li><i class="fa-solid fa-circle mr-2 text-rose-400" style="font-size:8px"></i><span class="chip chip-yellow">Lodi Garden</span> — Established in Delhi during the Lodi Dynasty.</li>
+            </ul>
+          </div>
+          <div class="bg-white/[0.03] rounded-xl p-5 border border-white/5">
+            <div class="flex items-center gap-2 mb-2"><i class="fa-solid fa-music text-rose-400"></i><h3 class="font-semibold text-white text-sm">Music</h3></div>
+            <ul class="space-y-1 text-sm text-white/70 list-none pl-0">
+              <li><i class="fa-solid fa-circle mr-2 text-rose-400" style="font-size:8px"></i>New musical instruments — <span class="chip chip-purple">sarangi</span> and <span class="chip chip-purple">rabab</span> were introduced.</li>
+              <li><i class="fa-solid fa-circle mr-2 text-rose-400" style="font-size:8px"></i><span class="chip chip-rose">Amir Khusrau</span> introduced many new ragas — <span class="chip chip-purple">ghora</span> and <span class="chip chip-purple">sanam</span>.</li>
+              <li><i class="fa-solid fa-circle mr-2 text-rose-400" style="font-size:8px"></i>He developed a new style of light music known as <span class="chip chip-yellow">qawwali</span> by blending the Hindu and Iranian systems.</li>
+              <li><i class="fa-solid fa-circle mr-2 text-rose-400" style="font-size:8px"></i>The invention of the <span class="chip chip-purple">sitar</span> was also attributed to him.</li>
+              <li><i class="fa-solid fa-circle mr-2 text-rose-400" style="font-size:8px"></i>Indian classical work <span class="chip chip-yellow">Raag Darpan</span> was translated into Persian during Firoz Tughlaq's reign.</li>
+              <li><i class="fa-solid fa-circle mr-2 text-rose-400" style="font-size:8px"></i><span class="chip chip-purple">Pir Bhodan</span> — A Sufi saint and one of the great musicians of this period.</li>
+              <li><i class="fa-solid fa-circle mr-2 text-rose-400" style="font-size:8px"></i><span class="chip chip-rose">Raja Man Singh</span> of Gwalior was a great lover of music who encouraged the composition of <span class="chip chip-yellow">Man Kautuhal</span>.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="literature">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-emerald mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-emerald"><i class="fa-solid fa-feather"></i></div>
+        <h2 class="text-2xl font-bold text-white">Literature</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-circle-right mr-2 text-emerald-400"></i> The Delhi Sultans patronised learning and literature. Many of them had a great love for Arabic and Persian literature.</p>
+        <p><i class="fa-regular fa-circle-right mr-2 text-emerald-400"></i> Learned men came from Persia, and the Persian language got encouragement from the rulers.</p>
+        <p><i class="fa-regular fa-circle-right mr-2 text-emerald-400"></i> Besides theology and poetry, the writing of history was also promoted.</p>
+
+        <div class="bg-white/[0.03] rounded-xl p-5 border border-white/5 mt-4">
+          <div class="flex items-center gap-2 mb-3"><i class="fa-solid fa-pen-fancy text-emerald-400"></i><h3 class="font-semibold text-white">Historians & Their Works</h3></div>
+          <ul class="space-y-2 text-sm text-white/70 list-none pl-0">
+            <li><i class="fa-solid fa-circle mr-2 text-emerald-400" style="font-size:8px"></i><span class="chip chip-rose">Hasan Nizami</span> — Famous historian</li>
+            <li><i class="fa-solid fa-circle mr-2 text-emerald-400" style="font-size:8px"></i><span class="chip chip-rose">Minhaj-us-Siraj</span> — Wrote <span class="chip chip-purple">Tabaqat-i-Nasari</span>, a comprehensive history of Muslim dynasties up to 1260.</li>
+            <li><i class="fa-solid fa-circle mr-2 text-emerald-400" style="font-size:8px"></i><span class="chip chip-rose">Ziauddin Barani</span> — Wrote <span class="chip chip-purple">Tarikh-i-Firoz Shahi</span>, containing history of Delhi Sultanate, especially the Tughlaq dynasty.</li>
+            <li><i class="fa-solid fa-circle mr-2 text-emerald-400" style="font-size:8px"></i><span class="chip chip-rose">Shams-Siraj Afif</span> — Famous historian</li>
+          </ul>
+        </div>
+
+        <div class="bg-white/[0.03] rounded-xl p-5 border border-white/5">
+          <div class="flex items-center gap-2 mb-3"><i class="fa-regular fa-star text-emerald-400"></i><h3 class="font-semibold text-white">Amir Khusrau (1252-1325)</h3></div>
+          <ul class="space-y-2 text-sm text-white/70 list-none pl-0">
+            <li><i class="fa-solid fa-circle mr-2 text-emerald-400" style="font-size:8px"></i>Famous Persian writer who wrote several poems.</li>
+            <li><i class="fa-solid fa-circle mr-2 text-emerald-400" style="font-size:8px"></i>Experimented with several poetic forms and created a new style of Persian poetry called <span class="chip chip-yellow">Sabaqi-Hind</span> or the <span class="chip chip-yellow">Indian style</span>.</li>
+            <li><i class="fa-solid fa-circle mr-2 text-emerald-400" style="font-size:8px"></i>Also wrote some Hindi verses.</li>
+            <li><i class="fa-solid fa-circle mr-2 text-emerald-400" style="font-size:8px"></i><span class="chip chip-purple">Khazain-ul-Futuh</span> speaks about Alauddin's conquests.</li>
+            <li><i class="fa-solid fa-circle mr-2 text-emerald-400" style="font-size:8px"></i><span class="chip chip-purple">Tughlaq Nama</span> highlights the rise of Ghyiasuddin Tughlaq.</li>
+          </ul>
+        </div>
+
+        <div class="bg-white/[0.03] rounded-xl p-5 border border-white/5">
+          <div class="flex items-center gap-2 mb-3"><i class="fa-solid fa-language text-emerald-400"></i><h3 class="font-semibold text-white">Languages & Translations</h3></div>
+          <ul class="space-y-2 text-sm text-white/70 list-none pl-0">
+            <li><i class="fa-solid fa-circle mr-2 text-emerald-400" style="font-size:8px"></i>Sanskrit and Persian served as link languages in the Delhi Sultanate.</li>
+            <li><i class="fa-solid fa-circle mr-2 text-emerald-400" style="font-size:8px"></i><span class="chip chip-rose">Zia Nakshabi</span> was the first to translate Sanskrit stories into Persian. <span class="chip chip-purple">Tutu Nama</span> (Book of the Parrot) became popular and was translated into Turkish and later into many European languages.</li>
+            <li><i class="fa-solid fa-circle mr-2 text-emerald-400" style="font-size:8px"></i>The famous <span class="chip chip-purple">Rajatarangini</span> written by <span class="chip chip-rose">Kalhana</span> belonged to the reign of <span class="chip chip-rose">Zain-ul-Abidin</span>, the ruler of Kashmir.</li>
+            <li><i class="fa-solid fa-circle mr-2 text-emerald-400" style="font-size:8px"></i>Several Sanskrit works on medicine and music were translated into Persian.</li>
+            <li><i class="fa-solid fa-circle mr-2 text-emerald-400" style="font-size:8px"></i><span class="chip chip-rose">Alberuni's</span> <span class="chip chip-purple">Kitab-ul-Hind</span> is the most famous work in Arabic.</li>
+            <li><i class="fa-solid fa-circle mr-2 text-emerald-400" style="font-size:8px"></i>Regional languages also flourished. <span class="chip chip-rose">Chand Baradi</span> was a famous Hindi poet.</li>
+            <li><i class="fa-solid fa-circle mr-2 text-emerald-400" style="font-size:8px"></i>Bengali literature had also advanced, and <span class="chip chip-rose">Nusrat Shah</span> patronised the translation of <span class="chip chip-purple">Mahabharata</span> into Bengali.</li>
+            <li><i class="fa-solid fa-circle mr-2 text-emerald-400" style="font-size:8px"></i>The Bhakti cult led to the growth of the Gujarati and Marathi languages.</li>
+            <li><i class="fa-solid fa-circle mr-2 text-emerald-400" style="font-size:8px"></i>The Vijayanagar Empire patronised Telugu and Kannada literature.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider-grad my-8"></div>
+  <div class="text-center text-white/20 text-xs py-6">
+    <i class="fa-regular fa-copyright mr-1"></i> BPSC Medieval Indian History — <a href="med_ch3_part1.html" class="text-white/30 hover:text-white/60 transition">← Chapter 3 Part 1</a> &middot; <a href="med_ch4_part1.html" class="text-white/30 hover:text-white/60 transition">Chapter 4 Part 1 →</a>
+  </div>
+</div>
+
+<a id="scrollTopBtn" class="scroll-top" href="#" onclick="window.scrollTo({top:0,behavior:'smooth'});return false">
+  <i class="fa-solid fa-arrow-up"></i>
+</a>
+
+<script>
+window.addEventListener('scroll',function(){
+  var h = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+  var p = (window.scrollY / h) * 100;
+  document.getElementById('progress-bar').style.width = p + '%';
+  document.getElementById('scrollTopBtn').classList.toggle('visible', window.scrollY > 400);
+});
+</script>
+</body>
+</html>

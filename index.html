@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>BPSC Ancient &amp; Medieval Indian History — Complete Notes</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;background:#06060b;color:#fff;overflow-x:hidden}
+::-webkit-scrollbar{width:6px}
+::-webkit-scrollbar-track{background:#06060b}
+::-webkit-scrollbar-thumb{background:linear-gradient(180deg,#f5576c,#4facfe);border-radius:3px}
+
+.prog-bar{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,#f5576c,#4facfe,#43e97b,#a855f7,#fbbf24);background-size:200% 100%;animation:shimmer 2s linear infinite;z-index:9999;transition:width .3s ease}
+@keyframes shimmer{0%{background-position:0% 0%}100%{background-position:200% 0%}}
+
+.navbar{position:fixed;top:0;left:0;right:0;z-index:9998;background:rgba(6,6,11,0.8);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border-bottom:1px solid rgba(255,255,255,0.05);transition:all .3s ease}
+.navbar.scrolled{background:rgba(6,6,11,0.95);border-bottom-color:rgba(255,255,255,0.08)}
+.nav-inner{max-width:1200px;margin:0 auto;padding:0 1.25rem;display:flex;align-items:center;justify-content:space-between;height:64px}
+.nav-logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.nav-logo-icon{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,#f5576c,#4facfe);display:flex;align-items:center;justify-content:center;font-size:16px;color:#fff}
+.nav-logo-text{font-weight:800;font-size:1.1rem;background:linear-gradient(135deg,#f093fb,#f5576c,#4facfe);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.nav-links{display:flex;align-items:center;gap:4px}
+.nav-links a{color:rgba(255,255,255,0.5);text-decoration:none;font-size:.82rem;font-weight:500;padding:6px 14px;border-radius:8px;transition:all .3s ease}
+.nav-links a:hover{color:#fff;background:rgba(255,255,255,0.06)}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px;background:none;border:none}
+.hamburger span{display:block;width:24px;height:2px;background:rgba(255,255,255,0.6);border-radius:2px;transition:all .3s ease}
+.hamburger.active span:nth-child(1){transform:rotate(45deg) translate(5px,5px)}
+.hamburger.active span:nth-child(2){opacity:0}
+.hamburger.active span:nth-child(3){transform:rotate(-45deg) translate(5px,-5px)}
+
+.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;padding:6rem 1.25rem 4rem}
+.hero-bg{position:absolute;inset:0;z-index:0}
+.hero-bg .orb{position:absolute;border-radius:50%;filter:blur(80px);opacity:0.4;animation:orbFloat 8s ease-in-out infinite}
+.hero-bg .orb:nth-child(1){width:400px;height:400px;background:#f5576c;top:-10%;right:-5%;animation-delay:0s}
+.hero-bg .orb:nth-child(2){width:350px;height:350px;background:#4facfe;bottom:-8%;left:-5%;animation-delay:2s}
+.hero-bg .orb:nth-child(3){width:250px;height:250px;background:#a855f7;top:50%;left:50%;transform:translate(-50%,-50%);animation-delay:4s;opacity:0.2}
+@keyframes orbFloat{0%,100%{transform:translate(0,0) scale(1)}33%{transform:translate(30px,-30px) scale(1.05)}66%{transform:translate(-20px,20px) scale(0.95)}}
+.grid-lines{position:absolute;inset:0;z-index:0;background-image:linear-gradient(rgba(255,255,255,0.02) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,0.02) 1px,transparent 1px);background-size:60px 60px}
+.hero-content{position:relative;z-index:1;text-align:center;max-width:800px}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;padding:6px 18px;border-radius:999px;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);font-size:.75rem;color:rgba(255,255,255,0.5);margin-bottom:1.5rem;animation:fadeUp .8s ease forwards}
+.hero h1{font-size:clamp(2rem,6vw,4.5rem);font-weight:900;line-height:1.1;margin-bottom:1rem;animation:fadeUp .8s ease .15s forwards;opacity:0}
+.hero h1 .gradient-text{background:linear-gradient(135deg,#f093fb,#f5576c,#4facfe,#00f2fe,#43e97b);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;background-size:300% 300%;animation:gradientShift 4s ease infinite}
+@keyframes gradientShift{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+.hero-sub{font-size:clamp(.9rem,1.8vw,1.15rem);color:rgba(255,255,255,0.45);max-width:600px;margin:0 auto 2rem;line-height:1.7;animation:fadeUp .8s ease .3s forwards;opacity:0}
+.hero-stats{display:flex;justify-content:center;gap:2.5rem;flex-wrap:wrap;animation:fadeUp .8s ease .45s forwards;opacity:0}
+.hero-stat{text-align:center}
+.hero-stat-num{font-size:2rem;font-weight:800;background:linear-gradient(135deg,#f5576c,#4facfe);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.hero-stat-label{font-size:.75rem;color:rgba(255,255,255,0.35);margin-top:2px}
+@keyframes fadeUp{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
+
+.scroll-indicator{position:absolute;bottom:2rem;left:50%;transform:translateX(-50%);z-index:1;display:flex;flex-direction:column;align-items:center;gap:8px;color:rgba(255,255,255,0.2);font-size:.7rem;animation:bounce 2s ease infinite}
+.scroll-indicator i{font-size:1rem}
+@keyframes bounce{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(8px)}}
+
+.section{padding:4rem 1.25rem;max-width:1200px;margin:0 auto}
+.section-header{text-align:center;margin-bottom:3rem}
+.section-tag{display:inline-flex;align-items:center;gap:6px;padding:4px 14px;border-radius:999px;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.06);font-size:.7rem;color:rgba(255,255,255,0.4);margin-bottom:1rem;letter-spacing:.05em;text-transform:uppercase}
+.section-title{font-size:clamp(1.5rem,3.5vw,2.5rem);font-weight:800;margin-bottom:.5rem}
+.section-desc{color:rgba(255,255,255,0.35);font-size:.9rem;max-width:500px;margin:0 auto}
+
+.group-grid{display:grid;gap:1.5rem}
+.group-card{background:linear-gradient(145deg,rgba(255,255,255,0.04),rgba(255,255,255,0.01));backdrop-filter:blur(12px);border-radius:20px;border:1px solid rgba(255,255,255,0.06);overflow:hidden;transition:all .4s cubic-bezier(.175,.885,.32,1.275);opacity:0;transform:translateY(40px)}
+.group-card.visible{opacity:1;transform:translateY(0)}
+.group-card:hover{transform:translateY(-6px);border-color:rgba(255,255,255,0.12);box-shadow:0 30px 80px -20px rgba(0,0,0,0.6)}
+.group-card-header{padding:1.5rem 1.5rem 1rem;display:flex;align-items:center;gap:14px;cursor:pointer;user-select:none}
+.group-card-header .icon-wrap{width:44px;height:44px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.2rem;flex-shrink:0}
+.group-card-header h3{font-size:1.05rem;font-weight:700;flex:1}
+.group-card-header .toggle-icon{color:rgba(255,255,255,0.2);transition:transform .4s ease;font-size:.85rem}
+.group-card.open .toggle-icon{transform:rotate(180deg)}
+.group-card-body{max-height:0;overflow:hidden;transition:max-height .5s ease,opacity .4s ease, padding .4s ease;opacity:0;padding:0 1.5rem}
+.group-card.open .group-card-body{max-height:3000px;opacity:1;padding:0 1.5rem 1.5rem}
+.chapter-grid{display:grid;gap:10px;padding-top:6px}
+.chapter-link{display:flex;align-items:center;gap:12px;padding:12px 16px;border-radius:12px;background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.04);text-decoration:none;color:rgba(255,255,255,0.7);font-size:.85rem;font-weight:500;transition:all .3s ease}
+.chapter-link:hover{background:rgba(255,255,255,0.05);border-color:rgba(255,255,255,0.1);color:#fff;transform:translateX(4px)}
+.chapter-link .num{font-size:.7rem;font-weight:700;width:24px;height:24px;border-radius:6px;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-family:monospace}
+.chapter-link .arrow{color:rgba(255,255,255,0.15);margin-left:auto;font-size:.75rem;transition:all .3s ease}
+.chapter-link:hover .arrow{color:rgba(255,255,255,0.5);transform:translateX(3px)}
+
+.color-pink .icon-wrap,.color-pink .num{background:rgba(245,87,108,0.15);color:#f5576c}
+.color-blue .icon-wrap,.color-blue .num{background:rgba(79,172,254,0.15);color:#4facfe}
+.color-green .icon-wrap,.color-green .num{background:rgba(67,233,123,0.15);color:#43e97b}
+.color-purple .icon-wrap,.color-purple .num{background:rgba(168,85,247,0.15);color:#a855f7}
+.color-orange .icon-wrap,.color-orange .num{background:rgba(251,146,60,0.15);color:#fb923c}
+.color-cyan .icon-wrap,.color-cyan .num{background:rgba(34,211,238,0.15);color:#22d3ee}
+.color-yellow .icon-wrap,.color-yellow .num{background:rgba(251,191,36,0.15);color:#fbbf24}
+.color-rose .icon-wrap,.color-rose .num{background:rgba(244,63,94,0.15);color:#f43f5e}
+.color-indigo .icon-wrap,.color-indigo .num{background:rgba(99,102,241,0.15);color:#6366f1}
+.color-emerald .icon-wrap,.color-emerald .num{background:rgba(52,211,153,0.15);color:#34d399}
+
+.roundel-purple{border-left:3px solid #a855f7}
+.roundel-pink{border-left:3px solid #f5576c}
+.roundel-blue{border-left:3px solid #4facfe}
+.roundel-green{border-left:3px solid #43e97b}
+.roundel-orange{border-left:3px solid #fb923c}
+.roundel-cyan{border-left:3px solid #22d3ee}
+.roundel-yellow{border-left:3px solid #fbbf24}
+
+.footer{border-top:1px solid rgba(255,255,255,0.05);padding:2rem 1.25rem;text-align:center;color:rgba(255,255,255,0.2);font-size:.75rem}
+.footer a{color:rgba(255,255,255,0.35);text-decoration:none;transition:color .3s}
+.footer a:hover{color:#fff}
+
+.scroll-top{position:fixed;bottom:2rem;right:1.5rem;width:46px;height:46px;border-radius:50%;background:linear-gradient(135deg,#f5576c,#4facfe);color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.1rem;box-shadow:0 8px 32px rgba(245,87,108,0.3);transition:all .4s ease;opacity:0;transform:translateY(20px);pointer-events:none;z-index:9999;border:none;cursor:pointer}
+.scroll-top.visible{opacity:1;transform:translateY(0);pointer-events:auto}
+.scroll-top:hover{transform:translateY(-4px);box-shadow:0 12px 40px rgba(245,87,108,0.5)}
+
+@media(max-width:768px){
+  .nav-links{position:fixed;top:64px;left:0;right:0;background:rgba(6,6,11,0.98);backdrop-filter:blur(20px);flex-direction:column;padding:1rem;gap:4px;transform:translateY(-110%);opacity:0;transition:all .4s ease;border-bottom:1px solid rgba(255,255,255,0.05)}
+  .nav-links.open{transform:translateY(0);opacity:1}
+  .nav-links a{width:100%;padding:12px 16px;font-size:.9rem}
+  .hamburger{display:flex}
+  .hero-stats{gap:1.5rem}
+  .group-card-header{padding:1.25rem 1.25rem .75rem}
+  .group-card.open .group-card-body{padding:0 1.25rem 1.25rem}
+  .group-card-body{max-height:none;opacity:1;padding:0 1.25rem 1.25rem}
+  .group-card .toggle-icon{display:none}
+}
+
+@media(min-width:769px){
+  .group-grid{grid-template-columns:1fr 1fr}
+}
+</style>
+</head>
+<body>
+
+<div id="prog" class="prog-bar" style="width:0%"></div>
+
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="#" class="nav-logo">
+      <div class="nav-logo-icon"><i class="fa-solid fa-landmark"></i></div>
+      <span class="nav-logo-text">BPSC History</span>
+    </a>
+    <div class="nav-links" id="navLinks">
+      <a href="#chapters"><i class="fa-regular fa-file-lines mr-1.5"></i>Chapters</a>
+      <a href="https://en.wikipedia.org/wiki/Ancient_India" target="_blank" rel="noopener"><i class="fa-regular fa-compass mr-1.5"></i>Reference</a>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<section class="hero" id="top">
+  <div class="hero-bg">
+    <div class="orb"></div>
+    <div class="orb"></div>
+    <div class="orb"></div>
+    <div class="grid-lines"></div>
+  </div>
+  <div class="hero-content">
+    <div class="hero-badge"><i class="fa-regular fa-book-open text-blue-400"></i> Complete Study Material</div>
+    <h1><span class="gradient-text">Ancient &amp; Medieval<br>Indian History</span><br>for BPSC</h1>
+    <p class="hero-sub">Comprehensive chapter-wise notes covering the entire ancient and medieval Indian history syllabus — from prehistoric times to the Maratha empire — designed for BPSC aspirants.</p>
+    <div class="hero-stats">
+      <div class="hero-stat"><div class="hero-stat-num">32</div><div class="hero-stat-label">Chapters</div></div>
+      <div class="hero-stat"><div class="hero-stat-num">7</div><div class="hero-stat-label">Eras</div></div>
+      <div class="hero-stat"><div class="hero-stat-num">100%</div><div class="hero-stat-label">Syllabus</div></div>
+    </div>
+  </div>
+  <div class="scroll-indicator">
+    <span>Scroll</span>
+    <i class="fa-solid fa-chevron-down"></i>
+  </div>
+</section>
+
+<section class="section" id="chapters">
+  <div class="section-header">
+    <div class="section-tag"><i class="fa-regular fa-map"></i> Study Plan</div>
+    <h2 class="section-title">All <span class="gradient-text">Chapters</span></h2>
+    <p class="section-desc">Organized chronologically by historical period. Click any topic to expand and access notes.</p>
+  </div>
+
+  <div class="group-grid">
+
+    <div class="group-card color-purple roundel-purple">
+      <div class="group-card-header" onclick="this.parentElement.classList.toggle('open')">
+        <div class="icon-wrap"><i class="fa-solid fa-timeline"></i></div>
+        <h3>Foundation</h3>
+        <i class="fa-solid fa-chevron-down toggle-icon"></i>
+      </div>
+      <div class="group-card-body">
+        <div class="chapter-grid">
+          <a href="chapter1.html" class="chapter-link"><span class="num">01</span> Sources of Ancient Indian History<i class="fa-solid fa-arrow-right arrow"></i></a>
+          <a href="chapter2.html" class="chapter-link"><span class="num">02</span> Prehistoric India — Stone Age &amp; Chalcolithic<i class="fa-solid fa-arrow-right arrow"></i></a>
+          <a href="chapter3.html" class="chapter-link"><span class="num">03</span> Megalithic Culture &amp; Iron Age<i class="fa-solid fa-arrow-right arrow"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="group-card color-blue roundel-blue">
+      <div class="group-card-header" onclick="this.parentElement.classList.toggle('open')">
+        <div class="icon-wrap"><i class="fa-solid fa-city"></i></div>
+        <h3>Indus Valley Civilization</h3>
+        <i class="fa-solid fa-chevron-down toggle-icon"></i>
+      </div>
+      <div class="group-card-body">
+        <div class="chapter-grid">
+          <a href="indus_valley(1).html" class="chapter-link"><span class="num">04</span> IVC — Overview &amp; Features<i class="fa-solid fa-arrow-right arrow"></i></a>
+          <a href="indus_valley(2).html" class="chapter-link"><span class="num">05</span> IVC — Decline, Continuity &amp; Site Table<i class="fa-solid fa-arrow-right arrow"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="group-card color-green roundel-green">
+      <div class="group-card-header" onclick="this.parentElement.classList.toggle('open')">
+        <div class="icon-wrap"><i class="fa-solid fa-book"></i></div>
+        <h3>Vedic Age</h3>
+        <i class="fa-solid fa-chevron-down toggle-icon"></i>
+      </div>
+      <div class="group-card-body">
+        <div class="chapter-grid">
+          <a href="vedic(1).html" class="chapter-link"><span class="num">06</span> Rig Vedic Age<i class="fa-solid fa-arrow-right arrow"></i></a>
+          <a href="vedic(2).html" class="chapter-link"><span class="num">07</span> Economy &amp; Later Vedic Period<i class="fa-solid fa-arrow-right arrow"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="group-card color-orange roundel-orange">
+      <div class="group-card-header" onclick="this.parentElement.classList.toggle('open')">
+        <div class="icon-wrap"><i class="fa-solid fa-gavel"></i></div>
+        <h3>Mahajanapada &amp; Religious Movements</h3>
+        <i class="fa-solid fa-chevron-down toggle-icon"></i>
+      </div>
+      <div class="group-card-body">
+        <div class="chapter-grid">
+          <a href="janpadas(1).html" class="chapter-link"><span class="num">08</span> Mahajanapada Era<i class="fa-solid fa-arrow-right arrow"></i></a>
+          <a href="janapadas(2).html" class="chapter-link"><span class="num">09</span> Nanda Dynasty Extra Notes<i class="fa-solid fa-arrow-right arrow"></i></a>
+          <a href="buddhism_jainism.html" class="chapter-link"><span class="num">10</span> Buddhism &amp; Jainism — Part 1<i class="fa-solid fa-arrow-right arrow"></i></a>
+          <a href="buddhism_jainism(1).html" class="chapter-link"><span class="num">11</span> Buddhism &amp; Jainism — Part 2<i class="fa-solid fa-arrow-right arrow"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="group-card color-rose roundel-pink">
+      <div class="group-card-header" onclick="this.parentElement.classList.toggle('open')">
+        <div class="icon-wrap"><i class="fa-solid fa-crown"></i></div>
+        <h3>Mauryan Empire</h3>
+        <i class="fa-solid fa-chevron-down toggle-icon"></i>
+      </div>
+      <div class="group-card-body">
+        <div class="chapter-grid">
+          <a href="maurya(1).html" class="chapter-link"><span class="num">12</span> Mauryan Empire — Part 1<i class="fa-solid fa-arrow-right arrow"></i></a>
+          <a href="maurya(2).html" class="chapter-link"><span class="num">13</span> Mauryan Empire — Part 2<i class="fa-solid fa-arrow-right arrow"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="group-card color-cyan roundel-cyan">
+      <div class="group-card-header" onclick="this.parentElement.classList.toggle('open')">
+        <div class="icon-wrap"><i class="fa-solid fa-landmark"></i></div>
+        <h3>Post-Mauryan Period</h3>
+        <i class="fa-solid fa-chevron-down toggle-icon"></i>
+      </div>
+      <div class="group-card-body">
+        <div class="chapter-grid">
+          <a href="post_maurya(1).html" class="chapter-link"><span class="num">14</span> Post-Mauryan — Part 1<i class="fa-solid fa-arrow-right arrow"></i></a>
+          <a href="post_maurya(2).html" class="chapter-link"><span class="num">15</span> Post-Mauryan — Part 2<i class="fa-solid fa-arrow-right arrow"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="group-card color-yellow roundel-yellow">
+      <div class="group-card-header" onclick="this.parentElement.classList.toggle('open')">
+        <div class="icon-wrap"><i class="fa-solid fa-trophy"></i></div>
+        <h3>Gupta &amp; Post-Gupta</h3>
+        <i class="fa-solid fa-chevron-down toggle-icon"></i>
+      </div>
+      <div class="group-card-body">
+        <div class="chapter-grid">
+          <a href="gupta(1).html" class="chapter-link"><span class="num">16</span> Gupta Empire — Part 1<i class="fa-solid fa-arrow-right arrow"></i></a>
+          <a href="gupta(2).html" class="chapter-link"><span class="num">17</span> Gupta Empire — Part 2<i class="fa-solid fa-arrow-right arrow"></i></a>
+          <a href="post_gupta.html" class="chapter-link"><span class="num">18</span> Post-Gupta Period<i class="fa-solid fa-arrow-right arrow"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="group-card color-rose roundel-pink">
+      <div class="group-card-header" onclick="this.parentElement.classList.toggle('open')">
+        <div class="icon-wrap"><i class="fa-solid fa-mosque"></i></div>
+        <h3>Medieval Indian History</h3>
+        <i class="fa-solid fa-chevron-down toggle-icon"></i>
+      </div>
+      <div class="group-card-body">
+        <div class="chapter-grid">
+          <a href="med_ch1_part1.html" class="chapter-link"><span class="num">01</span> Early Medieval India — Part 1<i class="fa-solid fa-arrow-right arrow"></i></a>
+          <a href="med_ch1_part2.html" class="chapter-link"><span class="num">02</span> Early Medieval India — Part 2<i class="fa-solid fa-arrow-right arrow"></i></a>
+          <a href="med_ch2_part1.html" class="chapter-link"><span class="num">03</span> Turkish Invasion — Part 1<i class="fa-solid fa-arrow-right arrow"></i></a>
+          <a href="med_ch2_part2.html" class="chapter-link"><span class="num">04</span> Turkish Invasion — Part 2<i class="fa-solid fa-arrow-right arrow"></i></a>
+          <a href="med_ch3_part1.html" class="chapter-link"><span class="num">05</span> Delhi Sultanate — Part 1<i class="fa-solid fa-arrow-right arrow"></i></a>
+          <a href="med_ch3_part2.html" class="chapter-link"><span class="num">06</span> Delhi Sultanate — Part 2<i class="fa-solid fa-arrow-right arrow"></i></a>
+          <a href="med_ch4_part1.html" class="chapter-link"><span class="num">07</span> Regional Kingdoms — Part 1<i class="fa-solid fa-arrow-right arrow"></i></a>
+          <a href="med_ch4_part2.html" class="chapter-link"><span class="num">08</span> Regional Kingdoms — Part 2<i class="fa-solid fa-arrow-right arrow"></i></a>
+          <a href="med_ch5_part1.html" class="chapter-link"><span class="num">09</span> Bhakti &amp; Sufi — Part 1<i class="fa-solid fa-arrow-right arrow"></i></a>
+          <a href="med_ch5_part2.html" class="chapter-link"><span class="num">10</span> Bhakti &amp; Sufi — Part 2<i class="fa-solid fa-arrow-right arrow"></i></a>
+          <a href="med_ch6_part1.html" class="chapter-link"><span class="num">11</span> Mughal Empire — Part 1<i class="fa-solid fa-arrow-right arrow"></i></a>
+          <a href="med_ch6_part2.html" class="chapter-link"><span class="num">12</span> Mughal Empire — Part 2<i class="fa-solid fa-arrow-right arrow"></i></a>
+          <a href="med_ch7_part1.html" class="chapter-link"><span class="num">13</span> Maratha — Part 1<i class="fa-solid fa-arrow-right arrow"></i></a>
+          <a href="med_ch7_part2.html" class="chapter-link"><span class="num">14</span> Maratha — Part 2<i class="fa-solid fa-arrow-right arrow"></i></a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<footer class="footer">
+  <p class="mb-2"><i class="fa-regular fa-copyright mr-1"></i> BPSC Ancient Indian History Notes</p>
+  <p>Built with <i class="fa-solid fa-heart text-red-400"></i> for BPSC aspirants</p>
+</footer>
+
+<button class="scroll-top" id="scrollTopBtn" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+  <i class="fa-solid fa-arrow-up"></i>
+</button>
+
+<script>
+window.addEventListener('scroll',()=>{
+  const h=document.documentElement.scrollHeight-document.documentElement.clientHeight
+  document.getElementById('prog').style.width=(window.scrollY/h*100)+'%'
+  document.getElementById('scrollTopBtn').classList.toggle('visible',window.scrollY>400)
+  document.getElementById('navbar').classList.toggle('scrolled',window.scrollY>50)
+})
+
+document.getElementById('hamburger').addEventListener('click',()=>{
+  document.getElementById('hamburger').classList.toggle('active')
+  document.getElementById('navLinks').classList.toggle('open')
+})
+document.querySelectorAll('.nav-links a').forEach(a=>{
+  a.addEventListener('click',()=>{
+    document.getElementById('hamburger').classList.remove('active')
+    document.getElementById('navLinks').classList.remove('open')
+  })
+})
+
+const observer=new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}})
+},{threshold:0.1})
+document.querySelectorAll('.group-card').forEach(c=>observer.observe(c))
+
+document.querySelectorAll('.group-card').forEach(card=>{
+  if(window.innerWidth<=768) card.classList.add('open')
+})
+</script>
+</body>
+</html>

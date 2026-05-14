@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Delhi Sultanate — Part 1 | BPSC Medieval History</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+*{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;background:#0a0a0f;background-image:radial-gradient(ellipse at 20% 50%,rgba(72,0,255,0.05) 0%,transparent 50%),radial-gradient(ellipse at 80% 50%,rgba(255,0,128,0.05) 0%,transparent 50%);min-height:100vh}
+.gradient-text{background:linear-gradient(135deg,#f093fb,#f5576c,#4facfe,#00f2fe,#43e97b);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;background-size:300% 300%;animation:gradientShift 4s ease infinite}
+@keyframes gradientShift{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+.glow-card{background:linear-gradient(145deg,rgba(255,255,255,0.05),rgba(255,255,255,0.02));backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,0.06);transition:all .4s cubic-bezier(.175,.885,.32,1.275)}
+.glow-card:hover{transform:translateY(-4px);border-color:rgba(255,255,255,0.15);box-shadow:0 20px 60px -12px rgba(0,0,0,0.5)}
+.accent-pink{border-left:3px solid #f5576c}.accent-blue{border-left:3px solid #4facfe}.accent-green{border-left:3px solid #43e97b}.accent-purple{border-left:3px solid #a855f7}.accent-orange{border-left:3px solid #fb923c}.accent-cyan{border-left:3px solid #22d3ee}.accent-yellow{border-left:3px solid #fbbf24}.accent-rose{border-left:3px solid #f43f5e}.accent-indigo{border-left:3px solid #6366f1}.accent-emerald{border-left:3px solid #34d399}
+.bud-icon{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:10px;font-size:16px}
+.bud-icon-pink{background:rgba(245,87,108,0.15);color:#f5576c}.bud-icon-blue{background:rgba(79,172,254,0.15);color:#4facfe}.bud-icon-green{background:rgba(67,233,123,0.15);color:#43e97b}.bud-icon-purple{background:rgba(168,85,247,0.15);color:#a855f7}.bud-icon-orange{background:rgba(251,146,60,0.15);color:#fb923c}.bud-icon-cyan{background:rgba(34,211,238,0.15);color:#22d3ee}.bud-icon-yellow{background:rgba(251,191,36,0.15);color:#fbbf24}.bud-icon-rose{background:rgba(244,63,94,0.15);color:#f43f5e}.bud-icon-indigo{background:rgba(99,102,241,0.15);color:#6366f1}.bud-icon-emerald{background:rgba(52,211,153,0.15);color:#34d399}
+.faq-checkbox{display:none}
+.faq-content{max-height:0;overflow:hidden;transition:max-height .5s ease,opacity .4s ease;opacity:0}
+.faq-checkbox:checked~.faq-content{max-height:5000px;opacity:1}
+.faq-checkbox:checked~.faq-toggle .fa-chevron-down{transform:rotate(180deg)}
+.faq-toggle{cursor:pointer;user-select:none}
+.faq-toggle .fa-chevron-down{transition:transform .4s ease}
+.chip{display:inline-block;padding:.2rem .7rem;border-radius:999px;font-size:.7rem;font-weight:600;letter-spacing:.02em}
+.chip-pink{background:rgba(245,87,108,0.15);color:#f5576c;border:1px solid rgba(245,87,108,0.25)}
+.chip-blue{background:rgba(79,172,254,0.15);color:#4facfe;border:1px solid rgba(79,172,254,0.25)}
+.chip-green{background:rgba(67,233,123,0.15);color:#43e97b;border:1px solid rgba(67,233,123,0.25)}
+.chip-purple{background:rgba(168,85,247,0.15);color:#a855f7;border:1px solid rgba(168,85,247,0.25)}
+.chip-orange{background:rgba(251,146,60,0.15);color:#fb923c;border:1px solid rgba(251,146,60,0.25)}
+.chip-cyan{background:rgba(34,211,238,0.15);color:#22d3ee;border:1px solid rgba(34,211,238,0.25)}
+.chip-yellow{background:rgba(251,191,36,0.15);color:#fbbf24;border:1px solid rgba(251,191,36,0.25)}
+.chip-rose{background:rgba(244,63,94,0.15);color:#f43f5e;border:1px solid rgba(244,63,94,0.25)}
+.chip-emerald{background:rgba(52,211,153,0.15);color:#34d399;border:1px solid rgba(52,211,153,0.25)}
+.chip-indigo{background:rgba(99,102,241,0.15);color:#6366f1;border:1px solid rgba(99,102,241,0.25)}
+.divider-grad{height:2px;background:linear-gradient(90deg,transparent,rgba(255,255,255,0.1),transparent)}
+.prog-bar{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,#f5576c,#4facfe,#43e97b,#a855f7,#fbbf24);background-size:200% 100%;animation:shimmer 2s linear infinite;z-index:9999;transition:width .3s ease}
+@keyframes shimmer{0%{background-position:0% 0%}100%{background-position:200% 0%}}
+.toc-link{color:rgba(255,255,255,0.6);transition:all .3s ease;font-size:.85rem;padding:.3rem .75rem;border-radius:6px;display:block}
+.toc-link:hover{color:#fff;background:rgba(255,255,255,0.05);text-decoration:none}
+.scroll-top{position:fixed;bottom:2rem;right:2rem;width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,#f5576c,#4facfe);color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.2rem;box-shadow:0 8px 32px rgba(245,87,108,0.3);transition:all .4s ease;opacity:0;transform:translateY(20px);pointer-events:none;z-index:9999}
+.scroll-top.visible{opacity:1;transform:translateY(0);pointer-events:auto}
+.scroll-top:hover{transform:translateY(-4px);box-shadow:0 12px 40px rgba(245,87,108,0.5)}
+</style>
+</head>
+<body>
+
+<div id="progress-bar" class="prog-bar" style="width:0%"></div>
+
+<div class="max-w-5xl mx-auto px-4 py-8">
+  <div class="text-center mb-12">
+    <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10 text-xs text-white/50 mb-4">
+      <i class="fa-regular fa-bookmark text-orange-400"></i> Medieval Indian History — Chapter 3
+    </div>
+    <h1 class="text-4xl md:text-5xl font-black gradient-text leading-tight mb-3">
+      <i class="fa-solid fa-chess-king mr-3" style="-webkit-text-fill-color:initial;background:linear-gradient(135deg,#f093fb,#f5576c);-webkit-background-clip:text;background-clip:text"></i>
+      Delhi Sultanate — Part 1
+    </h1>
+    <p class="text-white/40 text-sm md:text-base max-w-xl mx-auto">
+      <i class="fa-regular fa-circle-info mr-1"></i> 1206 — 1414 CE · Slave · Khilji · Tughlaq Dynasties · Part 1
+    </p>
+  </div>
+
+  <div class="divider-grad my-8"></div>
+
+  <details class="bg-white/[0.03] rounded-2xl border border-white/10 mb-4 overflow-hidden group">
+    <summary class="flex items-center gap-3 p-5 cursor-pointer hover:bg-white/[0.02] transition-colors list-none marker:hidden">
+      <div class="bud-icon bud-icon-orange"><i class="fa-solid fa-list"></i></div>
+      <div class="flex-1"><span class="text-white font-semibold text-lg">Contents</span></div>
+      <i class="fa-solid fa-chevron-down text-white/30 group-open:rotate-180 transition-transform duration-300"></i>
+    </summary>
+    <div class="px-5 pb-5 grid grid-cols-1 md:grid-cols-2 gap-1">
+      <a href="#overview" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-orange-400"></i>Overview — Delhi Sultanate</a>
+      <a href="#slave-dynasty" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-pink-400"></i>Slave Dynasty (Mamluk)</a>
+      <a href="#qutubdin-aibak" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-pink-400"></i>Qutubdin Aibak (1206-1210)</a>
+      <a href="#iltutmish" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-pink-400"></i>Shamsuddin Iltutmish (1211-1236)</a>
+      <a href="#razia-sultan" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-pink-400"></i>Razia Sultan (1236-1240)</a>
+      <a href="#balban" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-pink-400"></i>Balban (1266-1287)</a>
+      <a href="#khilji-dynasty" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-blue-400"></i>Khilji Dynasty (1290-1320)</a>
+      <a href="#jalaluddin-khilji" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-blue-400"></i>Jalaluddin Firuz Khilji (1290-96)</a>
+      <a href="#alauddin-khilji" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-blue-400"></i>Alauddin Khalji (1296-1316)</a>
+      <a href="#market-reforms" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-blue-400"></i>Market Reforms</a>
+      <a href="#tuqhlaq-dynasty" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-green-400"></i>Tughlaq Dynasty (1320-1414)</a>
+      <a href="#ghiyasuddin-tughlaq" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-green-400"></i>Ghiyasuddin Tughlaq (1320-25)</a>
+      <a href="#muhammad-bin-tughlaq" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-green-400"></i>Muhammad bin Tughlaq (1325-51)</a>
+      <a href="#firoz-shah-tughlaq" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-green-400"></i>Firoz Shah Tughlaq (1351-88)</a>
+    </div>
+  </details>
+
+  <section id="overview">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-orange mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-orange"><i class="fa-solid fa-landmark"></i></div>
+        <h2 class="text-2xl font-bold text-white">Overview — Delhi Sultanate</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-clock mr-2 text-orange-400"></i> During the medieval period, India was ruled by several Turkish Sultans who belonged to the Turkish clan. Five dynasties ruled over Delhi during this period: the <span class="chip chip-pink">Slave dynasty</span>, <span class="chip chip-blue">Khilji dynasty</span>, <span class="chip chip-green">Tughlaq dynasty</span>, <span class="chip chip-purple">Sayyid dynasty</span> and <span class="chip chip-cyan">Lodi dynasty</span>. Except for the Lodis, all other Delhi sultans were Turkish in origin. The Lodis were Afghans.</p>
+        <p><i class="fa-solid fa-globe mr-2 text-orange-400"></i> The effects of the establishment of Turkish rule in northern India began to be felt within a hundred years of the <span class="chip chip-rose">Battle of Tarain</span> all over India and resulted in far-reaching changes in society, administration and cultural life.</p>
+        <p><i class="fa-solid fa-book mr-2 text-orange-400"></i> <span class="chip chip-rose">Qutbuddin Aibak</span> began the period of Mamluk or the slave dynasty. <span class="chip chip-purple">Mamluk</span> is an Arabic word meaning <span class="chip chip-green">"owned"</span>. It distinguished the imported Turkish slaves destined for military service from the lower slaves used as domestic labourers or artisans.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="slave-dynasty">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-pink mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-pink"><i class="fa-solid fa-crown"></i></div>
+        <h2 class="text-2xl font-bold text-white">Slave Dynasty (Mamluk Dynasty) <span class="chip chip-pink">1206-1290</span></h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-timeline mr-2 text-pink-400"></i> The Slave Dynasty spanned <span class="chip chip-rose">1206-1290</span>. It is divided into: <span class="chip chip-purple">Qutbi dynasty</span> (c.1206–1211 CE) founded by Qutbuddin Aibak, <span class="chip chip-blue">First Ilbari dynasty</span> (c.1211–1266 CE) founded by Iltutmish, and <span class="chip chip-green">Second Ilbari dynasty</span> (c.1266–1290 CE) founded by Balban.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="qutubdin-aibak">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-pink mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-pink"><i class="fa-solid fa-person"></i></div>
+        <h2 class="text-2xl font-bold text-white">Qutubdin Aibak <span class="chip chip-pink">1206-1210</span></h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-solid fa-link mr-2 text-pink-400"></i> He was a slave of <span class="chip chip-rose">Muhammad Ghori</span> who had risen to a high rank in Muhammad Ghori's army. Aibak, a Turkish slave, succeeded Muiz-ud-din (Muhammad of Ghur) and played an essential part in the expansion of the Turkish Sultanate in India after the Battle of Tarain.</p>
+        <p><i class="fa-solid fa-people-arrows mr-2 text-pink-400"></i> He had to face many revolts from Rajputs and other Indian chiefs. Another slave of Muiz-ud-din, <span class="chip chip-purple">Tajuddin Yalduz</span>, succeeded at Ghazni. As the ruler of Ghazni, Yalduz claimed to rule over Delhi as well. <span class="chip chip-blue">Nasiruddin Qabacha</span>, the Governor of Multan and Uchch, also aspired for independence.</p>
+        <p><i class="fa-solid fa-shield mr-2 text-pink-400"></i> Aibak was able to win over his opponents by appeasing measures as well as a display of power. He defeated Yalduz and occupied Ghazni. <span class="chip chip-cyan">Harishchandra</span>, the successor of Jaichand, had driven out the Turks from Badaun and Farrukhabad. Aibak re-conquered both Badaun and Farrukhabad.</p>
+        <p><i class="fa-solid fa-map mr-2 text-pink-400"></i> From this time, the Sultanate severed its links with Ghazni. It helped to prevent India from being drawn into Central Asian politics. It also enabled the Delhi Sultanate to develop on its own without depending on countries outside India.</p>
+        <p><i class="fa-regular fa-star mr-2 text-yellow-400"></i> After Ghori's demise in <span class="chip chip-green">1206</span>, Aibak declared his independence. He was the <span class="chip chip-rose">first independent Muslim King of Northern India</span> and the founder of the Delhi Sultanate. He broke all connections with the kingdom of Ghori and thus established the Slave dynasty as well as the Delhi Sultanate. Aibak assumed the title of <span class="chip chip-purple">Sultan</span> and made <span class="chip chip-blue">Lahore</span> his capital.</p>
+        <p><i class="fa-regular fa-clock mr-2 text-pink-400"></i> Aibak's rule lasted for a short period of <span class="chip chip-green">four years</span>. Muslim writers named him <span class="chip chip-yellow">Lakh Baksh</span>, or giver of lakhs, because he gave liberal donations to them. He patronised the great scholar <span class="chip chip-cyan">Hasan Nizami</span>.</p>
+        <p><i class="fa-solid fa-building-columns mr-2 text-pink-400"></i> He started constructing <span class="chip chip-rose">Qutub Minar</span> (Delhi) after the name of a famous Sufi saint <span class="chip chip-purple">Khwaja Qutbuddin Bakhtiar Kaki</span>. Iltutmish later completed it. <span class="chip chip-orange">Adhai Din Ka Jhonpra</span> (Ajmer) was also started during his rule.</p>
+        <p><i class="fa-solid fa-skull mr-2 text-red-400"></i> In <span class="chip chip-green">1210</span>, he died suddenly while playing <span class="chip chip-cyan">chaugan (horse polo)</span>. Aibak was succeeded by his son <span class="chip chip-rose">Aram Baksh</span>, whom Iltutmish replaced after eight months.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="iltutmish">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-pink mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-pink"><i class="fa-solid fa-person"></i></div>
+        <h2 class="text-2xl font-bold text-white">Shamsuddin Iltutmish <span class="chip chip-pink">1211-1236</span></h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-solid fa-arrow-right mr-2 text-pink-400"></i> After the death of Aibak, a few amirs raised his son <span class="chip chip-rose">Aram Shah</span> to the throne in Lahore. Aram Shah was an incapable ruler. He was opposed by the Turkish amirs. The Turkish chiefs invited the Governor of Badaun (Aibak's son-in-law) Iltutmish to come to Delhi. Aram Shah proceeded against him from Lahore to Delhi, but Iltutmish defeated him and then became the Sultan of Delhi with the name of Shamsuddin.</p>
+        <p><i class="fa-regular fa-star mr-2 text-yellow-400"></i> The recognition of consolidating the Delhi Sultanate lies primarily with him. He is also called the <span class="chip chip-rose">real founder of the Delhi Sultanate</span>. The real founder is the ruler who protects the newly established state from internal and external challenges, and initiates steps to provide a Socio-Politico-Administrative and Cultural platform so that the state could continue for a long time.</p>
+
+        <input type="checkbox" id="iltutmish-faq" class="faq-checkbox">
+        <label for="iltutmish-faq" class="faq-toggle flex items-center gap-2 text-pink-400 font-semibold text-sm mt-4 mb-2">
+          <i class="fa-regular fa-square-plus"></i> Read full details about Iltutmish <i class="fa-solid fa-chevron-down ml-auto text-white/30"></i>
+        </label>
+        <div class="faq-content">
+          <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5 mt-2 space-y-3">
+            <p><i class="fa-solid fa-triangle-exclamation mr-2 text-yellow-400"></i> When Iltutmish ascended the throne, he realised many problems existed. Other commanders of Ghori like <span class="chip chip-blue">Yaldauz</span>, <span class="chip chip-blue">Qubacha</span> and <span class="chip chip-blue">Ali Mardan</span> rose in defiance again. The chiefs of <span class="chip chip-purple">Jalore</span> and <span class="chip chip-purple">Ranthambore</span> joined <span class="chip chip-purple">Gwalior</span> and <span class="chip chip-purple">Kalinjar</span> in declaring their independence. The increasing power of Mongols under <span class="chip chip-rose">Chenghiz Khan</span> endangered the Northwest Frontier of the Sultanate.</p>
+            <p><i class="fa-solid fa-shield mr-2 text-pink-400"></i> He took up the mission of consolidating his position. He defeated Yalduz in <span class="chip chip-green">AD 1215-16</span> in the battle of Tarain. Iltutmish drove away Qabacha from Punjab in <span class="chip chip-green">AD 1217</span>.</p>
+            <p><i class="fa-solid fa-umbrella mr-2 text-pink-400"></i> In <span class="chip chip-green">AD 1220</span>, <span class="chip chip-rose">Temujin</span>, popularly known as <span class="chip chip-rose">Changez Khan</span>, destroyed the Khwarizm. Iltutmish realised the political necessity of evading a confrontation with the Mongols. Consequently, when <span class="chip chip-purple">Jalaluddin Mangbarani</span>, the son of the Shah of Khwarizm, while fleeing from the Mongols, sought shelter at Iltutmish's court, Iltutmish turned him away. <span class="chip chip-rose">Chengiz Khan returned home without entering India</span>. Thus, the Mongol policy of Iltutmish saved India as well as the newly formed Delhi Sultanate from the wrath of Chengiz Khan.</p>
+            <p><i class="fa-solid fa-location-dot mr-2 text-pink-400"></i> He transferred his capital from <span class="chip chip-blue">Lahore to Delhi</span> to control Rajputana and other rebellious provinces. He marched against Bengal and Bihar and reaffirmed his control over these territories. He also annexed Sind and Multan. He suppressed the Rajput revolts and regained <span class="chip chip-purple">Ranthampur</span>, <span class="chip chip-purple">Jalor</span>, <span class="chip chip-purple">Ajmir</span> and <span class="chip chip-purple">Gwalior</span>. Iltutmish led an expedition against the Paramaras of Malwa, though it was not successful.</p>
+            <p><i class="fa-regular fa-star mr-2 text-yellow-400"></i> There is no doubt that Iltutmish finished the unfinished work of Aibak. The Delhi Sultanate now covered a sizable territory.</p>
+            <p><i class="fa-solid fa-people-group mr-2 text-pink-400"></i> Iltutmish also organised his trusted nobles or officers into a <span class="chip chip-rose">'Group of Forty' (Turkan-i-Chahalgani)</span>. <span class="chip chip-purple">Zia-uddin-Barani</span> referred to them as Turkan-e-Chihalgani. These were Turkish nobles (amirs) who advised and helped the sultan in administering the Sultanate. During his time, slave nobility became very strong. After his death, this group assumed immense power in its hands. For a few years, they decided on the selection of Sultans one after the other.</p>
+            <p><i class="fa-solid fa-file-contract mr-2 text-pink-400"></i> Iltutmish efficiently suppressed the rebellious amirs of Delhi. Iltutmish separated the Delhi Sultanate from Ghazni, Ghor and Central Asian politics. He also obtained a <span class="chip chip-yellow">'Letter of Investiture'</span> in <span class="chip chip-green">AD 1229</span> to get legitimacy from the <span class="chip chip-purple">Abbasid Caliph of Baghdad</span>.</p>
+            <p><i class="fa-solid fa-coins mr-2 text-yellow-400"></i> He made a significant contribution in giving shape to administrative institutions such as iqtas, army and the currency system. He gave the Sultanate two basic coins — the silver <span class="chip chip-blue">'Tanka'</span> and the copper <span class="chip chip-blue">'Jital'</span>. Thus, he introduced the Arabic coinage into India, where weighing <span class="chip chip-rose">175 grams</span> became a standard coin in medieval India.</p>
+            <p><i class="fa-solid fa-map mr-2 text-pink-400"></i> To assume greater control over the conquered areas, he granted <span class="chip chip-purple">iqtas</span> (land assignments in place of cash salaries) to his Turkish officers on a large scale. The recipients of "iqtas" were called the <span class="chip chip-cyan">"iqtadars"</span>, who collected the land revenue from the territories under them. Out of this, they maintained an armed contingent for the service of the state, enforced law and order and met their own expenses. Iltutmish realised the economic potential of the <span class="chip chip-green">doab</span>, and the iqtas were distributed mainly in this region. This secured Iltutmish's financial and administrative control over one of the most prestigious regions of North India.</p>
+            <p><i class="fa-solid fa-shield mr-2 text-pink-400"></i> He created a small body of a central standing army known as <span class="chip chip-rose">'Hashm-I-Qalb'</span> and Royal bodyguards known as <span class="chip chip-purple">'Sar-I-Jan-Dar'</span>. He nominated his daughter <span class="chip chip-pink">Raziya</span> as his successor. Therefore, the hereditary succession to the Delhi Sultanate was initiated by Iltutmish.</p>
+            <p><i class="fa-solid fa-book mr-2 text-pink-400"></i> He patronized many scholars and Sufi saints who came to India during his reign. <span class="chip chip-cyan">Minhaj-us-Siraj</span>, <span class="chip chip-cyan">Taj-ud-din</span>, <span class="chip chip-cyan">Muhammad Janaidi</span>, <span class="chip chip-cyan">Nizam-ul-Mulk</span>, <span class="chip chip-cyan">Malik Qutb-ud-din Hasan</span> and <span class="chip chip-cyan">Fakhrul-Mulk Isami</span> were his contemporary scholars who provided grandeur to his court.</p>
+            <p><i class="fa-solid fa-building-columns mr-2 text-pink-400"></i> Apart from finishing the construction of <span class="chip chip-rose">Qutub Minar</span> (adding three more storeys to Qutub Minar) at Delhi, the tallest stone tower in India (238 ft.), he built a magnificent mosque at Ajmer. He is credited with building the <span class="chip chip-blue">Hauz-i-Shamsi</span> near Mehrauli in Delhi.</p>
+          </div>
+        </div>
+
+        <div class="mt-4">
+          <h3 class="text-white font-semibold text-base mb-2"><i class="fa-solid fa-user mr-2 text-pink-400"></i>Ruknuddin Firoz Shah <span class="chip chip-pink">1236</span></h3>
+          <p><i class="fa-regular fa-clock mr-2 text-pink-400"></i> After the death of Iltutmish, his eldest son <span class="chip chip-rose">Ruknuddin Firoz Shah</span> was placed on the throne by Shamsi nobles. Ruknuddin Firoz was the fourth sultan of the Mamluk Sultanate (Slave Dynasty). He ruled for a little over six months. He had qualities like physical aristocracy and well-behaved behaviour.</p>
+          <p><i class="fa-solid fa-skull mr-2 text-red-400"></i> Taking advantage of his absence as a king, his mother <span class="chip chip-purple">Shah Turkan</span> embraced the full power of the throne to herself. Shah Turkan was a tyrannical ruler and revengeful; many people of the kingdom were killed at her command. When the Governor of Multan rebelled, Ruknuddin marched to suppress that revolt. Utilising this opportunity, <span class="chip chip-pink">Raziya</span>, with the support of amirs of Delhi, seized the throne of the Delhi Sultanate. Both Firoz Shah and Shah Turkan were put to death.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="razia-sultan">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-pink mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-pink"><i class="fa-solid fa-person"></i></div>
+        <h2 class="text-2xl font-bold text-white">Razia Sultan <span class="chip chip-pink">1236-1240</span></h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-star mr-2 text-yellow-400"></i> Iltutmish wanted Razia to succeed as she was most capable among his sons and daughters. She had all the qualities required to possess a good monarch (as told by <span class="chip chip-purple">Minhaj-us-Siraj</span> in <span class="chip chip-cyan">Tabaqat-i-Nasiri</span>).</p>
+        <p><i class="fa-solid fa-crown mr-2 text-yellow-400"></i> Razia was the <span class="chip chip-rose">only woman ruler in the history of Delhi</span>; she ruled for three and half years until 1240. She discarded the female apparel and held the court with her face unveiled. She used to wear male clothes. She used to attend court like her father. She took all-important administrative decisions.</p>
+
+        <input type="checkbox" id="razia-faq" class="faq-checkbox">
+        <label for="razia-faq" class="faq-toggle flex items-center gap-2 text-pink-400 font-semibold text-sm mt-4 mb-2">
+          <i class="fa-regular fa-square-plus"></i> Read full details about Razia's reign <i class="fa-solid fa-chevron-down ml-auto text-white/30"></i>
+        </label>
+        <div class="faq-content">
+          <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5 mt-2 space-y-3">
+            <p><i class="fa-solid fa-scale-balanced mr-2 text-pink-400"></i> She refused to accept the domination of Shamsi nobles. Her religious outlook was liberal, and she didn't discriminate based on religion or any other factors. She imparted justice even-handedly. She used to go on hunting and led the army. She had the qualities of a military leader.</p>
+            <p><i class="fa-solid fa-swords mr-2 text-pink-400"></i> A military campaign was planned to re-conquer Ranthambore. She was defeated by the alliance of Turkish nobles in the battles of <span class="chip chip-purple">Bhatinda</span> and <span class="chip chip-purple">Kaithal</span>. She appointed non-Turks in state offices. An Abyssinian slave <span class="chip chip-rose">Yakuth</span> was appointed as master of the royal horses. Still, the Chihalgani (the group of forty Turkish chiefs) could not accept and digest the rule of a woman.</p>
+            <p><i class="fa-solid fa-fire mr-2 text-red-400"></i> They rebelled against Razia when she appointed her favourite <span class="chip chip-rose">Yakut</span> as the superintendent of the stables. Yakut was an Abyssinian, which raised the jealousy of Turko-afghan nobles. <span class="chip chip-purple">Malik Altunia</span>, the Governor of Bhatinda, supported the rebel chiefs. A long fight resulted between the two opponent gatherings, following which Yakut died, and Razia turned into a detainee.</p>
+            <p><i class="fa-regular fa-circle-right mr-2 text-pink-400"></i> Although she captured the throne with the help of Turkish Nobles and amirs of Delhi, the members of Turkan-i-Chihalgani accepted Raziya under the impression that Raziya, a woman, would remain under their control. In the meantime, the Turkish nobles made <span class="chip chip-purple">Bahram</span>, another son of Iltutmish, the sultan of Delhi. Nevertheless, Raziya won over her captor, <span class="chip chip-cyan">Altunia</span>, and after marrying him, she proceeded to Delhi. They together attempted to take the Sultanate back from <span class="chip chip-blue">Muizuddin Bahram Shah</span>. Nonetheless, Razia and Altunia were defeated and compelled to escape. While escaping to Kaithal, they were caught by the dacoits and killed. After the death of Raziya, political instability was created.</p>
+            <p><i class="fa-regular fa-clock mr-2 text-pink-400"></i> <span class="chip chip-rose">Bahram Shah (1240-42)</span> was crowned as the ruler. After his death, <span class="chip chip-purple">Ala Uddin Masud Shah</span> was placed on the throne as the sultan. After his death, one of the members of 'Turkan-i-Chihalgani' named <span class="chip chip-cyan">Kishlu Khan</span> tried to capture power. Still, other members of the group supported <span class="chip chip-blue">Nasir Uddin Mahmud</span>, grandson of Iltutmish, and he became sultan.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="balban">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-pink mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-pink"><i class="fa-solid fa-person"></i></div>
+        <h2 class="text-2xl font-bold text-white">Balban (Ulugh Khan) <span class="chip chip-pink">1266-1287</span></h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-circle-right mr-2 text-pink-400"></i> In 1246, Balban succeeded in placing <span class="chip chip-rose">Nasiruddin Mahmud</span>, a younger son of Iltutmish, as sultan. Balban is also known as <span class="chip chip-purple">Ulugh Khan</span>. Earlier, he was the Naib or Regent to the Sultan. He also secured his position by marrying his daughter to the sultan. In 1266, Nasiruddin Mahmud died without heirs, and Balban ascended the throne.</p>
+        <p><i class="fa-solid fa-crown mr-2 text-yellow-400"></i> Balban propagated the <span class="chip chip-rose">Iranian theory of Divine Rights</span>, which said that the sultan was the representative of God on Earth. During his reign, Balban initiated several measures, and among his initiatives, <span class="chip chip-yellow">'The Theory of Kingship'</span> was the most important.</p>
+        <p><i class="fa-solid fa-skull mr-2 text-red-400"></i> Since Balban was a member of the 'group of Forty', he was aware of it. He assumed the real threat to the monarchy was from the nobles called the Forty. He destroyed <span class="chip chip-rose">'Turkan-I-Chihalgani'</span> by using his policy of blood and iron. The stern, harsh and violent policy implemented by Balban to suppress the internal revolts and meet the challenges posed by foreign invaders of Mongols is known as the <span class="chip chip-purple">policy of blood and iron</span>.</p>
+
+        <input type="checkbox" id="balban-faq" class="faq-checkbox">
+        <label for="balban-faq" class="faq-toggle flex items-center gap-2 text-pink-400 font-semibold text-sm mt-4 mb-2">
+          <i class="fa-regular fa-square-plus"></i> Read full details about Balban's Theory of Kingship <i class="fa-solid fa-chevron-down ml-auto text-white/30"></i>
+        </label>
+        <div class="faq-content">
+          <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5 mt-2 space-y-3">
+            <p><i class="fa-solid fa-crown mr-2 text-yellow-400"></i> <strong class="text-white">Theory of Kingship — The divine right of Kings:</strong> Balban stated that the King was the representative of God (<span class="chip chip-purple">zil-i-ilahi</span> or shadow of God) on the earth, and Kingship was a divine institution. Balban declared it to make the nobles believe that he got the Crown not through their mercy but by the mercy of God.</p>
+            <p><i class="fa-solid fa-tree mr-2 text-pink-400"></i> <strong class="text-white">Royal family:</strong> Balban realised that people at that time understood that it was only the privilege of the ancient royal families to rule over a state and exercise power; he, thus, declared that he was the descendant of the famous Turkish warrior <span class="chip chip-rose">Afrasiyab</span> and that circumstances only had made him a slave.</p>
+            <p><i class="fa-solid fa-gavel mr-2 text-red-400"></i> <strong class="text-white">King as a despot:</strong> He declared to his son Bughra Khan that <span class="chip chip-yellow">"Kingship is the embodiment of despotism"</span>. He believed that the "King's superhuman awe and status could ensure people's respect."</p>
+            <p><i class="fa-solid fa-ranking-star mr-2 text-pink-400"></i> <strong class="text-white">Word of difference between descendants of noble lineage and common people:</strong> Famous contemporary historian <span class="chip chip-purple">Zia-ud-Din Barni</span> has gone to the extent of stating that whenever Balban saw a man of low birth, his eyes began burning with rage and anger, and his hands reached his sword to murder him. Although this view seems to be on the extreme side, however, this much is believable that Balban dismissed all officials not born of noble families from all important posts because of this outlook.</p>
+            <p><i class="fa-solid fa-link mr-2 text-pink-400"></i> <strong class="text-white">Recognition of tripartite relationship:</strong> Balban emphasised the relationship between God and the Sultan, the Sultan and the people, and God.</p>
+            <p><i class="fa-solid fa-sword mr-2 text-red-400"></i> The theory of Kingship initiated by Balban led to the adoption of the policy of blood and iron. He was convinced that the only way to deal with the internal and external dangers was to boost the power and prestige of the Sultan. The sword was his main weapon to achieve his objectives. He used it with great vengeance against his rivals, rebels, robbers, thieves and the invaders. By following this policy, he sought to create terror in the minds of the people so that whoever dared to challenge the authority of the sultan would not be spared.</p>
+            <p><i class="fa-solid fa-gavel mr-2 text-pink-400"></i> <strong class="text-white">Direct Action to practice theory of kingship:</strong> He was determined to break the power of the Forty (Chihalgani). He spared only the most subservient nobles and eliminated everyone by fair or foul means. The Badaun Governor <span class="chip chip-rose">Malik Baqbaq</span> was publicly flogged for his brutality towards his servants. The Oudh Governor <span class="chip chip-rose">Haybat Khan</span> was also punished for killing a drunk man. The Bhatinda Governor <span class="chip chip-rose">Sher Khan</span> was poisoned. In 1279, <span class="chip chip-purple">Tughril Beg</span>, the Governor of Bengal, revolted against Balban. It was suppressed, and he was beheaded.</p>
+            <p><i class="fa-solid fa-shield mr-2 text-green-400"></i> Instead of expanding his kingdom, he paid more attention to the restoration of law and order. The <span class="chip chip-purple">Mewatis</span> often plundered the outskirts of Delhi. Balban took harsh action against them and prevented such robberies. Robbers were ruthlessly pursued and put to death, and the roads became safe for travel. In the northwest frontier, Mongol attacks started. Balban sent his eldest son <span class="chip chip-rose">Prince Mahmud</span> against them, though he was killed in the battle.</p>
+            <p><i class="fa-regular fa-clock mr-2 text-pink-400"></i> When Balban died in <span class="chip chip-green">1287</span>, one of his grandsons, <span class="chip chip-purple">Kaiqubad</span>, became the Sultan of Delhi. After four years of inept rule, <span class="chip chip-blue">Jalaluddin Khalji</span> won over the throne of Delhi in 1290.</p>
+          </div>
+        </div>
+
+        <div class="mt-4">
+          <h3 class="text-white font-semibold text-base mb-2"><i class="fa-solid fa-star mr-2 text-yellow-400"></i>Impact / Achievements of Balban</h3>
+          <p><i class="fa-regular fa-circle-check mr-2 text-green-400"></i> He was indeed one of the main architects of the Delhi Sultanate. Balban enhanced the power of the monarchy, but he could not fully safeguard India from the Mongol invasions. His theory of Kingship, along with his policy of blood and iron, gave him good dividends.</p>
+          <p><i class="fa-solid fa-list mr-2 text-pink-400"></i> He enhanced the prestige of the sultan. He squeezed the powers of his opponents. He brought about peace and order. He rescued the country from the invasions of the Mongols. He built forts and established Afghan garrisons to guard communications with Bengal. He maintained pomp and dignity at his court.</p>
+          <p><i class="fa-solid fa-droplet mr-2 text-red-400"></i> He is acclaimed for his arrangement of blood and iron. This approach inferred being merciless to the adversaries, utilisation of blade, brutality and severity and shedding blood. It permitted utilising a wide range of techniques for illegal intimidation of foes and dispensing brutality upon them.</p>
+          <p><i class="fa-solid fa-book mr-2 text-pink-400"></i> In the initial Islamic world, there was no sanction for the status of the sultan. With the collapse of the Caliphate, the sultan began to appear in the sense of a powerful ruler. Balban was probably the <span class="chip chip-rose">first leader of the Delhi Sultanate</span> to explicate clear viewpoints about Kingship.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider-grad my-8"></div>
+
+  <section id="khilji-dynasty">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-blue mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-blue"><i class="fa-solid fa-crown"></i></div>
+        <h2 class="text-2xl font-bold text-white">The Khilji Dynasty <span class="chip chip-blue">1290-1320</span></h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-circle-right mr-2 text-blue-400"></i> The Khiljis served under the Ilbari administration of Delhi. <span class="chip chip-rose">Malik Firuz</span> was the one who founded the Khilji Tradition, who was initially the Ariz-i-Mumalik named by Kaiqubad. He exploited the political vacuum and climbed the seat of Delhi as <span class="chip chip-purple">Jalaluddin Firuz Khilji</span>.</p>
+        <p><i class="fa-solid fa-arrow-trend-up mr-2 text-blue-400"></i> The advent of the Khilji dynasty marked the <span class="chip chip-yellow">zenith of Muslim imperialism in India</span>. Thus, the principle of aristocracy was shattered, with no difference based on race and culture. <span class="chip chip-rose">Principle of strength</span> emerged that showed that anyone could become sultan on the basis of strength. The principle of semi-divine monarchy got shattered. The <span class="chip chip-green">separation of religion from politics</span> came into existence.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="jalaluddin-khilji">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-blue mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-blue"><i class="fa-solid fa-person"></i></div>
+        <h2 class="text-2xl font-bold text-white">Jalal-ud-din Firuz Khilji <span class="chip chip-blue">1290-96</span></h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-circle-right mr-2 text-blue-400"></i> The Khilji dynasty was founded by <span class="chip chip-rose">Jalaluddin Khalji</span>, who was seventy years old. He was generous and lenient. He had an appeasing arrangement towards the aristocrats of the previous system and even the Mongols.</p>
+        <p><i class="fa-regular fa-star mr-2 text-blue-400"></i> <span class="chip chip-purple">Malik Chhajju</span>, the nephew of Balban, was allowed to remain the Governor of Kara. When Chhajju revolted, he was suppressed, but Jalaluddin pardoned him. When the robbers looted the country, they were allowed to go after a harsh warning.</p>
+        <p><i class="fa-regular fa-clock mr-2 text-blue-400"></i> In 1292, when Malik Chhajju rebelled for the second time, he was replaced by his son-in-law, <span class="chip chip-rose">Alauddin Khalji (Ali Gurshasp)</span>.</p>
+        <p><i class="fa-solid fa-swords mr-2 text-blue-400"></i> In 1296 Alauddin Khilji took an expedition to Devagiri and returned to Kara. One of the main occasions of his rule was the intrusion of <span class="chip chip-purple">Devagiri</span>, the capital of the Yadava lord, <span class="chip chip-rose">Raja Ramachandra deva</span>, in the Deccan, by Ali Gurshasp, the nephew and son-in-law of the ruler and the legislative leader of Kara. After his effective mission, Ali Gurshasp welcomed the ruler to Kara to get the huge abundance. <span class="chip chip-red">Jalaluddin came to Kara in July 1296, where Ali Gurshasp killed him</span> and broadcasted himself the ruler with the title of Alauddin.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="alauddin-khilji">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-blue mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-blue"><i class="fa-solid fa-person"></i></div>
+        <h2 class="text-2xl font-bold text-white">Alauddin Khalji <span class="chip chip-blue">1296-1316</span></h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-circle-right mr-2 text-blue-400"></i> Alauddin Khalji was Jalaluddin's nephew and son-in-law. Alauddin had helped his uncle in his struggle for the throne. He was assigned the post of <span class="chip chip-purple">Amir-i-Tuzuk (Master of Ceremonies)</span>. He had two victorious expeditions during Jalaluddin's reign.</p>
+        <p><i class="fa-regular fa-star mr-2 text-blue-400"></i> After the first expedition of <span class="chip chip-rose">Bhilsa (Vidisa)</span> in AD 1292, he was presented the iqta of Awadh and that of Kara. Alauddin was also appointed <span class="chip chip-purple">Arizi-i-Mumalik (Minister of War)</span>. In 1294, Alauddin led the <span class="chip chip-yellow">first Turkish expedition to south India</span> and plundered Devagiri. The successful expedition showed that Alauddin was an able military commander and efficient organiser. In July 1296, he treacherously murdered his uncle and father-in-law Jalaluddin and crowned himself as the sultan. Alauddin opted to revive Balban's policies of ruthless governance.</p>
+
+        <input type="checkbox" id="alauddin-military-faq" class="faq-checkbox">
+        <label for="alauddin-military-faq" class="faq-toggle flex items-center gap-2 text-blue-400 font-semibold text-sm mt-4 mb-2">
+          <i class="fa-regular fa-square-plus"></i> Read full details — Military Campaigns <i class="fa-solid fa-chevron-down ml-auto text-white/30"></i>
+        </label>
+        <div class="faq-content">
+          <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5 mt-2 space-y-3">
+            <p><i class="fa-solid fa-swords mr-2 text-blue-400"></i> Alauddin Khilji dealt with the Mongol issue with the blood and iron policy. Alauddin Khilji sent his army <span class="chip chip-rose">six times against the Mongols</span>. The first two were victorious. However, the third Mongol invader, <span class="chip chip-purple">Khwaja</span>, came up to Delhi but was prevented from entering the capital city. The next three invasions of Mongols were also dealt with seriously. Thousands of Mongols were murdered. He fortified the northwestern frontier and appointed <span class="chip chip-rose">Ghazi Malik</span> as the Warden of Marches to safeguard the frontier.</p>
+            <p><i class="fa-solid fa-map mr-2 text-blue-400"></i> The military invasions of Alauddin Khalji include his expedition against <span class="chip chip-purple">Gujarat</span>, <span class="chip chip-purple">Mewar</span> and the <span class="chip chip-purple">Deccan</span>. Alauddin sent <span class="chip chip-cyan">Nusrat Khan</span> and <span class="chip chip-cyan">Ulugh Khan</span> to acquire Gujarat in 1299. The King and his daughter fled while the queen was caught and brought to Delhi.</p>
+            <p><i class="fa-solid fa-user mr-2 text-blue-400"></i> <span class="chip chip-rose">Malik Kafur</span>, a eunuch, was also brought to Delhi and later, he was made the Malik Naib — military commander.</p>
+            <p><i class="fa-solid fa-fort mr-2 text-blue-400"></i> Then in 1301, Alauddin marched against <span class="chip chip-rose">Ranthambore</span>, and after a three months' siege, it fell. The capture of Ranthambore was needed to break the power and morale of the Rajputs. The immediate cause of the attack was that Ranthambore ruler <span class="chip chip-purple">Hamirdeva</span> gave shelter to two rebellious Mongol soldiers and refused to hand them over to the Khilji ruler.</p>
+            <p><i class="fa-solid fa-fort mr-2 text-blue-400"></i> Alauddin next targeted <span class="chip chip-rose">Chittor</span>, which was a powerful state in Rajasthan. The siege lasted for several months. In 1303 Alauddin stormed the Chittor fort. <span class="chip chip-purple">Raja Ratan Singh</span> and his soldiers fought bravely but submitted. According to some scholars, Alauddin attacked Chittor as he coveted <span class="chip chip-pink">Padmini</span>, the beautiful queen of Raja Ratan Singh. However, many scholars disagree with this legend as this is first mentioned by <span class="chip chip-cyan">Malik Mohammad Jaisi</span> in his <span class="chip chip-purple">Padmavat</span> more than two hundred years later. According to <span class="chip chip-cyan">Amir Khusrau</span>, the sultan instructed for a general massacre of the civil population. Alauddin renamed Chittor as <span class="chip chip-yellow">Khizrabad</span> after his son's name <span class="chip chip-rose">Khizr Khan</span>. Alauddin, however, returned quickly to Delhi as the Mongol army was advancing towards Delhi.</p>
+            <p><i class="fa-solid fa-map mr-2 text-blue-400"></i> In AD 1305, the Khalji army under <span class="chip chip-cyan">Ain-ul-Mulk</span> captured Malwa. Other states like <span class="chip chip-purple">Ujjain</span>, <span class="chip chip-purple">Mandu</span>, <span class="chip chip-purple">Dhar</span> and <span class="chip chip-purple">Chanderi</span> were also captured.</p>
+            <p><i class="fa-solid fa-globe mr-2 text-green-400"></i> Alauddin's greatest success was the conquest of Deccan and the far south, which was ruled by four important dynasties: <span class="chip chip-rose">Yadavas of Devagiri</span>, <span class="chip chip-blue">Kakatiyas of Warangal</span>, <span class="chip chip-purple">Hoysalas of Dwarasamudra</span> and the <span class="chip chip-green">Pandyas of Madurai</span>. Alauddin sent <span class="chip chip-rose">Malik Kafur</span> against <span class="chip chip-purple">Ramachandra Deva</span>, the ruler of Devagiri, who submitted and paid rich tributes. In 1309, Malik Kafur began his campaign against Warangal, whose ruler <span class="chip chip-purple">Pratabarudra Deva</span> was defeated. Kafur collected enormous booty from him. His next target was the Hoysala ruler <span class="chip chip-purple">Vira Ballala III</span>. He defeated the Hoysala ruler, and a vast quantity of booty was confiscated and sent to Delhi. He then marched against the Pandyas. <span class="chip chip-purple">Vira Pandya</span> fled the capital Madurai, and enormous wealth from the Pandya kingdom was seized and returned to Delhi.</p>
+            <p><i class="fa-regular fa-star mr-2 text-yellow-400"></i> In 1311, Alauddin had completed the conquest of large parts of Rajputana and became the master of North India. Alauddin Khilji wanted to conquer the world like Alexander. He assumed the title of <span class="chip chip-rose">'Sikandar-a-Sani'</span>, which means <span class="chip chip-yellow">'Second Alexander'</span>.</p>
+          </div>
+        </div>
+
+        <div class="mt-4">
+          <h3 class="text-white font-semibold text-base mb-2"><i class="fa-solid fa-crown mr-2 text-yellow-400"></i>Alauddin's Theory of Kingship</h3>
+          <p><i class="fa-solid fa-book mr-2 text-blue-400"></i> The primary source of information on Alauddin's Theory of Kingship is <span class="chip chip-cyan">Khazin-ul-Futuh</span>, written by <span class="chip chip-purple">Amir Khasru</span>. Alauddin Khilji brought new sets of ideas that had fundamental differences from those of Balban.</p>
+          <p><i class="fa-regular fa-circle-right mr-2 text-blue-400"></i> According to him, the Crown is not the prerogative of any specific person or family. Anybody who has might can sit on the throne. According to him, nothing is legitimate and illegitimate in Kingship. The Crown provides its justification.</p>
+          <p><i class="fa-solid fa-minus mr-2 text-blue-400"></i> Alauddin separated religion from politics. The policy was not initiated to establish secular polity; in reality, it expressed his despotism. Alauddin had a high Imperialistic outlook. Alauddin followed monarchical despotism. During his rule, nobles, the military, the common man, and intermediaries were subjugated. Alauddin believed in the <span class="chip chip-rose">Principle of Strength</span>.</p>
+        </div>
+
+        <div class="mt-4">
+          <h3 class="text-white font-semibold text-base mb-2"><i class="fa-solid fa-gear mr-2 text-blue-400"></i>Administrative Reforms</h3>
+          <p><i class="fa-regular fa-circle-right mr-2 text-blue-400"></i> After sitting on the throne, Alauddin Khilji analysed the causes behind revolt and rebellions. Finally, he concluded that four root causes were:</p>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-2 mt-2">
+            <div class="bg-white/[0.03] rounded-xl p-3 border border-white/5">
+              <span class="chip chip-rose">1</span>
+              <p class="mt-1 text-sm text-white/70">Presence of excess wealth — gives people free time to think about the strengths and weaknesses of the King.</p>
+            </div>
+            <div class="bg-white/[0.03] rounded-xl p-3 border border-white/5">
+              <span class="chip chip-rose">2</span>
+              <p class="mt-1 text-sm text-white/70">Failure of the sultan to pay proper attention to various developments.</p>
+            </div>
+            <div class="bg-white/[0.03] rounded-xl p-3 border border-white/5">
+              <span class="chip chip-rose">3</span>
+              <p class="mt-1 text-sm text-white/70">The practice of wine — people forget their actual position and do not become afraid of challenging the King.</p>
+            </div>
+            <div class="bg-white/[0.03] rounded-xl p-3 border border-white/5">
+              <span class="chip chip-rose">4</span>
+              <p class="mt-1 text-sm text-white/70">The practice of relationships among nobles — matrimonial relations make them very powerful.</p>
+            </div>
+          </div>
+          <p class="mt-3"><i class="fa-solid fa-file-lines mr-2 text-blue-400"></i> To counter these, Alauddin Khilji issued four ordinances:</p>
+          <ul class="space-y-1 text-sm text-white/70 list-none pl-0 mt-2">
+            <li><i class="fa-solid fa-circle mr-2 text-blue-400" style="font-size:8px"></i>Excess wealth should be taken away. Free grants such as <span class="chip chip-purple">'Inam'</span>, <span class="chip chip-purple">'Milk'</span>, <span class="chip chip-purple">'Idrar'</span> given by the state were taken back.</li>
+            <li><i class="fa-solid fa-circle mr-2 text-blue-400" style="font-size:8px"></i>The spy system was reorganised, and states appointed spies.</li>
+            <li><i class="fa-solid fa-circle mr-2 text-blue-400" style="font-size:8px"></i>Taking wine was prohibited.</li>
+            <li><i class="fa-solid fa-circle mr-2 text-blue-400" style="font-size:8px"></i>Prior permission of the sultan was required for intermarriages among nobles.</li>
+          </ul>
+          <p class="mt-2"><i class="fa-regular fa-circle-check mr-2 text-green-400"></i> Alauddin's administrative reforms were highly successful; we find no major revolts or rebellions during his rule.</p>
+        </div>
+
+        <div class="mt-4">
+          <h3 class="text-white font-semibold text-base mb-2"><i class="fa-solid fa-coins mr-2 text-yellow-400"></i>Revenue Reforms</h3>
+          <p><i class="fa-regular fa-circle-right mr-2 text-blue-400"></i> The key objective behind the reforms was to mobilise the maximum possible resources to maintain a large army and to keep the treasury. Revenue reforms were first introduced in the <span class="chip chip-rose">Doab</span> region because it was close to the capital.</p>
+          <p><i class="fa-solid fa-ruler mr-2 text-blue-400"></i> A land assessment system known as <span class="chip chip-purple">Masahat system</span> was introduced. In the Zabit regulation, <span class="chip chip-cyan">Biswa</span> was declared as the standard unit of measurement of land for cultivation. Land revenue means <span class="chip chip-yellow">Kharaj</span> was fixed at half of the product based on <span class="chip chip-purple">paimash</span>, i.e., measurement in the doab (the territory between the Ganga and Jamuna rivers). Land revenue was increased to <span class="chip chip-rose">one-half of the cultivation (50%)</span>.</p>
+          <p><i class="fa-solid fa-file-invoice mr-2 text-blue-400"></i> Intermediaries were brought under taxation — before Alauddin Khilji, intermediaries were exempted from tax. New taxes named <span class="chip chip-purple">'Ghori' (House Tax)</span>, <span class="chip chip-purple">'Chorai' (Grazing Tax)</span> were introduced. The rate of <span class="chip chip-yellow">Khums</span>, which was the state's share in war booty, was increased.</p>
+          <p><i class="fa-solid fa-users mr-2 text-blue-400"></i> Suppression of the innate income authorities — <span class="chip chip-rose">Rai, Rana, Rawat</span> (high level) and <span class="chip chip-purple">Khut, Muqaddam, Chaudhari</span> (town level). Patowary inspected by the sultan. Severe punishment to the corrupt officer. Land income was determined in kind yet requested in real money. Establishment of a new revenue department, <span class="chip chip-cyan">Diwan-i-Mustakharaj</span>.</p>
+        </div>
+
+        <div class="mt-4">
+          <h3 class="text-white font-semibold text-base mb-2"><i class="fa-solid fa-truck mr-2 text-blue-400"></i>Military Regulations</h3>
+          <p><i class="fa-regular fa-circle-right mr-2 text-blue-400"></i> Alauddin Khalji retained a large permanent standing army and paid them in cash from the royal treasury. <span class="chip chip-purple">Arz-i-Mamalik</span> arranged direct recruitment of the soldiers. According to <span class="chip chip-cyan">Ferishta</span>, he recruited over <span class="chip chip-rose">4,75,000 cavalrymen</span>.</p>
+          <p><i class="fa-solid fa-horse mr-2 text-blue-400"></i> He began the system of <span class="chip chip-yellow">Dagh</span> (branding of horses) and made <span class="chip chip-purple">Huliya/Chehra</span> (descriptive list of soldiers). In order to ensure maximum efficiency, a strict review of the army from time to time was carried out. The beginning of paying salaries in cash to the soldiers. Like Balban, he built several forts on the North-West frontier and repaired old ones.</p>
+        </div>
+
+        <div class="mt-4">
+          <h3 class="text-white font-semibold text-base mb-2"><i class="fa-solid fa-building-columns mr-2 text-blue-400"></i>Art and Architecture</h3>
+          <p><i class="fa-regular fa-circle-right mr-2 text-blue-400"></i> Although the sultan was illiterate, he patronised poets like <span class="chip chip-cyan">Amir Khusrau</span> and <span class="chip chip-cyan">Amir Hasan</span>. Alauddin also built a famous gateway known as <span class="chip chip-rose">Alai Darwaza</span> and constructed a new capital at <span class="chip chip-purple">Siri</span>. He constructed the <span class="chip chip-blue">Jamait Khana Masjid</span> at the dargah of <span class="chip chip-rose">Nizam-ud-din Auliya</span> and Alai Darwaza close to Qutub Minar. He started the development of <span class="chip chip-yellow">Alai Minar</span> close to Qutub Minar yet couldn't finish it.</p>
+        </div>
+
+        <div class="mt-4">
+          <h3 class="text-white font-semibold text-base mb-2"><i class="fa-regular fa-circle-down mr-2 text-red-400"></i>Decline of Khilji</h3>
+          <p><i class="fa-regular fa-clock mr-2 text-blue-400"></i> Alauddin Khalji died in <span class="chip chip-green">1316</span>. <span class="chip chip-purple">Mubarak Shah</span> and <span class="chip chip-purple">Khusru Shah</span> were his successors. In 1320, <span class="chip chip-rose">Ghazi Malik</span>, the Governor of Dipalpur, killed Sultan Khusru Shah and ascended the throne of Delhi with <span class="chip chip-yellow">Ghiyasuddin Tughlaq</span> as his new title.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="market-reforms">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-blue mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-blue"><i class="fa-solid fa-store"></i></div>
+        <h2 class="text-2xl font-bold text-white">Market Regulations of Alauddin Khilji</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-circle-right mr-2 text-blue-400"></i> <strong class="text-white">Reasons:</strong> Different Historians have different opinions regarding the market regulations of Alauddin Khilji. <span class="chip chip-purple">Ziauddin Barni</span>, in his book <span class="chip chip-cyan">'Tarikh-i-Firozshahi'</span>, wrote that it was for military purposes. <span class="chip chip-purple">Amir Khasru</span>, in his book <span class="chip chip-cyan">'Khazin-ul-Futuh'</span>, wrote that it was for public welfare. Closer examination reveals these reforms were primarily introduced to maintain a large army at a low cost, benefiting everyone.</p>
+
+        <input type="checkbox" id="market-faq" class="faq-checkbox">
+        <label for="market-faq" class="faq-toggle flex items-center gap-2 text-blue-400 font-semibold text-sm mt-4 mb-2">
+          <i class="fa-regular fa-square-plus"></i> Read full details — Market Reforms <i class="fa-solid fa-chevron-down ml-auto text-white/30"></i>
+        </label>
+        <div class="faq-content">
+          <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5 mt-2 space-y-3">
+            <p><i class="fa-solid fa-diagram-project mr-2 text-blue-400"></i> <strong class="text-white">Implementations:</strong> Alauddin divided the State into two types of territories known as:</p>
+            <ul class="space-y-1 text-sm text-white/70 list-none pl-0">
+              <li><i class="fa-solid fa-circle mr-2 text-rose-400" style="font-size:8px"></i><strong class="text-white">Controlled zone</strong> (Lahore to Allahabad and some parts of Rajputana) — the army used to stay here. Market regulation was implemented here. The controlled zone was close to the capital and supervised by the sultan.</li>
+              <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i><strong class="text-white">Free zone</strong> — For the implementation of market regulation, a new department known as <span class="chip chip-rose">'Diwan-i-Riyasat'</span> was formed. <span class="chip chip-purple">Sadir-i-Riyasat</span> headed the department.</li>
+            </ul>
+            <p><i class="fa-solid fa-store mr-2 text-blue-400"></i> Three types of market were created for different goods:</p>
+            <ul class="space-y-1 text-sm text-white/70 list-none pl-0">
+              <li><i class="fa-solid fa-circle mr-2 text-yellow-400" style="font-size:8px"></i><span class="chip chip-orange">Mandi</span> — Market of Foodgrains</li>
+              <li><i class="fa-solid fa-circle mr-2 text-blue-400" style="font-size:8px"></i><span class="chip chip-blue">Sarai Adil</span> — Market of Clothes and sugar</li>
+              <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i><span class="chip chip-green">The market for trade living beings</span> (slaves, animals, birds etc.)</li>
+            </ul>
+            <p><i class="fa-solid fa-horse mr-2 text-blue-400"></i> Horses were sold directly to the military office (<span class="chip chip-purple">Diwani-Arz</span>). Each market was placed under an officer called <span class="chip chip-rose">'Shehna-i-mandi'</span> to keep strict vigil. State fixed the prices of every item. <span class="chip chip-purple">Zawabit</span> or detailed regulations were made to improve the cost of all commodities from food grains to horses, cattle and slaves.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider-grad my-8"></div>
+
+  <section id="tuqhlaq-dynasty">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-green mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-green"><i class="fa-solid fa-crown"></i></div>
+        <h2 class="text-2xl font-bold text-white">The Tughlaq Dynasty <span class="chip chip-green">1320-1414</span></h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-circle-right mr-2 text-green-400"></i> <span class="chip chip-rose">Ghazi Malik</span> was the founder of the Tughlaq dynasty who took the title of <span class="chip chip-yellow">Ghiyasuddin Tughlaq</span>. He sent his son <span class="chip chip-purple">Juna Khan</span> to fight against Warangal who defeated <span class="chip chip-cyan">Prataparudra</span> and returned with rich booty.</p>
+        <p><i class="fa-solid fa-skull mr-2 text-red-400"></i> Ghiyasuddin died due to the fall of a wooden pavilion constructed by his son <span class="chip chip-rose">Mohammad Bin Tughlaq</span>. It is also believed that his son treacherously killed him and ascended the throne.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="ghiyasuddin-tughlaq">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-green mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-green"><i class="fa-solid fa-person"></i></div>
+        <h2 class="text-2xl font-bold text-white">Ghiyasuddin Tughlaq <span class="chip chip-green">1320-1325</span></h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-circle-right mr-2 text-green-400"></i> Ghazi Malik was the founder of the Tughlaq dynasty who took the title of Ghiyasuddin Tughlaq. He sent his son Juna Khan to fight against Warangal who defeated Prataparudra and returned with rich booty. Ghiyasuddin died due to the fall of a wooden pavilion constructed by his son Mohammad Bin Tughlaq. It is also believed that his son treacherously killed him and ascended the throne.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="muhammad-bin-tughlaq">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-green mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-green"><i class="fa-solid fa-person"></i></div>
+        <h2 class="text-2xl font-bold text-white">Muhammad Bin Tughlaq <span class="chip chip-green">1325-1351</span></h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-circle-right mr-2 text-green-400"></i> <span class="chip chip-rose">Juna Khan</span> succeeded his father in 1325 under the title of <span class="chip chip-yellow">Muhammad bin Tughlaq</span>. He was a very charming character in the history of medieval India due to his ambitious schemes and novel experiments. His enterprises and novel experiments resulted in miserable failures as they were all far ahead of their time.</p>
+        <p><i class="fa-solid fa-globe mr-2 text-green-400"></i> He was very tolerant in religious matters. He sustained diplomatic relations with far off countries like <span class="chip chip-purple">Egypt</span>, <span class="chip chip-purple">China</span> and <span class="chip chip-purple">Iran</span>. He knew Arabic and Persian languages and had exhaustive information on thinking, stargazing, rationale, math and actual science.</p>
+        <p><i class="fa-solid fa-handshake mr-2 text-green-400"></i> <span class="chip chip-cyan">Toghan Timur (AD 1341)</span>, a Chinese, came to ask for permission to rebuild the Buddhist Monasteries in the Himalayan region, destroyed during the crucial expedition. The Sultan gave permission and sent <span class="chip chip-rose">Ibn Battuta</span> to the court of the Chinese emperor in 1347. Ibn Battutah was a traveller from <span class="chip chip-purple">Morocco</span>. He came to India in 1333. He was appointed as the main Qazi of Delhi by Muhammad bin Tughlaq. He left an invaluable account of Muhammad-bin Tughlaq's period in his book <span class="chip chip-cyan">'Rihla'</span>.</p>
+
+        <input type="checkbox" id="tughlaq-faq" class="faq-checkbox">
+        <label for="tughlaq-faq" class="faq-toggle flex items-center gap-2 text-green-400 font-semibold text-sm mt-4 mb-2">
+          <i class="fa-regular fa-square-plus"></i> Read full details about Muhammad bin Tughlaq's policies <i class="fa-solid fa-chevron-down ml-auto text-white/30"></i>
+        </label>
+        <div class="faq-content">
+          <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5 mt-2 space-y-3">
+            <p><i class="fa-solid fa-gear mr-2 text-green-400"></i> The policies and measures initiated by him imparted a new orientation to the state system. He followed the policy of monarchical despotism. Nobility was subjugated. He created heterogeneous nobility. He appointed non-Turks, foreigners, Indian Muslims, non-Muslims to the topmost posts of his empire. He had a secular character. He didn't permit the ulemas to dominate politico-administrative matters. Celebration of Holy in his court. The Politico-administrative system was based on meritocracy. The officials were appointed on the basis of merit. He followed strong imperialism. He directly ruled over Peninsular India.</p>
+          </div>
+        </div>
+
+        <div class="mt-4">
+          <h3 class="text-white font-semibold text-base mb-2"><i class="fa-solid fa-flask mr-2 text-green-400"></i>Reforms and Experiments of Md. Bin Tughlaq</h3>
+
+          <div class="grid grid-cols-1 gap-3 mt-3">
+            <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+              <span class="chip chip-yellow">Token Currency (1329)</span>
+              <p class="mt-2 text-sm text-white/70">There was a shortage of silver all over the world in the fourteenth century. So, inspired by the introduction of token currency in China, the sultan issued token coins. A token currency made of bronze or copper was introduced by Md. Bin Tughlaq, having the face value of gold and silver coins. These coins could be exchanged for fixed amounts of gold and silver from the Delhi Sultanate. This was one of the unique reforms of the sultan. It was not an outcome of any economic compulsion, but the outcome of the sultan's innovative mind.</p>
+
+              <input type="checkbox" id="token-faq" class="faq-checkbox">
+              <label for="token-faq" class="faq-toggle flex items-center gap-2 text-green-400 font-semibold text-sm mt-2">
+                <i class="fa-regular fa-square-plus"></i> Why did Token Currency fail? <i class="fa-solid fa-chevron-down ml-auto text-white/30"></i>
+              </label>
+              <div class="faq-content">
+                <div class="bg-white/[0.03] rounded-lg p-3 border border-white/5 mt-2 space-y-2">
+                  <p class="text-sm text-white/70">However, the inability to curb the forging of token currency led to the failure of this reform. It was not an idea ahead of its time as it was already in circulation in China and Persia.</p>
+                  <p class="text-sm text-white/70">Officials could not maintain a state monopoly over the minting of coins. It was easy to duplicate. The market flourished with forged coins. Merchants and traders refused to accept the token currencies. Md. Bin Tughlaq stopped it in <span class="chip chip-blue">1333</span>.</p>
+                  <p class="text-sm text-white/70"><strong class="text-white">Impact:</strong> It affected trade and commerce because nobody was ready to accept the token currency for their goods and services. Rebellious used to forge token currencies to purchase horses and arms. As a result of this, revolts and rebellions started. Peasants used forged token currencies to pay land revenues and other taxes. It affected the financial health of the state.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+              <span class="chip chip-purple">Transfer of Capital (1327-1328)</span>
+              <p class="mt-2 text-sm text-white/70">It appears that the sultan expected to make <span class="chip chip-rose">Deogiri</span> his second capital so he may have the ability to control south India better. Deogiri was renamed <span class="chip chip-yellow">Daulatabad</span>. After a few years, Muhammad Tughlaq decided to spurn Daulatabad because he soon found out that he could not control south India from Delhi and couldn't control north from Daulatabad.</p>
+
+              <input type="checkbox" id="capital-faq" class="faq-checkbox">
+              <label for="capital-faq" class="faq-toggle flex items-center gap-2 text-green-400 font-semibold text-sm mt-2">
+                <i class="fa-regular fa-square-plus"></i> Read full details — Capital Transfer <i class="fa-solid fa-chevron-down ml-auto text-white/30"></i>
+              </label>
+              <div class="faq-content">
+                <div class="bg-white/[0.03] rounded-lg p-3 border border-white/5 mt-2 space-y-2">
+                  <p class="text-sm text-white/70"><span class="chip chip-purple">Barni</span> said that it was an arbitrary decision of the sultan. According to <span class="chip chip-cyan">Ibn Battuta</span>, Sultan was angry with the people of Delhi as they used to write him an abusive letter. The capital transfer was carried out to develop an alternate capital. The location of Daulatabad was in the middle of the empire, almost equidistant from every corner. A policy of direct rule over peninsular India was possible from Daulatabad. Mongols regularly threatened Delhi. Capital Devgiri was safe from possible Mongol invasion.</p>
+                  <p class="text-sm text-white/70">Recent historical research has attempted to highlight that Delhi was not wholly abandoned. Modern historians believe that only officers, their family members, Muslim elites, Sufi saints were asked to move so that Muslim officials moving into new areas don't feel isolated. Common people were not asked to move.</p>
+                  <p class="text-sm text-white/70"><strong class="text-white">Impact:</strong> According to Barni and Batutah, the prosperity of Delhi was seriously affected. Most of the people who were moving died on this journey. According to Barni, new roads were constructed, trees planted, and wells dug for this transportation. Many of the Muslims and Sufi saints decided to stay back at Daulatabad. Thus, socio-cultural integration of North and South took place. The Muslim families who moved to Daulatabad prepared the background for the emergence of the <span class="chip chip-rose">Bahamani kingdom</span>.</p>
+                  <p class="text-sm text-white/70"><strong class="text-white">Why was the capital returned?</strong> According to Barni, it was due to the sultan's realisation of a mistake. In reality, it was the outcome of changed geopolitical conditions. In 1335 Plague broke out in Deccan. A state of anarchy was prevalent in peninsular India. Many territories announced independence in 1335, and Madurai declared independence. In 1336, the <span class="chip chip-rose">Vijaynagar kingdom</span> was founded by the Sangam brothers.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+              <span class="chip chip-orange">Khorasan Expedition (1332-1333)</span>
+              <p class="mt-2 text-sm text-white/70">The sultan had a dream of overall victory. <span class="chip chip-purple">Khorasan</span> is located in the Trans-Afghanistan region, which was passing through a phase of political disorder. Many Khurasan nobles had taken shelter in Delhi and convinced the sultan to invade their country.</p>
+
+              <input type="checkbox" id="khorasan-faq" class="faq-checkbox">
+              <label for="khorasan-faq" class="faq-toggle flex items-center gap-2 text-green-400 font-semibold text-sm mt-2">
+                <i class="fa-regular fa-square-plus"></i> Read full details <i class="fa-solid fa-chevron-down ml-auto text-white/30"></i>
+              </label>
+              <div class="faq-content">
+                <div class="bg-white/[0.03] rounded-lg p-3 border border-white/5 mt-2 space-y-2">
+                  <p class="text-sm text-white/70">The sultan decided to organise a military campaign to conquer Khurasan with a large army. <span class="chip chip-rose">Three lacs seventy thousand soldiers</span> were raised and were paid one year's salary in advance. The campaign was not undertaken after six months. Army troops were disbanded.</p>
+                  <p class="text-sm text-white/70">According to <span class="chip chip-purple">Barni</span>, the sultan was moved by the praise of Khurasani nobles. When he realised his mistakes, he stopped the campaign. He also condemned the sultan for not taking back the advanced salary of soldiers. The campaign stopped because of the changes in Geopolitical conditions. The powerful ruler <span class="chip chip-cyan">Abu Said</span> captured Khurasan. The sultan didn't force the soldiers to return their salary — this can be regarded as the welfare outlook and strength of the sultan. The Sultanate had sufficient resources, and that's why he left the advanced salary to soldiers when the army was disbanded. Nevertheless, his campaign ended in disappointment.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+              <span class="chip chip-blue">Karachil Expedition (1333-34)</span>
+              <p class="mt-2 text-sm text-white/70"><span class="chip chip-purple">Karachil</span> was a small Hindu kingdom located in the interior of the Himalayas. The sultan sent a large army of <span class="chip chip-rose">10,000 cavalrymen</span> to subjugate Karachil.</p>
+
+              <input type="checkbox" id="karachil-faq" class="faq-checkbox">
+              <label for="karachil-faq" class="faq-toggle flex items-center gap-2 text-green-400 font-semibold text-sm mt-2">
+                <i class="fa-regular fa-square-plus"></i> Read full details <i class="fa-solid fa-chevron-down ml-auto text-white/30"></i>
+              </label>
+              <div class="faq-content">
+                <div class="bg-white/[0.03] rounded-lg p-3 border border-white/5 mt-2 space-y-2">
+                  <p class="text-sm text-white/70">The campaign was successful. The King of Qarachil accepted the lordship of Md. Bin Tughlaq and agreed to pay tax. Even the taxes were paid for many years. When the victorious army was returning, the rainy season set in, landslides were frequent. Many of them died while returning. Hidi tribes also attacked the royal army.</p>
+                  <p class="text-sm text-white/70">According to <span class="chip chip-purple">Barni</span>, only ten soldiers came back to the capital to talk about the horror. Hearing that, the sultan lost his balance and was ordered to execute. It is challenging to take Barni's argument at face value, but it is quite clear that the campaign had significantly affected the military strength as well as the prestige of the sultan. The campaign was successful as its primary objective was accomplished.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+              <span class="chip chip-green">Agrarian Reforms</span>
+              <p class="mt-2 text-sm text-white/70">Tughlaq increased land revenues and other taxes collected from Doab. According to <span class="chip chip-purple">Barni</span>, taxes were increased by ten to twenty times. According to <span class="chip chip-cyan">Tariq-I-Mubaraq-Sahi</span> (written by <span class="chip chip-purple">Yahya-bin-Ahmad Sirhindi</span>), the taxes were increased by twenty times, and at the same time, <span class="chip chip-rose">Ghari</span> and <span class="chip chip-rose">Charai</span> were added.</p>
+
+              <input type="checkbox" id="agrarian-faq" class="faq-checkbox">
+              <label for="agrarian-faq" class="faq-toggle flex items-center gap-2 text-green-400 font-semibold text-sm mt-2">
+                <i class="fa-regular fa-square-plus"></i> Read full details <i class="fa-solid fa-chevron-down ml-auto text-white/30"></i>
+              </label>
+              <div class="faq-content">
+                <div class="bg-white/[0.03] rounded-lg p-3 border border-white/5 mt-2 space-y-2">
+                  <p class="text-sm text-white/70">According to <span class="chip chip-cyan">Badayuni</span>, courtier of Akbar (writing <span class="chip chip-purple">Muntakhab-ut-Tawarikh</span>), taxes were doubled. Modern historians believe that the burden of land revenue was increased to 50% of produce. Ghari and Charai were also collected.</p>
+                  <p class="text-sm text-white/70">The burden of taxes was not very high in theory, but in practice, it became unbearable. The officers of the sultan used <span class="chip chip-yellow">Wata-I-Farmani</span> (officially decreed prices) to calculate land revenue paid by peasants. The object of the sultan in levying these additional taxes on the people of Doab was not punitive, as suggested by sources. Still, he wanted to organise the administration on an efficient basis.</p>
+                  <p class="text-sm text-white/70"><strong class="text-white">Why did it fail:</strong> The burden of taxes was very high but not impractical. When new tax rates were applied to the Doab region (Ganga-Yamuna), the area was struck by a severe famine.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+              <span class="chip chip-cyan">Model Agricultural Farm (1337-38)</span>
+              <p class="mt-2 text-sm text-white/70">The sultan tried to carry out the cultivation through this expedition by bringing more land under the plough. He created the agricultural department, <span class="chip chip-rose">"Diwan-i-Kohi"</span>, under the charge of <span class="chip chip-purple">"Diwan-i-Amir-Kohi"</span> to bring barren (Banjar) land under cultivation.</p>
+
+              <input type="checkbox" id="farm-faq" class="faq-checkbox">
+              <label for="farm-faq" class="faq-toggle flex items-center gap-2 text-green-400 font-semibold text-sm mt-2">
+                <i class="fa-regular fa-square-plus"></i> Read full details <i class="fa-solid fa-chevron-down ml-auto text-white/30"></i>
+              </label>
+              <div class="faq-content">
+                <div class="bg-white/[0.03] rounded-lg p-3 border border-white/5 mt-2 space-y-2">
+                  <p class="text-sm text-white/70">A tract of land measuring about <span class="chip chip-rose">100 km/100 km</span> was selected. An amount of <span class="chip chip-yellow">70,00000 taka</span> was invested in the land over three years. But no extension of cultivation could be carried out because the piece of land was completely barren.</p>
+                  <p class="text-sm text-white/70">When the sultan got to know the suffering of peasants, he ordered remission of revenue. <span class="chip chip-purple">Sondhar loans</span> were given to peasants to buy seeds and implements. It was a reflection of the sultan's concern for the welfare of the people. It took many years to normalise the situation in Doab.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-4">
+          <h3 class="text-white font-semibold text-base mb-2"><i class="fa-solid fa-fire mr-2 text-red-400"></i>Rebellions</h3>
+          <p><i class="fa-regular fa-circle-right mr-2 text-green-400"></i> The latter part of Muhammad bin Tughlaq's reign saw a spate of rebellions by various nobles and governors of various provinces. The rebellion of <span class="chip chip-rose">Hasan Shah</span> formed the establishment of the Sultanate of Madurai. In 1336, the <span class="chip chip-rose">Vijayanagar kingdom</span> was founded. The <span class="chip chip-purple">Bahamani kingdom</span> was established in 1347. The governors of Oudh, Multan and Sindh revolted against his authority. In Gujarat, <span class="chip chip-cyan">Taghi</span> rose in revolt against him, who spent nearly three years chasing him. Muhammad bin Tughlaq's health deteriorated with age, and he died in <span class="chip chip-green">1351</span>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="firoz-shah-tughlaq">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-green mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-green"><i class="fa-solid fa-person"></i></div>
+        <h2 class="text-2xl font-bold text-white">Firoz Shah Tughlaq <span class="chip chip-green">1351-1388</span></h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-circle-right mr-2 text-green-400"></i> After the death of Md. Bin Tughlaq, <span class="chip chip-rose">Firoz Shah Tughlaq</span> became the Sultan of Delhi who ruled for <span class="chip chip-yellow">37 years</span>. During his rule, he successfully tackled the prevailing crisis in an immediate sense and on the other hand, the long-term consequences of his policies proved to be fatal for Delhi Sultanate.</p>
+        <p><i class="fa-solid fa-triangle-exclamation mr-2 text-yellow-400"></i> Firoz Shah Tughlaq was inexperienced, weak and indecisive. He neither had the qualities of an efficient administrator nor had the qualities of a successful military commander. Hence, he resorted to the policy of appeasement on the internal front and accepted his fate on the external front.</p>
+        <p><i class="fa-solid fa-swords mr-2 text-green-400"></i> He organised only three campaigns during the first decade of his reign. Two campaigns were against <span class="chip chip-purple">Bengal</span> (1353 and 1359) under <span class="chip chip-cyan">Haji Iliyas (Shamsuddin Iliyas Shah)</span> and <span class="chip chip-cyan">Sikandar Shah</span>. One was against <span class="chip chip-purple">Sindh</span> (1361-62). After the failure of these campaigns, he didn't try his luck on the external front and focused on the consolidation of the territories he had inherited.</p>
+
+        <input type="checkbox" id="firoz-faq" class="faq-checkbox">
+        <label for="firoz-faq" class="faq-toggle flex items-center gap-2 text-green-400 font-semibold text-sm mt-4 mb-2">
+          <i class="fa-regular fa-square-plus"></i> Read full details about Firoz Shah Tughlaq <i class="fa-solid fa-chevron-down ml-auto text-white/30"></i>
+        </label>
+        <div class="faq-content">
+          <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5 mt-2 space-y-3">
+            <h4 class="text-white font-semibold text-sm"><i class="fa-solid fa-coins mr-2 text-yellow-400"></i>Revenue Reforms</h4>
+            <p class="text-sm text-white/70">Following the ideas of Shariat, Sultan Firoz Shah Tughlaq abolished 21 cesses. This removed a lot of the burden of taxation on the shoulders of peasants. He levied taxes according to Islamic law. He abolished additional taxes called <span class="chip chip-purple">Abwabs</span> and collected only four taxes: <span class="chip chip-rose">Khams</span> — the tax on spoils of war, <span class="chip chip-blue">Kharaz</span> — a land tax, <span class="chip chip-purple">Zakat</span> — charity tax, <span class="chip chip-yellow">Jizya</span> — tax paid by non-Muslim populations to their Muslim rulers. In return for payment of the Jizya, non-Muslim populations were granted protection of life and property and the right to practice their religion.</p>
+            <p class="text-sm text-white/70">Firoz was the <span class="chip chip-rose">first sultan to impose an irrigation tax</span> (<span class="chip chip-purple">Haqq-i-Sharab</span>). At the same time, he dug irrigation canals and wells. The longest canal was around 200 kilometres from Sutlej to Hansi.</p>
+            <p class="text-sm text-white/70">According to <span class="chip chip-cyan">Affif</span> and <span class="chip chip-purple">Ziauddin Barani</span>, author of <span class="chip chip-cyan">Tariq-i-Firozshahi</span>, an amount of <span class="chip chip-yellow">two crores sondhar loan</span> given to peasants by Md. Bin Tughlaq was waived. Revenue survey was carried out under <span class="chip chip-cyan">Quaza Hasanuddin</span>. He travelled across the country for six years and estimated the total revenue as <span class="chip chip-rose">six crores 75 tankas</span>. After this survey, the amount of revenue being collected from the people was declared fixed in perpetuity. The rate of Khums was altered to 1/5 of war booty. The practice of assessing land revenue through survey and measurement was abandoned. <span class="chip chip-purple">Ijaradari</span> (revenue farming/auction method) was adopted.</p>
+
+            <h4 class="text-white font-semibold text-sm mt-3"><i class="fa-solid fa-triangle-exclamation mr-2 text-yellow-400"></i>Challenges Faced by Firoz Shah Tughlaq</h4>
+            <p class="text-sm text-white/70">In 1351, when Firoz Shah Tughlaq sat on the throne, the Sultanate passed through a severe crisis phase. Despotic policies and failure of projects of Md. Bin Tughlaq had adversely affected every section:</p>
+            <ul class="space-y-1 text-sm text-white/70 list-none pl-0">
+              <li><i class="fa-solid fa-circle mr-2 text-red-400" style="font-size:8px"></i>Nobles were dissentient because their privileges had been taken away</li>
+              <li><i class="fa-solid fa-circle mr-2 text-red-400" style="font-size:8px"></i>Ulemas were dissatisfied because of liberal policies — not allowed to influence political decision-making</li>
+              <li><i class="fa-solid fa-circle mr-2 text-red-400" style="font-size:8px"></i>People of Delhi seriously affected by capital transfer experiment</li>
+              <li><i class="fa-solid fa-circle mr-2 text-red-400" style="font-size:8px"></i>Peasants ruined by increased taxation</li>
+              <li><i class="fa-solid fa-circle mr-2 text-red-400" style="font-size:8px"></i>Merchants and Traders adversely affected by failure of token currency</li>
+              <li><i class="fa-solid fa-circle mr-2 text-red-400" style="font-size:8px"></i>Military dissatisfied — constant wars, only 1/5th of war booty distributed</li>
+            </ul>
+            <p class="text-sm text-white/70">Peninsular India had already moved out of Delhi's control: In 1335, Madurai declared independence. In 1336, the Vijaynagar kingdom was established by <span class="chip chip-rose">Harihar</span> and <span class="chip chip-rose">Bukka Raja</span>. In 1337, the <span class="chip chip-purple">Bahmani kingdom</span> was founded by <span class="chip chip-cyan">Alauddin Hasan Bahman Shah</span>. Sindh was up in arms, and Bengal also declared independence.</p>
+
+            <h4 class="text-white font-semibold text-sm mt-3"><i class="fa-solid fa-seedling mr-2 text-green-400"></i>Agrarian Reforms of Firoz Shah Tughlaq</h4>
+            <p class="text-sm text-white/70">To promote agriculture, <span class="chip chip-rose">five canals</span> were dug, and an irrigation tax was collected from peasants for using water from canals at the rate of 10% of produce. <span class="chip chip-purple">Pilot farms</span> (small scale experimental farms) were set up by Firoz Shah Tughlaq, where new seeds and techniques were invented. Once proved successful, these were extended to ordinary peasants. Cultivation of superior crops was encouraged. <span class="chip chip-yellow">One thousand two hundred gardens</span> were planted in the vicinity of Delhi. The state had received an annual income of 1 lakh 80 thousand tankas per annum.</p>
+
+            <h4 class="text-white font-semibold text-sm mt-3"><i class="fa-solid fa-hand-holding-heart mr-2 text-pink-400"></i>Welfare Measures</h4>
+            <p class="text-sm text-white/70">For the safety of travellers, the sultan ordered that if any traveller dies on the road, his body must be inspected by Qazi of that area in the presence of respected Muslims. The booty was to be buried only after ensuring that death was natural. Belongings of such travellers were to be sent to next of kin.</p>
+            <p class="text-sm text-white/70">A department of charity known as <span class="chip chip-rose">Diwani-Khairiat</span> was set up; it assisted the poor Muslim peasants in the marriage of their daughters. A department of pension known as <span class="chip chip-purple">Diwan-i-Istihaq</span> was set up. According to Affif, this department used to give pensions to those who suffered during Md. Bin Tughlaq's reign. Affif informs that <span class="chip chip-cyan">4200 men</span> received a pension from this department.</p>
+            <p class="text-sm text-white/70">Free hospitals known as <span class="chip chip-blue">Dar-ul-Safha</span> were established, competent physicians were appointed, free medicines were also distributed. Here free medicine and diet were supplied. Free kitchens were started to feed the poor. A department of slaves known as <span class="chip chip-rose">Diwan-i-Bandagan</span> was set up to look after the slaves of the sultan. This looked after <span class="chip chip-yellow">4,80,000 slaves</span>. He organised the institution of slavery into a system and employed them in royal Karkhanas and other production activities.</p>
+
+            <h4 class="text-white font-semibold text-sm mt-3"><i class="fa-solid fa-building-columns mr-2 text-blue-400"></i>Construction Activities</h4>
+            <p class="text-sm text-white/70">Firoz Shah Tughlaq was a great builder. During his reign, <span class="chip chip-rose">four mosques, four hospitals, five reservoirs, ten baths, 30 palaces, 100 monumental pillars, 100 thumbs, 100 bridges, 150 wells, and 200 public restrooms</span> were constructed. About <span class="chip chip-yellow">300 new towns</span> were created during his rule. The most well-known <span class="chip chip-purple">Firozabad</span> close to the red fort in Delhi is presently called <span class="chip chip-rose">Firoz Shah Kotla</span>. Several cities like <span class="chip chip-cyan">Firozpur</span>, <span class="chip chip-cyan">Hisar firoza</span>, <span class="chip chip-cyan">Jonpur</span> and <span class="chip chip-cyan">Fatehabad</span> were founded.</p>
+            <p class="text-sm text-white/70">Clock towers, known as <span class="chip chip-purple">Tas-i-Ghariyal</span>, were also built. A person used to stand on this tower. Time was announced publicly for the benefit of the people. Astrological charts known as <span class="chip chip-cyan">'Usturlab'</span> were also built during his reign to estimate the exact location of astronomical bodies, so that the beginning and end of the season could be ascertained precisely. This knowledge of seasons was applied to agricultural activities.</p>
+            <p class="text-sm text-white/70">He not only constructed new monuments but also repaired and restored the monuments of his predecessors. <span class="chip chip-rose">Qutub Minar</span> was repaired when its top got damaged due to lightning. Two pillars of <span class="chip chip-purple">Ashokan</span> were brought to Delhi from <span class="chip chip-cyan">Meerut</span> and <span class="chip chip-cyan">Toprah (near Ambala)</span>. Water tanks built by Iltutmish (<span class="chip chip-blue">Hauz-i-Shamsi</span>) and Ala-ud-din Khilji (<span class="chip chip-blue">Hauz-i-Allai</span>) were repaired.</p>
+
+            <h4 class="text-white font-semibold text-sm mt-3"><i class="fa-solid fa-gavel mr-2 text-white"></i>Judicial Reforms</h4>
+            <p class="text-sm text-white/70">When Firoz Shah Tughlaq sat on the throne, the Penal Code was severe. Torturing criminals and amputation of limbs was a common practice. Firoz Shah Tughlaq stopped these barbaric practices. The penal code was made mild.</p>
+
+            <h4 class="text-white font-semibold text-sm mt-3"><i class="fa-solid fa-book mr-2 text-yellow-400"></i>Patronage to Learning and Literature</h4>
+            <p class="text-sm text-white/70">Firoz Shah Tughlaq was a great patron of learning and literature. He was a fine scholar, and several learned men lived in his court. Firoz Shah Tughlaq was the <span class="chip chip-rose">only Sultan of Delhi to write his autobiography</span> titled <span class="chip chip-cyan">Futuhad-i-Firoz Shahi</span>. A number of scholars such as <span class="chip chip-purple">Jia-ud-din Barani</span> and <span class="chip chip-purple">Sams-i-Affif</span> lived in his court. Both dedicated their works to Firoz Shah Tughlaq.</p>
+            <p class="text-sm text-white/70">Several Sanskrit works were translated into Persian at his instructions. <span class="chip chip-cyan">Ragdarpan</span>, a Sanskrit text of music, was one of these works. He set up many schools and colleges. <span class="chip chip-rose">Madrasa-i-Firozshahi</span> was the most important institution of learning during his reign. Several works on Mathematics and Astronomy were completed during his reign. Sultan took a deep interest in Astronomy.</p>
+
+            <h4 class="text-white font-semibold text-sm mt-3"><i class="fa-solid fa-mosque mr-2 text-green-400"></i>Religious Policy</h4>
+            <p class="text-sm text-white/70">Firoz Shah Tughlaq had pursued an orthodox policy. Ulemas were granted the highest status in his state. He didn't make important decisions without consulting them. He followed Shariat, and non-Shariat practices were prohibited. He took steps for the promotion of Islam. Both persuasion and pressure were used as the strategy. Converts were granted.</p>
+            <p class="text-sm text-white/70">He regarded Hindus as second-grade residents and forced Jizya. In this regard, he was the precursor of <span class="chip chip-purple">Sikandar Lodi</span> and <span class="chip chip-purple">Aurangazeb</span>. He was the <span class="chip chip-rose">only Sultan of Delhi to impose Jizya on Brahmans</span>. The religious policy of Firoz Shah was orthodox. He was the son of a Hindu mother; the orthodox Ulemas used to doubt his religious credentials.</p>
+          </div>
+        </div>
+
+        <div class="mt-4">
+          <p><i class="fa-regular fa-clock mr-2 text-green-400"></i> After he died in <span class="chip chip-green">1388</span>, the Tughlaq dynasty came virtually to an end. However, the Tughlaqs continued to reign till <span class="chip chip-green">1412</span> by his successors <span class="chip chip-purple">Nasruddin Mahmud</span> and <span class="chip chip-purple">Daulat Khan</span>. The invasion of Delhi by <span class="chip chip-rose">Timur</span> in <span class="chip chip-green">1398</span> may be said to mark the end of the Tughlaq empire.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider-grad my-8"></div>
+  <div class="text-center text-white/20 text-xs py-6">
+    <i class="fa-regular fa-copyright mr-1"></i> BPSC Medieval Indian History — <a href="med_ch2_part2.html" class="text-white/30 hover:text-white/60 transition">← Chapter 2</a> &middot; <a href="med_ch3_part2.html" class="text-white/30 hover:text-white/60 transition">Continue to Chapter 3 Part 2 →</a>
+  </div>
+</div>
+
+<a id="scrollTopBtn" class="scroll-top" href="#" onclick="window.scrollTo({top:0,behavior:'smooth'});return false">
+  <i class="fa-solid fa-arrow-up"></i>
+</a>
+
+<script>
+window.addEventListener('scroll',function(){
+  var h = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+  var p = (window.scrollY / h) * 100;
+  document.getElementById('progress-bar').style.width = p + '%';
+  document.getElementById('scrollTopBtn').classList.toggle('visible', window.scrollY > 400);
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bhakti & Sufi Movements — Part 1 | BPSC Medieval History</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+*{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;background:#0a0a0f;background-image:radial-gradient(ellipse at 20% 50%,rgba(72,0,255,0.05) 0%,transparent 50%),radial-gradient(ellipse at 80% 50%,rgba(255,0,128,0.05) 0%,transparent 50%);min-height:100vh}
+.gradient-text{background:linear-gradient(135deg,#f093fb,#f5576c,#4facfe,#00f2fe,#43e97b);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;background-size:300% 300%;animation:gradientShift 4s ease infinite}
+@keyframes gradientShift{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+.glow-card{background:linear-gradient(145deg,rgba(255,255,255,0.05),rgba(255,255,255,0.02));backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,0.06);transition:all .4s cubic-bezier(.175,.885,.32,1.275)}
+.glow-card:hover{transform:translateY(-4px);border-color:rgba(255,255,255,0.15);box-shadow:0 20px 60px -12px rgba(0,0,0,0.5)}
+.accent-pink{border-left:3px solid #f5576c}.accent-blue{border-left:3px solid #4facfe}.accent-green{border-left:3px solid #43e97b}.accent-purple{border-left:3px solid #a855f7}.accent-orange{border-left:3px solid #fb923c}.accent-cyan{border-left:3px solid #22d3ee}.accent-yellow{border-left:3px solid #fbbf24}.accent-rose{border-left:3px solid #f43f5e}.accent-indigo{border-left:3px solid #6366f1}.accent-emerald{border-left:3px solid #34d399}
+.bud-icon{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:10px;font-size:16px}
+.bud-icon-pink{background:rgba(245,87,108,0.15);color:#f5576c}.bud-icon-blue{background:rgba(79,172,254,0.15);color:#4facfe}.bud-icon-green{background:rgba(67,233,123,0.15);color:#43e97b}.bud-icon-purple{background:rgba(168,85,247,0.15);color:#a855f7}.bud-icon-orange{background:rgba(251,146,60,0.15);color:#fb923c}.bud-icon-cyan{background:rgba(34,211,238,0.15);color:#22d3ee}.bud-icon-yellow{background:rgba(251,191,36,0.15);color:#fbbf24}.bud-icon-rose{background:rgba(244,63,94,0.15);color:#f43f5e}.bud-icon-indigo{background:rgba(99,102,241,0.15);color:#6366f1}.bud-icon-emerald{background:rgba(52,211,153,0.15);color:#34d399}
+.faq-checkbox{display:none}
+.faq-content{max-height:0;overflow:hidden;transition:max-height .5s ease,opacity .4s ease;opacity:0}
+.faq-checkbox:checked~.faq-content{max-height:5000px;opacity:1}
+.faq-checkbox:checked~.faq-toggle .fa-chevron-down{transform:rotate(180deg)}
+.faq-toggle{cursor:pointer;user-select:none}
+.faq-toggle .fa-chevron-down{transition:transform .4s ease}
+.chip{display:inline-block;padding:.2rem .7rem;border-radius:999px;font-size:.7rem;font-weight:600;letter-spacing:.02em}
+.chip-pink{background:rgba(245,87,108,0.15);color:#f5576c;border:1px solid rgba(245,87,108,0.25)}
+.chip-blue{background:rgba(79,172,254,0.15);color:#4facfe;border:1px solid rgba(79,172,254,0.25)}
+.chip-green{background:rgba(67,233,123,0.15);color:#43e97b;border:1px solid rgba(67,233,123,0.25)}
+.chip-purple{background:rgba(168,85,247,0.15);color:#a855f7;border:1px solid rgba(168,85,247,0.25)}
+.chip-orange{background:rgba(251,146,60,0.15);color:#fb923c;border:1px solid rgba(251,146,60,0.25)}
+.chip-cyan{background:rgba(34,211,238,0.15);color:#22d3ee;border:1px solid rgba(34,211,238,0.25)}
+.chip-yellow{background:rgba(251,191,36,0.15);color:#fbbf24;border:1px solid rgba(251,191,36,0.25)}
+.chip-rose{background:rgba(244,63,94,0.15);color:#f43f5e;border:1px solid rgba(244,63,94,0.25)}
+.chip-emerald{background:rgba(52,211,153,0.15);color:#34d399;border:1px solid rgba(52,211,153,0.25)}
+.chip-indigo{background:rgba(99,102,241,0.15);color:#6366f1;border:1px solid rgba(99,102,241,0.25)}
+.divider-grad{height:2px;background:linear-gradient(90deg,transparent,rgba(255,255,255,0.1),transparent)}
+.prog-bar{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,#f5576c,#4facfe,#43e97b,#a855f7,#fbbf24);background-size:200% 100%;animation:shimmer 2s linear infinite;z-index:9999;transition:width .3s ease}
+@keyframes shimmer{0%{background-position:0% 0%}100%{background-position:200% 0%}}
+.toc-link{color:rgba(255,255,255,0.6);transition:all .3s ease;font-size:.85rem;padding:.3rem .75rem;border-radius:6px;display:block}
+.toc-link:hover{color:#fff;background:rgba(255,255,255,0.05);text-decoration:none}
+.scroll-top{position:fixed;bottom:2rem;right:2rem;width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,#f5576c,#4facfe);color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.2rem;box-shadow:0 8px 32px rgba(245,87,108,0.3);transition:all .4s ease;opacity:0;transform:translateY(20px);pointer-events:none;z-index:9999}
+.scroll-top.visible{opacity:1;transform:translateY(0);pointer-events:auto}
+.scroll-top:hover{transform:translateY(-4px);box-shadow:0 12px 40px rgba(245,87,108,0.5)}
+</style>
+</head>
+<body>
+
+<div id="progress-bar" class="prog-bar" style="width:0%"></div>
+
+<div class="max-w-5xl mx-auto px-4 py-8">
+  <div class="text-center mb-12">
+    <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10 text-xs text-white/50 mb-4">
+      <i class="fa-regular fa-bookmark text-orange-400"></i> Medieval Indian History — Chapter 5
+    </div>
+    <h1 class="text-4xl md:text-5xl font-black gradient-text leading-tight mb-3">
+      <i class="fa-solid fa-hands-praying mr-3" style="-webkit-text-fill-color:initial;background:linear-gradient(135deg,#f093fb,#f5576c);-webkit-background-clip:text;background-clip:text"></i>
+      Bhakti & Sufi Movements
+    </h1>
+    <p class="text-white/40 text-sm md:text-base max-w-xl mx-auto">
+      <i class="fa-regular fa-circle-info mr-1"></i> Bhakti Movement &middot; Alvars &middot; Nayanars &middot; Bhakti Saints &middot; Part 1
+    </p>
+  </div>
+
+  <div class="divider-grad my-8"></div>
+
+  <details class="bg-white/[0.03] rounded-2xl border border-white/10 mb-4 overflow-hidden group">
+    <summary class="flex items-center gap-3 p-5 cursor-pointer hover:bg-white/[0.02] transition-colors list-none marker:hidden">
+      <div class="bud-icon bud-icon-orange"><i class="fa-solid fa-list"></i></div>
+      <div class="flex-1"><span class="text-white font-semibold text-lg">Contents</span></div>
+      <i class="fa-solid fa-chevron-down text-white/30 group-open:rotate-180 transition-transform duration-300"></i>
+    </summary>
+    <div class="px-5 pb-5 grid grid-cols-1 md:grid-cols-2 gap-1">
+      <a href="#introduction" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-pink-400"></i>Introduction</a>
+      <a href="#causes" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-pink-400"></i>Causes of Bhakti Movement</a>
+      <a href="#alvars-nayanars" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-blue-400"></i>Alvars and Nayanars</a>
+      <a href="#basavanna" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-blue-400"></i>Basavanna and Virashaivism</a>
+      <a href="#acharyas" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-green-400"></i>Acharyas (Ramanuja, Madhava, Vallabhacharya, Nimbarka)</a>
+      <a href="#nirguna" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-purple-400"></i>Nirguna Saints (Kabir, Nanak)</a>
+      <a href="#saguna" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-orange-400"></i>Saguna Saints (Mirabai, Surdas, Tulsidas, Chaitanya, Shankaradeva)</a>
+      <a href="#women-bhakti" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-rose-400"></i>Women in Bhakti Movement</a>
+      <a href="#regional-bhakti" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-emerald-400"></i>Bhakti in Bengal, Maharashtra & Other Regions</a>
+      <a href="#sikhism" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-cyan-400"></i>Evolution of Sikhism</a>
+      <a href="#features" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-indigo-400"></i>Features of Bhakti Movement</a>
+    </div>
+  </details>
+
+  <section id="introduction">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-pink mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-pink"><i class="fa-solid fa-hands-praying"></i></div>
+        <h2 class="text-2xl font-bold text-white">1. Introduction to Bhakti & Sufi Movement</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-star mr-2 text-pink-400"></i> The rise and expansion of the Bhakti and Sufi movement introduced a new form of religious expression among Hindus and Muslims. The Sufis were mystics who advocated for liberalism in Islam. They emphasised an egalitarian society based on universal love.</p>
+        <p><i class="fa-regular fa-star mr-2 text-pink-400"></i> The Bhakti saints transformed Hinduism by introducing devotion or bhakti as the means to realise God. They believed that caste had no meaning and all human beings were equal. Bhakti poets emphasised surrender to God.</p>
+        <p><i class="fa-regular fa-star mr-2 text-pink-400"></i> The Sufi and Bhakti saints played an essential role in bringing the Muslims and Hindus to one platform. By applying the local language of the people, these saints made religion accessible and meaningful to the common people. The Bhakti tradition continues in a changed version even in the present day.</p>
+        <p><i class="fa-regular fa-star mr-2 text-pink-400"></i> The Bhakti movement started around the <span class="chip chip-blue">7th century AD</span> in the Tamil region and the Kannada region; the movement began by <span class="chip chip-rose">Basavanna (1105-68)</span> in the 12th century. At that time, the movement threatened the caste hierarchy and stretched out the fabric of local society. While the orthodoxy achieved to resist, the Bhakti movement in this region produced a rich vein of literature that came to be known as <span class="chip chip-purple">Vachana Sahitya</span> composed by Basava himself as well as his disciples (<span class="chip chip-cyan">Akkamahadevi, Allama Prabhu, Devara Dasimayya</span> and others).</p>
+        <p><i class="fa-regular fa-star mr-2 text-pink-400"></i> It was manifested in the emotional poems of the <span class="chip chip-orange">Nayanars</span> (devotees of Shiva) and <span class="chip chip-green">Alvars</span> (devotees of Vishnu). These saints looked upon religion as a loving bond based upon love between the worshipped and worshipper rather than formal worship.</p>
+        <p><i class="fa-regular fa-star mr-2 text-pink-400"></i> Over time, the ideas of the South moved up to the North, but it was a prolonged process. Sanskrit, which was still the instrument of thought, was given a new form. An effective method for spreading the Bhakti ideology was the usage of local languages. Thus, the writings are found in different languages. <span class="chip chip-purple">Kabir, Surdas and Tulsidas</span> wrote in Hindi, <span class="chip chip-cyan">Chaitanya and Chandidas</span> spread their message in Bengali, <span class="chip chip-emerald">Sankaradeva</span> popularising Assamese, and <span class="chip chip-rose">Mirabai</span> in Hindi and Rajasthani. Also, devotional poetry was composed in Kashmiri, Telugu, Kannad, Oriya, Malayalam, Maithili and Gujarati.</p>
+        <p><i class="fa-regular fa-star mr-2 text-pink-400"></i> The Bhakti saints believed that all could achieve salvation without any distinction of caste, creed or religion before God. The saints emphasised equality, disregarded the caste system and attacked institutionalised religion. They opposed state and female infanticide. Women were persuaded to join kirtans. <span class="chip chip-rose">Mirabai and Lalla (Kashmir)</span> composed verses that are popular even today.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="causes">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-pink mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-pink"><i class="fa-solid fa-question-circle"></i></div>
+        <h2 class="text-2xl font-bold text-white">2. Causes of Bhakti Movement — Reasons for Rise & Growth</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-clock mr-2 text-pink-400"></i> The rigid caste system, the complex ritualism that constituted worship, and the inherent need to move to a more satisfying method of worship and salvation perhaps spurred this movement.</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-4">
+        <div class="bg-white/[0.03] rounded-xl p-5 border border-white/5">
+          <div class="flex items-center gap-2 mb-2"><i class="fa-solid fa-circle-check text-pink-400"></i><h3 class="font-semibold text-white text-sm">Bhakti as an Ancient Indian Tradition</h3></div>
+          <p class="text-sm text-white/70">The origin of the movement lay deep into the soil of India. There was nothing new associated with the bhakti cult that did not already exist in India. The various elements of the cult could be tracked from the <span class="chip chip-purple">Vedas</span> onwards.</p>
+        </div>
+        <div class="bg-white/[0.03] rounded-xl p-5 border border-white/5">
+          <div class="flex items-center gap-2 mb-2"><i class="fa-solid fa-circle-check text-pink-400"></i><h3 class="font-semibold text-white text-sm">Impact of the Muslim Rule</h3></div>
+          <p class="text-sm text-white/70">The impact of Muslim rule put dread in the hearts of people of the Hindu religion. Followers of the Hindu religion had suffered a lot under some of the fanatic Muslim rulers. Some historians think that the destruction of Hindu temples by the Muslim invaders also paved the way for the emergence of the Bhakti Movement. The Bhakti movement gave them hope and inner strength to save Hinduism.</p>
+        </div>
+        <div class="bg-white/[0.03] rounded-xl p-5 border border-white/5">
+          <div class="flex items-center gap-2 mb-2"><i class="fa-solid fa-circle-check text-pink-400"></i><h3 class="font-semibold text-white text-sm">Egalitarian Outlook of the Muslim</h3></div>
+          <p class="text-sm text-white/70">The Muslim community strongly believed in the equality and fraternity of mankind, unity of God, and full surrender to God. It is a coincidence that the various Hindu reformers and the mystic saints were also attempting to stress these features.</p>
+        </div>
+        <div class="bg-white/[0.03] rounded-xl p-5 border border-white/5">
+          <div class="flex items-center gap-2 mb-2"><i class="fa-solid fa-circle-check text-pink-400"></i><h3 class="font-semibold text-white text-sm">Growth of Vernacular Languages</h3></div>
+          <p class="text-sm text-white/70">The growth of vernacular languages and the complexity of religion played an important role in the growth of the Bhakti movement in India. An important reason for the popularity of the Bhakti Movement was that it challenged the caste system and the superiority of the Brahmanas.</p>
+        </div>
+      </div>
+      <div class="flex flex-wrap gap-2 mt-4">
+        <span class="chip chip-pink">Caste System</span>
+        <span class="chip chip-blue">Ritualism</span>
+        <span class="chip chip-green">Vedic Roots</span>
+        <span class="chip chip-purple">Muslim Rule</span>
+        <span class="chip chip-orange">Egalitarianism</span>
+        <span class="chip chip-cyan">Vernaculars</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="alvars-nayanars">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-blue mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-blue"><i class="fa-solid fa-people-group"></i></div>
+        <h2 class="text-2xl font-bold text-white">3. Bhakti Movement in South India — Alvars & Nayanars</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-calendar mr-2 text-blue-400"></i> Between the <span class="chip chip-blue">7th and 10th centuries</span>, Vaishnava Alvar saints and the Saiva Nayanar saints of South India were responsible for spreading the doctrine of bhakti amongst several sections of the society regardless of caste and gender. Some of the saints of this movement came from the "lower" castes, and some were women.</p>
+        <p><i class="fa-regular fa-star mr-2 text-blue-400"></i> <span class="chip chip-orange">Nayanars</span> (saints devoted to Shiva) and <span class="chip chip-green">Alvars</span> (saints devoted to Vishnu) who came from various castes involving those considered as "untouchable" such as the <span class="chip chip-rose">Pulaiyar</span> and the <span class="chip chip-rose">Panars</span>. They were critical of the Jains and Buddhists and advocated ardent love for Shiva or Vishnu as the route to salvation. They drew upon the standards of heroism and love.</p>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-4">
+          <div class="bg-white/[0.03] rounded-xl p-5 border border-white/5">
+            <div class="flex items-center gap-2 mb-3"><i class="fa-solid fa-om text-green-400"></i><h3 class="font-semibold text-white">Alvars (12 Saints — Vishnu Devotees)</h3></div>
+            <p class="text-sm text-white/70 mb-2">Alvars were a group of 12 devotional saints in <span class="chip chip-cyan">Tamil Nadu</span> devoted to the Hindu god Vishnu. They came from different backgrounds.</p>
+            <p class="text-sm text-white/70 mb-2">Well-known Alvars: <span class="chip chip-green">Periyalvar</span>, his daughter <span class="chip chip-pink">Andal</span>, <span class="chip chip-green">Tondaradippodi Alvar</span> and <span class="chip chip-green">Nammalvar</span>.</p>
+            <p class="text-sm text-white/70">Their songs were compiled in the <span class="chip chip-purple">Nalayira Divya Prabandham</span>.</p>
+          </div>
+          <div class="bg-white/[0.03] rounded-xl p-5 border border-white/5">
+            <div class="flex items-center gap-2 mb-3"><i class="fa-solid fa-om text-orange-400"></i><h3 class="font-semibold text-white">Nayanars (63 Saints — Shiva Devotees)</h3></div>
+            <p class="text-sm text-white/70 mb-2">In the <span class="chip chip-blue">6th to 8th century</span>, they were a group of 63 saints (in <span class="chip chip-cyan">Tamil Nadu</span>) who were faithfully devoted to the Hindu god Shiva.</p>
+            <p class="text-sm text-white/70 mb-2">They belonged to various castes and backgrounds like "untouchable" workers, peasants, hunters, potters, soldiers, Brahmanas and chiefs.</p>
+            <p class="text-sm text-white/70">Well-known among them: <span class="chip chip-rose">Sambandar, Sundarar, Appar</span> and <span class="chip chip-rose">Manikkavasagar</span>. <span class="chip chip-purple">Thirumurai</span> (meaning holy division) is a twelve-volume collection of songs or hymns in praise of Shiva in the Tamil language from the sixth to eleventh century by various poets in South India.</p>
+          </div>
+        </div>
+
+        <div class="bg-white/[0.03] rounded-xl p-5 border border-white/5 mt-4">
+          <div class="flex items-center gap-2 mb-3"><i class="fa-solid fa-quote-right text-blue-400"></i><h3 class="font-semibold text-white">If "Bhakti" existed in the Indian tradition since ancient times, then why did the word "movement" get associated with it over time?</h3></div>
+          <p class="text-sm text-white/70">The Bhakti movement emerged as a response to the rigid caste system, complex ritualism, and the need for a more satisfying method of worship and salvation. The collective expression of bhakti across regions, languages, and social groups — Alvars, Nayanars, and later saints — transformed personal devotion into a widespread social and religious movement.</p>
+        </div>
+
+        <input type="checkbox" id="faq-shankara" class="faq-checkbox">
+        <label for="faq-shankara" class="faq-toggle flex items-center gap-3 bg-white/[0.03] rounded-xl p-4 border border-white/5 mt-4">
+          <i class="fa-solid fa-user-graduate text-blue-400"></i>
+          <span class="flex-1 text-white font-medium text-sm">Adi Shankaracharya (9th Century) — Advaita Philosopher</span>
+          <i class="fa-solid fa-chevron-down text-white/30"></i>
+        </label>
+        <div class="faq-content">
+          <div class="bg-white/[0.03] rounded-b-xl px-5 pb-5 border border-t-0 border-white/5">
+            <div class="pt-4 space-y-2 text-sm text-white/70">
+              <p><i class="fa-regular fa-circle mr-2 text-blue-400" style="font-size:8px"></i>Shankaracharya started a <span class="chip chip-purple">Hindu revivalist movement</span> in the 9th century and provided a new orientation to Hinduism.</p>
+              <p><i class="fa-regular fa-circle mr-2 text-blue-400" style="font-size:8px"></i>He preached <span class="chip chip-orange">Advaita</span> or <span class="chip chip-orange">Non-dualism</span>.</p>
+              <p><i class="fa-regular fa-circle mr-2 text-blue-400" style="font-size:8px"></i>He established <span class="chip chip-green">four Mathas</span> in four corners of the country: <span class="chip chip-rose">Dwaraka, Puri, Badrinath, Sringeri</span>.</p>
+              <p><i class="fa-regular fa-circle mr-2 text-blue-400" style="font-size:8px"></i>His followers are called <span class="chip chip-cyan">Smarthas</span>.</p>
+              <p><i class="fa-regular fa-circle mr-2 text-blue-400" style="font-size:8px"></i>His most famous philosophical work is <span class="chip chip-yellow">Viveka Choodamani</span>.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="basavanna">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-blue mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-blue"><i class="fa-solid fa-person-praying"></i></div>
+        <h2 class="text-2xl font-bold text-white">4. Basavanna & Virashaivism (Lingayats)</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-user mr-2 text-blue-400"></i> <span class="chip chip-rose">Basavanna (1105-68)</span> was a 12th-century saint who began the Bhakti movement in the Kannada region. His followers were known as <span class="chip chip-purple">Veerashaiva</span> or <span class="chip chip-purple">Lingayat</span>.</p>
+        <p><i class="fa-regular fa-book mr-2 text-blue-400"></i> His followers worshipped Shiva in <span class="chip chip-green">Linga form</span>.</p>
+        <p><i class="fa-regular fa-book mr-2 text-blue-400"></i> The Bhakti movement in this region produced a rich vein of literature that came to be known as <span class="chip chip-purple">Vachana Sahitya</span> composed by Basava himself as well as his disciples (<span class="chip chip-cyan">Akkamahadevi, Allama Prabhu, Devara Dasimayya</span> and others).</p>
+        <p><i class="fa-regular fa-star mr-2 text-blue-400"></i> At that time, the movement threatened the caste hierarchy and stretched out the fabric of local society. While the orthodoxy achieved to resist, the Bhakti movement produced a lasting literary and social legacy.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="acharyas">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-green mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-green"><i class="fa-solid fa-graduation-cap"></i></div>
+        <h2 class="text-2xl font-bold text-white">5. Acharyas — Vaishnava Philosophers & Preachers</h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div class="bg-white/[0.03] rounded-xl p-5 border border-white/5">
+          <div class="flex items-center gap-2 mb-2"><i class="fa-solid fa-user text-green-400"></i><h3 class="font-semibold text-white text-sm">Ramanujacharya (11th Century)</h3></div>
+          <ul class="space-y-1 text-sm text-white/70 list-none pl-0">
+            <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i>Preached <span class="chip chip-purple">Vishishtadvaita</span> (Qualified Non-dualism)</li>
+            <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i>Tried to assimilate bhakti to the tradition of the Vedas</li>
+            <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i>Contended that to attain salvation, the <span class="chip chip-rose">grace of God</span> was more crucial than knowledge about Him</li>
+            <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i>Emphasised <span class="chip chip-orange">prapatti</span> or total reliance on/surrender to God, open to all including Shudras and Dalits</li>
+            <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i>God is <span class="chip chip-cyan">'Saguna' brahman</span></li>
+            <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i>Encouraged <span class="chip chip-yellow">prabattimarga</span> (path of self-surrender to God)</li>
+            <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i>Invited the downtrodden to Vaishnavism and made Vaishnavism popular</li>
+            <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i>Tried to bridge the popular movement based on bhakti and the upper caste movement based on the Vedas</li>
+            <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i>Wrote <span class="chip chip-purple">Sri Bhashya</span></li>
+          </ul>
+        </div>
+        <div class="bg-white/[0.03] rounded-xl p-5 border border-white/5">
+          <div class="flex items-center gap-2 mb-2"><i class="fa-solid fa-user text-green-400"></i><h3 class="font-semibold text-white text-sm">Madhvacharya (13th Century)</h3></div>
+          <ul class="space-y-1 text-sm text-white/70 list-none pl-0">
+            <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i>From <span class="chip chip-cyan">Udupi</span> (Karnataka)</li>
+            <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i>Propagated <span class="chip chip-purple">Dvaita</span> (Dualism) of Jivatma and Paramatma</li>
+            <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i>The world is not an illusion but a <span class="chip chip-rose">reality</span></li>
+            <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i>Believed that God, soul and matter are unique</li>
+            <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i>Wrote <span class="chip chip-yellow">Geeta Bhashya</span></li>
+          </ul>
+        </div>
+        <div class="bg-white/[0.03] rounded-xl p-5 border border-white/5">
+          <div class="flex items-center gap-2 mb-2"><i class="fa-solid fa-user text-green-400"></i><h3 class="font-semibold text-white text-sm">Vallabhacharya</h3></div>
+          <ul class="space-y-1 text-sm text-white/70 list-none pl-0">
+            <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i>A <span class="chip chip-cyan">Telugu Brahmin</span></li>
+            <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i>Founder of <span class="chip chip-purple">Pushtimarg</span> (Way of Grace), also known as Vallabha Sampradaya (Vallabha Sect)</li>
+            <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i>Advocated <span class="chip chip-rose">Krishna bhakti</span></li>
+            <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i>Famous Krishna bhakti saint-poet <span class="chip chip-orange">Surdas (1483-1563)</span> and seven other Krishna bhakti poets associated with <span class="chip chip-yellow">ashtachap</span> were disciples of Vallabha</li>
+            <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i>The sect later became famous in <span class="chip chip-emerald">Gujarat</span></li>
+          </ul>
+        </div>
+        <div class="bg-white/[0.03] rounded-xl p-5 border border-white/5">
+          <div class="flex items-center gap-2 mb-2"><i class="fa-solid fa-user text-green-400"></i><h3 class="font-semibold text-white text-sm">Nimbarka</h3></div>
+          <ul class="space-y-1 text-sm text-white/70 list-none pl-0">
+            <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i>A <span class="chip chip-cyan">Telugu Brahman</span></li>
+            <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i>Spent most of his time in <span class="chip chip-purple">Vrindavan</span> in the vicinity of Mathura in North India</li>
+            <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i>Believed in complete devotion to <span class="chip chip-rose">Krishna and Radha</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="mt-4 text-white/60 text-xs flex flex-wrap gap-2">
+        <span class="chip chip-green">Vishishtadvaita</span>
+        <span class="chip chip-green">Dvaita</span>
+        <span class="chip chip-green">Pushtimarg</span>
+        <span class="chip chip-green">Krishna-Radha</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="nirguna">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-purple mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-purple"><i class="fa-solid fa-circle-o"></i></div>
+        <h2 class="text-2xl font-bold text-white">6. Nirguna Saints — Kabir, Guru Nanak & the Formless Divine</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-star mr-2 text-purple-400"></i> The Bhakti movement, a part of Hinduism, saw two streams that looked differently towards the nature of the divine (Brahman) — <span class="chip chip-cyan">Nirguna</span> and <span class="chip chip-orange">Saguna</span>. <span class="chip chip-purple">Nirguna Bhakti</span> was the concept of the Ultimate Reality (God) as formless, without attributes or quality. Nirguna bhaktas thus believe in the eternal all-pervading and omnipresent divine consciousness.</p>
+        <p><i class="fa-regular fa-star mr-2 text-purple-400"></i> The devotion towards a Nirankar form of God was preached by saints such as <span class="chip chip-rose">Kabir, Namdev and Guru Nanak</span>.</p>
+
+        <input type="checkbox" id="faq-kabir" class="faq-checkbox">
+        <label for="faq-kabir" class="faq-toggle flex items-center gap-3 bg-white/[0.03] rounded-xl p-4 border border-white/5 mt-4">
+          <i class="fa-solid fa-user text-purple-400"></i>
+          <span class="flex-1 text-white font-medium text-sm">Kabir (1440-1518) — The Greatest Mystic Saint</span>
+          <i class="fa-solid fa-chevron-down text-white/30"></i>
+        </label>
+        <div class="faq-content">
+          <div class="bg-white/[0.03] rounded-b-xl px-5 pb-5 border border-t-0 border-white/5">
+            <div class="pt-4 space-y-2 text-sm text-white/70">
+              <p><i class="fa-regular fa-circle mr-2 text-purple-400" style="font-size:8px"></i>Among the disciples of <span class="chip chip-blue">Ramananda</span>, the most popular was <span class="chip chip-rose">Kabir (1440-1518)</span>.</p>
+              <p><i class="fa-regular fa-circle mr-2 text-purple-400" style="font-size:8px"></i>He is considered the son of a <span class="chip chip-orange">Brahman widow</span> who abandoned him. A <span class="chip chip-cyan">Muslim weaver</span> brought him to her house.</p>
+              <p><i class="fa-regular fa-circle mr-2 text-purple-400" style="font-size:8px"></i>He believed that the way to God was through personally experienced bhakti or devotion.</p>
+              <p><i class="fa-regular fa-circle mr-2 text-purple-400" style="font-size:8px"></i>He thought that the Creator was <span class="chip chip-yellow">One</span>. Rama, Hari, Govinda, Allah, Rahim, Khuda, etc., were the names of the God he recalled.</p>
+              <p><i class="fa-regular fa-circle mr-2 text-purple-400" style="font-size:8px"></i>No wonder the Muslims claim him as Sufi, the Hindus as Rama-Bhakta, and the Sikhs integrate his songs in the <span class="chip chip-green">Adi Granth</span>.</p>
+              <p><i class="fa-regular fa-circle mr-2 text-purple-400" style="font-size:8px"></i>The external aspects of religion were irrelevant for Kabir. His beliefs and ideas were manifested in the <span class="chip chip-purple">dohas (Sakhi)</span> composed by him.</p>
+              <p><i class="fa-regular fa-circle mr-2 text-purple-400" style="font-size:8px"></i>He emphasised simplicity in religion and believed that bhakti was the simplest way to attain God.</p>
+              <p><i class="fa-regular fa-circle mr-2 text-purple-400" style="font-size:8px"></i>He refused to accept any prevailing religious belief without prior reasoning.</p>
+              <p><i class="fa-regular fa-circle mr-2 text-purple-400" style="font-size:8px"></i>He believed that a man could not achieve success without hard work. He advocated the performance of action rather than the renunciation of duty.</p>
+              <p><i class="fa-regular fa-circle mr-2 text-purple-400" style="font-size:8px"></i>His belief in the unity of God led both Hindus and Muslims to become his disciples.</p>
+              <p><i class="fa-regular fa-circle mr-2 text-purple-400" style="font-size:8px"></i>His principal tenet was <span class="chip chip-rose">'Love for all'</span>. He highlighted that love was the only important medium that could bind humankind in an unbreakable bond of fraternity.</p>
+              <p><i class="fa-regular fa-circle mr-2 text-purple-400" style="font-size:8px"></i>In his dictum, the Educator (Guru) has been given the prime position. According to him, the teacher was the incarnation of God.</p>
+              <p><i class="fa-regular fa-circle mr-2 text-purple-400" style="font-size:8px"></i>Kabir emphasised the impermanence of all things in the world. He expressed his views in a vast collection of verses known as <span class="chip chip-cyan">sakhis and pads</span>. These are said to have been composed by him and sung by wandering bhajan singers.</p>
+              <p><i class="fa-regular fa-circle mr-2 text-purple-400" style="font-size:8px"></i>He is considered as the greatest of the mystic saints, and his followers are known as <span class="chip chip-purple">Kabirpanthis</span>. <span class="chip chip-yellow">Bijak</span> is the sacred book of Kabirpanthis.</p>
+              <p><i class="fa-regular fa-circle mr-2 text-purple-400" style="font-size:8px"></i>Kabir's ideas were not restricted to religion and attempted to change the narrow thinking of society. His poetry was forceful and direct but was easily understood.</p>
+              <p><i class="fa-regular fa-circle mr-2 text-purple-400" style="font-size:8px"></i>Some of the ideas of Kabir and other monotheists can be traced to the influence of heterodox movements like that of the nathpanthi. Many nathpanthi preachers called siddhas belonged to the "lower" castes — doma, Chamara (tanners), washerman, oilman, tailor, fisherman, woodcutter, cobbler etc. With the establishment of Turkish rule in northern India, the popularity of the nathpanthi movement reached its peak during the 13th and 14th centuries. Anybody could be admitted into the sect of the nathpanthi yogis irrespective of caste.</p>
+            </div>
+          </div>
+        </div>
+
+        <input type="checkbox" id="faq-nanak" class="faq-checkbox">
+        <label for="faq-nanak" class="faq-toggle flex items-center gap-3 bg-white/[0.03] rounded-xl p-4 border border-white/5 mt-4">
+          <i class="fa-solid fa-user text-purple-400"></i>
+          <span class="flex-1 text-white font-medium text-sm">Guru Nanak (1469-1539) — Founder of Sikhism</span>
+          <i class="fa-solid fa-chevron-down text-white/30"></i>
+        </label>
+        <div class="faq-content">
+          <div class="bg-white/[0.03] rounded-b-xl px-5 pb-5 border border-t-0 border-white/5">
+            <div class="pt-4 space-y-2 text-sm text-white/70">
+              <p><i class="fa-regular fa-circle mr-2 text-purple-400" style="font-size:8px"></i>The medieval period contains the origins of the Sikh Movement. Saint preacher <span class="chip chip-rose">Guru Nanak</span> founded the Sikh Religion, which started as a minor religion but eventually developed into a major religion over the centuries.</p>
+              <p><i class="fa-regular fa-circle mr-2 text-purple-400" style="font-size:8px"></i>A great example of the Nankana school was Guru Nanak who was born in <span class="chip chip-cyan">Talwandi</span>. From an early age, he showed leanings towards spiritual life.</p>
+              <p><i class="fa-regular fa-circle mr-2 text-purple-400" style="font-size:8px"></i>His objective was to eliminate the existing corruption and demeaning practices in society. He showed a new path for the formation of an egalitarian social order.</p>
+              <p><i class="fa-regular fa-circle mr-2 text-purple-400" style="font-size:8px"></i>His disciples called themselves <span class="chip chip-green">Sikhs</span>. Like Kabir, he was as much a social reformer as he was a religious saint.</p>
+              <p><i class="fa-regular fa-circle mr-2 text-purple-400" style="font-size:8px"></i>According to him, women who give birth to kings should not be spoken ill of.</p>
+              <p><i class="fa-regular fa-circle mr-2 text-purple-400" style="font-size:8px"></i>His vani (words) and those of other Sikh Gurus have been described in the <span class="chip chip-yellow">Guru Granth Sahib</span>, the holy book of the Sikhs.</p>
+              <p><i class="fa-regular fa-circle mr-2 text-purple-400" style="font-size:8px"></i>He passed the message of <span class="chip chip-rose">Universal brotherhood</span>.</p>
+              <p><i class="fa-regular fa-circle mr-2 text-purple-400" style="font-size:8px"></i>He asked his followers to shun five evils that lead to illusion (Maya), which eventually acted as a roadblock towards attaining salvation: <span class="chip chip-pink">Ego</span>, <span class="chip chip-pink">Anger</span>, <span class="chip chip-pink">Greed</span>, <span class="chip chip-pink">Attachment</span> and <span class="chip chip-pink">Lust</span>.</p>
+              <p><i class="fa-regular fa-circle mr-2 text-purple-400" style="font-size:8px"></i>The three duties that a Sikh must carry out:</p>
+              <p class="ml-6"><span class="chip chip-blue">Nam Japna</span> — Keeping God in mind at all times.</p>
+              <p class="ml-6"><span class="chip chip-green">Kirt Karna</span> — Earning an honest living.</p>
+              <p class="ml-6"><span class="chip chip-orange">Vand Chhakna</span> — Giving to charity and caring for others.</p>
+              <p><i class="fa-regular fa-circle mr-2 text-purple-400" style="font-size:8px"></i>He denounced caste distinctions and rituals. His conception of religion was very much practical and firmly ethical.</p>
+              <p><i class="fa-regular fa-circle mr-2 text-purple-400" style="font-size:8px"></i>One of his famous sayings was <span class="chip chip-cyan">'Abide pure amidst the impurities of the world'</span>.</p>
+              <p><i class="fa-regular fa-circle mr-2 text-purple-400" style="font-size:8px"></i>His life was devoted to forming harmony between Hindus and Muslims.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="saguna">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-orange mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-orange"><i class="fa-solid fa-idol"></i></div>
+        <h2 class="text-2xl font-bold text-white">7. Saguna Saints — Mirabai, Surdas, Tulsidas, Chaitanya & Shankaradeva</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-star mr-2 text-orange-400"></i> <span class="chip chip-orange">Saguna Brahman</span> was envisioned as with form, attributes and quality. God was manifested in some form. The Vaishnavite movement, as it was called, centred around the worship of <span class="chip chip-rose">Rama</span> and <span class="chip chip-rose">Krishna</span>, who were seen as incarnations (avatars) of Lord Vishnu. The main exponents of it were <span class="chip chip-cyan">Surdas, Mirabai, Tulsidas and Chaitanya</span>.</p>
+        <p><i class="fa-regular fa-star mr-2 text-orange-400"></i> Poetry, song, dance and kirtans became a medium through which the path to salvation was expressed.</p>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-3 mt-4">
+          <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+            <div class="flex items-center gap-2 mb-2"><i class="fa-solid fa-user text-orange-400"></i><h3 class="font-semibold text-white text-sm">Surdas (1483-1563)</h3></div>
+            <p class="text-sm text-white/70">Called the <span class="chip chip-purple">"Blind Bard of Agra"</span>. He was a pupil of <span class="chip chip-green">Vallabhacharya</span>. A blind poet whose songs are centred around Krishna. He popularised the Krishna cult in the north Indian region. He wrote <span class="chip chip-yellow">Sur Sagar</span>, which recounts the exploits of Krishna during his childhood and youth with gentle affection and delightfulness. He was contemporary to Tulsidas and Akbar.</p>
+          </div>
+          <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+            <div class="flex items-center gap-2 mb-2"><i class="fa-solid fa-user text-orange-400"></i><h3 class="font-semibold text-white text-sm">Mirabai (1503-73)</h3></div>
+            <p class="text-sm text-white/70">The love for Krishna was expressed through the songs of Mirabai. She had become a widow at an early age. She considered a <span class="chip chip-rose">spiritual marriage</span> with her Lord. She was a great devotee of God Krishna, and she became popular in Rajasthan for her bhajans. Her Krishna was known as <span class="chip chip-cyan">'Giridhar Nagar'</span>, and her bhajans influenced <span class="chip chip-green">Mahatma Gandhi</span>. Her poems have a very exceptional quality of their own and are popular even today.</p>
+          </div>
+          <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+            <div class="flex items-center gap-2 mb-2"><i class="fa-solid fa-user text-orange-400"></i><h3 class="font-semibold text-white text-sm">Tulsidas</h3></div>
+            <p class="text-sm text-white/70">He was a worshipper of Rama and composed the famous <span class="chip chip-yellow">Ramcharitmanas</span>, the Avadhi version of Ramayana. He was contemporary to Surdas and Akbar.</p>
+          </div>
+          <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+            <div class="flex items-center gap-2 mb-2"><i class="fa-solid fa-user text-orange-400"></i><h3 class="font-semibold text-white text-sm">Chaitanya (1484-1533)</h3></div>
+            <p class="text-sm text-white/70">The spread of the Vaishnavite movement in the east is attributed to the efforts of <span class="chip chip-rose">Chaitanya (1484-1533)</span>. Chaitanya considered Krishna as the highest form of God and not just a mere incarnation of Vishnu. Sankirtans (hymn sessions by devotees), which took place in homes, temples and even street processions, expressed their devotion to Krishna. He encouraged a sense of equality among the people.</p>
+          </div>
+          <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+            <div class="flex items-center gap-2 mb-2"><i class="fa-solid fa-user text-orange-400"></i><h3 class="font-semibold text-white text-sm">Shankaradeva (1449-1568) — Assam</h3></div>
+            <p class="text-sm text-white/70">Shankaradeva preached supreme devotion to <span class="chip chip-green">Vishnu</span> or his incarnation, Krishna. He had to face persecution of orthodox Brahman priests. Monotheistic concepts influenced his concept of bhakti which came to be known as the <span class="chip chip-purple">eka-sarana-dharma</span> ('religion of seeking refuge in one'). He denounced the caste system and used a common language. He brought significant innovations in devotional practice. His sect is called <span class="chip chip-cyan">mahapurashiya dharma</span>.</p>
+          </div>
+        </div>
+
+        <input type="checkbox" id="faq-ramananda" class="faq-checkbox">
+        <label for="faq-ramananda" class="faq-toggle flex items-center gap-3 bg-white/[0.03] rounded-xl p-4 border border-white/5 mt-4">
+          <i class="fa-solid fa-user text-orange-400"></i>
+          <span class="flex-1 text-white font-medium text-sm">Ramananda (1400-1470) — Precursor to North Indian Bhakti</span>
+          <i class="fa-solid fa-chevron-down text-white/30"></i>
+        </label>
+        <div class="faq-content">
+          <div class="bg-white/[0.03] rounded-b-xl px-5 pb-5 border border-t-0 border-white/5">
+            <div class="pt-4 space-y-2 text-sm text-white/70">
+              <p><i class="fa-regular fa-circle mr-2 text-orange-400" style="font-size:8px"></i>Ramananda was initially a follower of <span class="chip chip-blue">Ramanuja</span>. After some time, he established his own sect and preached his doctrines in Hindi at Banaras and Agra.</p>
+              <p><i class="fa-regular fa-circle mr-2 text-orange-400" style="font-size:8px"></i>He was a believer of <span class="chip chip-rose">Rama</span>, and he was the first to employ the vernacular medium to propagate his thoughts.</p>
+              <p><i class="fa-regular fa-circle mr-2 text-orange-400" style="font-size:8px"></i>Simplification of worship and liberation of people from the traditional caste rules and regulations were his two valuable contributions to the Bhakti movement.</p>
+              <p><i class="fa-regular fa-circle mr-2 text-orange-400" style="font-size:8px"></i>He was against the caste system and selected his disciples from all segments of society, disregarding caste.</p>
+              <p><i class="fa-regular fa-circle mr-2 text-orange-400" style="font-size:8px"></i>There were a large number of disciples of Ramananda, and they belonged to wide-ranging backgrounds. The prominent disciples were: <span class="chip chip-purple">Kabir</span> (a manufacturer of stoves), <span class="chip chip-purple">Raidas</span> (a tanner by profession), <span class="chip chip-purple">Dhanna</span> (a Jat by caste, but worked as a butcher), <span class="chip chip-purple">Peepa</span> (a Kshatriya), and <span class="chip chip-purple">Sen</span> (a barber by profession). There were some Brahmins like <span class="chip chip-cyan">Brahmanand, Sukhananad, Bhavananad and Sursari</span>. There was also a prostitute, i.e., <span class="chip chip-rose">Ganga</span>.</p>
+              <p><i class="fa-regular fa-circle mr-2 text-orange-400" style="font-size:8px"></i>He considered <span class="chip chip-rose">Rama</span> as the supreme God. Women and outcasts were welcomed.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="women-bhakti">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-rose mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-rose"><i class="fa-solid fa-person-dress"></i></div>
+        <h2 class="text-2xl font-bold text-white">8. Women in Bhakti Movement</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-star mr-2 text-rose-400"></i> Many women saints, such as Mira, and others such as Surdas, opened the way of bhakti for women and promoted their rising above the task of service and duty to a husband. However, the Brahmans continued to claim a privileged position for themselves, including the exclusive right to preach and educate. They also contributed to the development of regional languages and literature.</p>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-3 mt-4">
+          <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+            <div class="flex items-center gap-2 mb-1"><i class="fa-solid fa-user text-rose-400"></i><h3 class="font-semibold text-white text-sm">Janabai (13th Century, Maharashtra)</h3></div>
+            <p class="text-sm text-white/70">Born around the 13th century in Maharashtra in a low-caste Shudra family. She was sent to work in the upper caste family of <span class="chip chip-blue">Namdev</span>, one of the most revered of the bhakti poet-saints.</p>
+          </div>
+          <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+            <div class="flex items-center gap-2 mb-1"><i class="fa-solid fa-user text-rose-400"></i><h3 class="font-semibold text-white text-sm">Akkamahadevi (12th Century, Karnataka)</h3></div>
+            <p class="text-sm text-white/70">Also known as Akka or Mahadevi, she was a bhakta from the southern region of Karnataka and a devotee of <span class="chip chip-blue">Shiva</span> in the 12th century CE.</p>
+          </div>
+          <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+            <div class="flex items-center gap-2 mb-1"><i class="fa-solid fa-user text-rose-400"></i><h3 class="font-semibold text-white text-sm">Bahinabai (17th Century, Maharashtra)</h3></div>
+            <p class="text-sm text-white/70">A poet-saint from 17th century Maharashtra. Her writings are in the form of <span class="chip chip-purple">abangas</span>, women's songs that accompanied their labours, especially in the fields. Her writings are particularly autobiographical, recounting her childhood, puberty and married life.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="regional-bhakti">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-emerald mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-emerald"><i class="fa-solid fa-location-dot"></i></div>
+        <h2 class="text-2xl font-bold text-white">9. Bhakti Movement in Bengal, Maharashtra & Other Regions</h2>
+      </div>
+
+      <input type="checkbox" id="faq-bengal" class="faq-checkbox">
+      <label for="faq-bengal" class="faq-toggle flex items-center gap-3 bg-white/[0.03] rounded-xl p-4 border border-white/5">
+        <i class="fa-solid fa-map text-emerald-400"></i>
+        <span class="flex-1 text-white font-medium text-sm">Bengal — Chaitanya, Gaudiya Sampradaya & Jaydev</span>
+        <i class="fa-solid fa-chevron-down text-white/30"></i>
+      </label>
+      <div class="faq-content">
+        <div class="bg-white/[0.03] rounded-b-xl px-5 pb-5 border border-t-0 border-white/5">
+          <div class="pt-4 space-y-2 text-sm text-white/70">
+            <p><i class="fa-regular fa-user mr-2 text-emerald-400"></i><span class="chip chip-rose">Chaitanya (1484-1533)</span> was a famous saint and reformer of Bengal who promoted the Krishna cult. He renounced the world and turned into an ascetic. He walked all over the country preaching his thoughts. He supported the idea of the universal brotherhood of man and criticised all distinctions based on caste and religion. He believed that through devotion and love, song and dance, a devotee could experience the presence of God. He accepted disciples from various classes and castes, and his teachings are extensively followed in Bengal even today.</p>
+            <p><i class="fa-regular fa-book mr-2 text-emerald-400"></i><span class="chip chip-purple">Gaudiya Sampradaya</span> (Gaudiya Vaishnavism or Chaitanya Vaishnavism / Hare Krishnas) is a Vaishnava religious movement founded by Sri Chaitanya in the 16th century. With this movement, he revived the culture of Krishna bhakti. Here, the word "Gaudiya" refers to the Gauda region (present-day West Bengal & Bangladesh), and Vaishnavism refers to "the worship of Vishnu". The philosophical basis of the movement is that of the Bhagavad Gita and Bhagavata Purana, besides the other Puranic scriptures and Upanishads.</p>
+            <p><i class="fa-regular fa-user mr-2 text-emerald-400"></i><span class="chip chip-blue">Jaydev</span> was another prominent Vaishnavite saint from Bengal who wrote <span class="chip chip-yellow">Gita Govind</span>. The Gita Govinda describes the relationship between Krishna and the gopis of Vrindavan, and in particular, one gopi named Radha. It is stated that Radha is greater than Krishna. The Gita Govinda is arranged into twelve chapters which are sub-divided into twenty-four divisions known as <span class="chip chip-cyan">Prabandhas</span>. The prabandhas include couplets grouped into eighths, named <span class="chip chip-purple">Ashtapadis</span>. The text also explains the eight moods of the Heroine, the <span class="chip chip-rose">Ashta Nayika</span>, which has been an insight for many compositions and choreographic works in Indian classical dances.</p>
+          </div>
+        </div>
+      </div>
+
+      <input type="checkbox" id="faq-maharashtra" class="faq-checkbox">
+      <label for="faq-maharashtra" class="faq-toggle flex items-center gap-3 bg-white/[0.03] rounded-xl p-4 border border-white/5 mt-3">
+        <i class="fa-solid fa-map text-emerald-400"></i>
+        <span class="flex-1 text-white font-medium text-sm">Maharashtra — Jnaneswar, Namadeva, Ekanatha, Tukaram</span>
+        <i class="fa-solid fa-chevron-down text-white/30"></i>
+      </label>
+      <div class="faq-content">
+        <div class="bg-white/[0.03] rounded-b-xl px-5 pb-5 border border-t-0 border-white/5">
+          <div class="pt-4 space-y-2 text-sm text-white/70">
+            <p><i class="fa-regular fa-user mr-2 text-emerald-400"></i><span class="chip chip-rose">Jnaneswar or Gyaneshwar (1275-1296 AD)</span> was the pioneer bhakti saint of Maharashtra. He taught that the only way to attain God was bhakti, and in bhakti, there was no place for caste distinctions. <span class="chip chip-yellow">Jnaneswari</span> was an extensive commentary on the Bhagavad Gita. This was one of the most primitive works of Marathi literature and served as the foundation of bhakti ideology in Maharashtra. <span class="chip chip-purple">Abhangs</span> are hymns composed by him.</p>
+            <p><i class="fa-regular fa-user mr-2 text-emerald-400"></i><span class="chip chip-blue">Namadeva</span> was a tailor who, it is said, had taken to robbery before he became a saint. His poetry which was composed in Marathi breathes a spirit of intense love and devotion to God. He preached the gospel of love. He has travelled far and wide and engaged in discussions with the Sufi saints at Delhi. He opposed idol worship and priestly domination and also started the <span class="chip chip-purple">Abhang cult</span> in Maharashtra.</p>
+            <p><i class="fa-regular fa-user mr-2 text-emerald-400"></i><span class="chip chip-green">Ekanatha</span> was a devotee of Lord Krishna and a prominent figure of the <span class="chip chip-orange">Warkari tradition</span>. Warkari (one who performs the Wari) is a sampradaya or a religious movement within the bhakti spiritual tradition. Ekanatha composed many lyrics, and his bhajans and kirtans are famous even today.</p>
+            <p><i class="fa-regular fa-user mr-2 text-emerald-400"></i><span class="chip chip-rose">Tukaram</span> (contemporary of Shivaji) was another important Bhakti saint of Maharashtra. He was responsible for establishing a background for Maratha nationalism. He was a 17th-century Hindu poet and saint of the Bhakti movement in Maharashtra. He was part of the egalitarian, personalised Varkari devotional tradition. He is well known for his devotional poetry known as <span class="chip chip-purple">Abhanga</span> and community-oriented worship with spiritual songs known as kirtans. His poetry was devoted to <span class="chip chip-cyan">Vitthala or Vithoba</span>.</p>
+          </div>
+        </div>
+      </div>
+
+      <input type="checkbox" id="faq-other-regions" class="faq-checkbox">
+      <label for="faq-other-regions" class="faq-toggle flex items-center gap-3 bg-white/[0.03] rounded-xl p-4 border border-white/5 mt-3">
+        <i class="fa-solid fa-map text-emerald-400"></i>
+        <span class="flex-1 text-white font-medium text-sm">Kashmir, Gujarat & Assam</span>
+        <i class="fa-solid fa-chevron-down text-white/30"></i>
+      </label>
+      <div class="faq-content">
+        <div class="bg-white/[0.03] rounded-b-xl px-5 pb-5 border border-t-0 border-white/5">
+          <div class="pt-4 space-y-2 text-sm text-white/70">
+            <p><i class="fa-regular fa-location-dot mr-2 text-emerald-400"></i><span class="chip chip-cyan">Kashmir:</span> Saiva bhakti flourished in the 14th century. <span class="chip chip-rose">Lal Ded</span> (woman) was the most prominent one.</p>
+            <p><i class="fa-regular fa-location-dot mr-2 text-emerald-400"></i><span class="chip chip-cyan">Gujarat:</span> <span class="chip chip-purple">Vallabha sect</span> of Vallabhacharya and <span class="chip chip-green">Narasimha Mehta (1414-1481, or 1500-1580)</span> became popular among merchants and landowners.</p>
+            <p><i class="fa-regular fa-location-dot mr-2 text-emerald-400"></i><span class="chip chip-cyan">Assam:</span> <span class="chip chip-rose">Shankaradeva (1449-1568)</span>. He preached supreme devotion to Vishnu or his incarnation, Krishna. He had to face persecution of orthodox Brahman priests. Monotheistic concepts influenced his concept of bhakti which came to be known as the <span class="chip chip-purple">eka-sarana-dharma</span> ('religion of seeking refuge in one'). He denounced the caste system and used a common language. He brought significant innovations in devotional practice. His sect is called <span class="chip chip-yellow">mahapurashiya dharma</span>.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="sikhism">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-cyan mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-cyan"><i class="fa-solid fa-khanda"></i></div>
+        <h2 class="text-2xl font-bold text-white">10. Evolution of Sikhism — Ten Gurus</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-star mr-2 text-cyan-400"></i> The medieval period contains the origins of the Sikh Movement. Saint preacher Guru Nanak founded the Sikh Religion, which started as a minor religion but eventually developed into a major religion over the centuries. There were ten recognised living Gurus in the Nanak line.</p>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-3 mt-4">
+          <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+            <div class="flex items-center gap-2 mb-1"><i class="fa-solid fa-user text-cyan-400"></i><h3 class="font-semibold text-white text-sm">Guru Nanak (1469-1539)</h3></div>
+            <p class="text-sm text-white/70">Born in Talwandi. Founder of Sikhism. Preached universal brotherhood, equality, denounced caste. Three duties: Nam Japna, Kirt Karna, Vand Chhakna. Five evils: Ego, Anger, Greed, Attachment, Lust.</p>
+          </div>
+          <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+            <div class="flex items-center gap-2 mb-1"><i class="fa-solid fa-user text-cyan-400"></i><h3 class="font-semibold text-white text-sm">Guru Angad (1539-1552)</h3></div>
+            <p class="text-sm text-white/70">Real name: <span class="chip chip-rose">Bhai Lehna</span>. Standardised and popularised the <span class="chip chip-purple">Gurumukhi script</span> of the Punjabi language. Popularised and expanded the institution of <span class="chip chip-green">Guru ka Langar</span>. Began the tradition of <span class="chip chip-orange">Mall Akhara</span> for physical as well as spiritual development.</p>
+          </div>
+          <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+            <div class="flex items-center gap-2 mb-1"><i class="fa-solid fa-user text-cyan-400"></i><h3 class="font-semibold text-white text-sm">Guru Amardas (1552-74)</h3></div>
+            <p class="text-sm text-white/70">Reformed the Langar and gave more importance to it. Divided the spiritual empire into <span class="chip chip-purple">22 parts called Manjis</span>, each under a Sikh and Piri system. Strengthened the langar community kitchen system. Preached against sati, advocated widow remarriage, asked women to discard purdah. Asked for removal of toll tax for non-Muslims while crossing Yamuna and Ganges rivers to Akbar.</p>
+          </div>
+          <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+            <div class="flex items-center gap-2 mb-1"><i class="fa-solid fa-user text-cyan-400"></i><h3 class="font-semibold text-white text-sm">Guru Ramdas (1574-81)</h3></div>
+            <p class="text-sm text-white/70">Composed the four <span class="chip chip-purple">Lawans (stanzas)</span> of the <span class="chip chip-orange">Anand Karaj</span> — a distinct marriage code for Sikhs separate from orthodox Hindu Vedic system. Had cordial relations with Akbar. Akbar granted him a plot of land where later the <span class="chip chip-yellow">Harmandir Sahib</span> was constructed. <span class="chip chip-cyan">Hazi Mian Mir</span> (a Muslim) laid down the first brick of Harmandir Sahib. Laid the foundation stone of Chak Ramdas (Ramdas Pur), now called <span class="chip chip-rose">Amritsar</span>. Strongly decried superstitions, caste systems, and pilgrimages.</p>
+          </div>
+          <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+            <div class="flex items-center gap-2 mb-1"><i class="fa-solid fa-user text-cyan-400"></i><h3 class="font-semibold text-white text-sm">Guru Arjun Dev (1581-1606)</h3></div>
+            <p class="text-sm text-white/70"><span class="chip chip-yellow">Adi Granth</span> (Guru Granth Sahib) was compiled by him and installed at Sri Harmandir Sahib. Completed the construction of Amritsar, Kartarpur and Taran. Later executed by <span class="chip chip-rose">Jahangir</span> for helping his rebellious son Khusrau. Hailed as the first martyr of the Sikh religion and as <span class="chip chip-purple">Shaheedan-de-Sartaj</span> (the crown of martyrs).</p>
+          </div>
+          <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+            <div class="flex items-center gap-2 mb-1"><i class="fa-solid fa-user text-cyan-400"></i><h3 class="font-semibold text-white text-sm">Guru Har Govind (1606-1644)</h3></div>
+            <p class="text-sm text-white/70">Had the longest tenure as a Guru. Transformed Sikhs into a militant community with the establishment of the <span class="chip chip-purple">Akal Takht</span> and the fortification of Amritsar. Waged wars against rulers Jahangir and Shah Jahan and defeated a Mughal army at Sangrama. Title <span class="chip chip-rose">'Sachcha Padshah'</span> was taken by him. Shifted his headquarters to Kartarpur. Introduced the concept of <span class="chip chip-yellow">Miri and Piri</span> (keeping two knives).</p>
+          </div>
+          <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+            <div class="flex items-center gap-2 mb-1"><i class="fa-solid fa-user text-cyan-400"></i><h3 class="font-semibold text-white text-sm">Guru Har Rai (1644-1661)</h3></div>
+            <p class="text-sm text-white/70">Aurangzeb persecuted him for giving <span class="chip chip-rose">Dara Shikoh</span> (brother of Aurangzeb and his rival to the throne) shelter. Aurangzeb had framed charges of anti-Islamic blasphemy against the Guru and the Guru Granth Sahib.</p>
+          </div>
+          <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+            <div class="flex items-center gap-2 mb-1"><i class="fa-solid fa-user text-cyan-400"></i><h3 class="font-semibold text-white text-sm">Guru Har Kishan (1661-1664)</h3></div>
+            <p class="text-sm text-white/70">Under framed charges, he was forcibly summoned to Delhi, which was the imperial capital of Aurangzeb.</p>
+          </div>
+          <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+            <div class="flex items-center gap-2 mb-1"><i class="fa-solid fa-user text-cyan-400"></i><h3 class="font-semibold text-white text-sm">Guru Tegh Bahadur (1665-1675)</h3></div>
+            <p class="text-sm text-white/70">Beheaded before the public in Delhi's <span class="chip chip-rose">Chandni Chowk</span> in 1675 for revolting against Aurangzeb. At the site of his martyrdom stands <span class="chip chip-yellow">Sis Ganj Sahib Gurudwara</span> today. He appointed <span class="chip chip-purple">Banda Bahadur</span> as the military leader of the Sikhs. Credited with spread Sikhism to Bihar and Assam.</p>
+          </div>
+          <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+            <div class="flex items-center gap-2 mb-1"><i class="fa-solid fa-user text-cyan-400"></i><h3 class="font-semibold text-white text-sm">Guru Gobind Singh (1675-1708)</h3></div>
+            <p class="text-sm text-white/70">Passed the Guruship to the <span class="chip chip-yellow">Guru Granth Sahib</span>. Last Sikh Guru in human form. Born in <span class="chip chip-rose">Patna</span>. Organised the Sikhs as a community of warriors and called them <span class="chip chip-purple">Khalsa</span> in <span class="chip chip-blue">1699</span>. Died of complications from stab wounds inflicted by an Afghan sent by Wazir Khan, Mughal governor. Started practices: initiation through baptism by double-edged sword, carrying arms, wearing uncut hair, adopting the epithet <span class="chip chip-green">Singh</span>. Selected five persons called the <span class="chip chip-rose">Panj Piyare</span> (the five beloved), who were requested to administer the <span class="chip chip-purple">pahul (amrit chakhha)</span> to him. Compiled the supplementary granth of <span class="chip chip-cyan">Deswan Padshan Ka Granth</span>.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-indigo mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-indigo"><i class="fa-solid fa-list-check"></i></div>
+        <h2 class="text-2xl font-bold text-white">11. Features of Bhakti Movement</h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+        <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+          <div class="flex items-center gap-2 mb-1"><i class="fa-solid fa-circle-check text-indigo-400"></i><h3 class="font-semibold text-white text-sm">Equality & Anti-Caste</h3></div>
+          <p class="text-sm text-white/70">Believed all could achieve salvation without distinction of caste, creed or religion. Disregarded the caste system and attacked institutionalised religion.</p>
+        </div>
+        <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+          <div class="flex items-center gap-2 mb-1"><i class="fa-solid fa-circle-check text-indigo-400"></i><h3 class="font-semibold text-white text-sm">Devotion (Bhakti) as Core</h3></div>
+          <p class="text-sm text-white/70">Introduced devotion or bhakti as the means to realise God. Emphasised surrender to God. Love between the worshipped and worshipper was central.</p>
+        </div>
+        <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+          <div class="flex items-center gap-2 mb-1"><i class="fa-solid fa-circle-check text-indigo-400"></i><h3 class="font-semibold text-white text-sm">Use of Vernacular Languages</h3></div>
+          <p class="text-sm text-white/70">Saints used local languages — Hindi, Bengali, Assamese, Rajasthani, Marathi, Gujarati, Tamil, Kannada, etc. — making religion accessible to the common people.</p>
+        </div>
+        <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+          <div class="flex items-center gap-2 mb-1"><i class="fa-solid fa-circle-check text-indigo-400"></i><h3 class="font-semibold text-white text-sm">Simplification of Worship</h3></div>
+          <p class="text-sm text-white/70">Opposed complex ritualism and priestly domination. Emphasised simplicity in religion. Kirtans, bhajans, songs and dance became mediums of worship.</p>
+        </div>
+        <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+          <div class="flex items-center gap-2 mb-1"><i class="fa-solid fa-circle-check text-indigo-400"></i><h3 class="font-semibold text-white text-sm">Unity of God</h3></div>
+          <p class="text-sm text-white/70">Many saints believed in one God with many names (Rama, Allah, Hari, Govinda, Rahim). Emphasis on universal love and fraternity.</p>
+        </div>
+        <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+          <div class="flex items-center gap-2 mb-1"><i class="fa-solid fa-circle-check text-indigo-400"></i><h3 class="font-semibold text-white text-sm">Social Reform</h3></div>
+          <p class="text-sm text-white/70">Opposed state and female infanticide. Women were persuaded to join kirtans. Promoted equality, attacked social evils, and challenged Brahmanical superiority.</p>
+        </div>
+        <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+          <div class="flex items-center gap-2 mb-1"><i class="fa-solid fa-circle-check text-indigo-400"></i><h3 class="font-semibold text-white text-sm">Hindu-Muslim Harmony</h3></div>
+          <p class="text-sm text-white/70">Sufi and Bhakti saints played an essential role in bringing Muslims and Hindus to one platform, fostering communal harmony.</p>
+        </div>
+        <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+          <div class="flex items-center gap-2 mb-1"><i class="fa-solid fa-circle-check text-indigo-400"></i><h3 class="font-semibold text-white text-sm">Guru's Prime Position</h3></div>
+          <p class="text-sm text-white/70">The teacher (Guru) was considered the incarnation of God. Importance of personal experience and guidance in spiritual matters.</p>
+        </div>
+      </div>
+      <div class="flex flex-wrap gap-2 mt-4">
+        <span class="chip chip-pink">Bhakti</span>
+        <span class="chip chip-blue">Equality</span>
+        <span class="chip chip-green">Vernacular</span>
+        <span class="chip chip-purple">Simplicity</span>
+        <span class="chip chip-orange">Unity of God</span>
+        <span class="chip chip-cyan">Social Reform</span>
+        <span class="chip chip-rose">Hindu-Muslim Unity</span>
+        <span class="chip chip-indigo">Guru</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider-grad my-8"></div>
+  <div class="text-center text-white/20 text-xs py-6">
+    <i class="fa-regular fa-copyright mr-1"></i> BPSC Medieval Indian History — <a href="med_ch4_part2.html" class="text-white/30 hover:text-white/60 transition">← Chapter 4 Part 2</a> &middot; <a href="med_ch5_part2.html" class="text-white/30 hover:text-white/60 transition">Continue to Chapter 5 Part 2 →</a>
+  </div>
+</div>
+
+<a id="scrollTopBtn" class="scroll-top" href="#" onclick="window.scrollTo({top:0,behavior:'smooth'});return false">
+  <i class="fa-solid fa-arrow-up"></i>
+</a>
+
+<script>
+window.addEventListener('scroll',function(){
+  var h = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+  var p = (window.scrollY / h) * 100;
+  document.getElementById('progress-bar').style.width = p + '%';
+  document.getElementById('scrollTopBtn').classList.toggle('visible', window.scrollY > 400);
+});
+</script>
+</body>
+</html>

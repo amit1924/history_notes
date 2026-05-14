@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maratha — Part 1 | BPSC Medieval History</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+*{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;background:#0a0a0f;background-image:radial-gradient(ellipse at 20% 50%,rgba(72,0,255,0.05) 0%,transparent 50%),radial-gradient(ellipse at 80% 50%,rgba(255,0,128,0.05) 0%,transparent 50%);min-height:100vh}
+.gradient-text{background:linear-gradient(135deg,#f093fb,#f5576c,#4facfe,#00f2fe,#43e97b);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;background-size:300% 300%;animation:gradientShift 4s ease infinite}
+@keyframes gradientShift{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+.glow-card{background:linear-gradient(145deg,rgba(255,255,255,0.05),rgba(255,255,255,0.02));backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,0.06);transition:all .4s cubic-bezier(.175,.885,.32,1.275)}
+.glow-card:hover{transform:translateY(-4px);border-color:rgba(255,255,255,0.15);box-shadow:0 20px 60px -12px rgba(0,0,0,0.5)}
+.accent-pink{border-left:3px solid #f5576c}.accent-blue{border-left:3px solid #4facfe}.accent-green{border-left:3px solid #43e97b}.accent-purple{border-left:3px solid #a855f7}.accent-orange{border-left:3px solid #fb923c}.accent-cyan{border-left:3px solid #22d3ee}.accent-yellow{border-left:3px solid #fbbf24}.accent-rose{border-left:3px solid #f43f5e}.accent-indigo{border-left:3px solid #6366f1}.accent-emerald{border-left:3px solid #34d399}
+.bud-icon{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:10px;font-size:16px}
+.bud-icon-pink{background:rgba(245,87,108,0.15);color:#f5576c}.bud-icon-blue{background:rgba(79,172,254,0.15);color:#4facfe}.bud-icon-green{background:rgba(67,233,123,0.15);color:#43e97b}.bud-icon-purple{background:rgba(168,85,247,0.15);color:#a855f7}.bud-icon-orange{background:rgba(251,146,60,0.15);color:#fb923c}.bud-icon-cyan{background:rgba(34,211,238,0.15);color:#22d3ee}.bud-icon-yellow{background:rgba(251,191,36,0.15);color:#fbbf24}.bud-icon-rose{background:rgba(244,63,94,0.15);color:#f43f5e}.bud-icon-indigo{background:rgba(99,102,241,0.15);color:#6366f1}.bud-icon-emerald{background:rgba(52,211,153,0.15);color:#34d399}
+.faq-checkbox{display:none}
+.faq-content{max-height:0;overflow:hidden;transition:max-height .5s ease,opacity .4s ease;opacity:0}
+.faq-checkbox:checked~.faq-content{max-height:5000px;opacity:1}
+.faq-checkbox:checked~.faq-toggle .fa-chevron-down{transform:rotate(180deg)}
+.faq-toggle{cursor:pointer;user-select:none}
+.faq-toggle .fa-chevron-down{transition:transform .4s ease}
+.chip{display:inline-block;padding:.2rem .7rem;border-radius:999px;font-size:.7rem;font-weight:600;letter-spacing:.02em}
+.chip-pink{background:rgba(245,87,108,0.15);color:#f5576c;border:1px solid rgba(245,87,108,0.25)}
+.chip-blue{background:rgba(79,172,254,0.15);color:#4facfe;border:1px solid rgba(79,172,254,0.25)}
+.chip-green{background:rgba(67,233,123,0.15);color:#43e97b;border:1px solid rgba(67,233,123,0.25)}
+.chip-purple{background:rgba(168,85,247,0.15);color:#a855f7;border:1px solid rgba(168,85,247,0.25)}
+.chip-orange{background:rgba(251,146,60,0.15);color:#fb923c;border:1px solid rgba(251,146,60,0.25)}
+.chip-cyan{background:rgba(34,211,238,0.15);color:#22d3ee;border:1px solid rgba(34,211,238,0.25)}
+.chip-yellow{background:rgba(251,191,36,0.15);color:#fbbf24;border:1px solid rgba(251,191,36,0.25)}
+.chip-rose{background:rgba(244,63,94,0.15);color:#f43f5e;border:1px solid rgba(244,63,94,0.25)}
+.chip-emerald{background:rgba(52,211,153,0.15);color:#34d399;border:1px solid rgba(52,211,153,0.25)}
+.chip-indigo{background:rgba(99,102,241,0.15);color:#6366f1;border:1px solid rgba(99,102,241,0.25)}
+.divider-grad{height:2px;background:linear-gradient(90deg,transparent,rgba(255,255,255,0.1),transparent)}
+.prog-bar{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,#f5576c,#4facfe,#43e97b,#a855f7,#fbbf24);background-size:200% 100%;animation:shimmer 2s linear infinite;z-index:9999;transition:width .3s ease}
+@keyframes shimmer{0%{background-position:0% 0%}100%{background-position:200% 0%}}
+.toc-link{color:rgba(255,255,255,0.6);transition:all .3s ease;font-size:.85rem;padding:.3rem .75rem;border-radius:6px;display:block}
+.toc-link:hover{color:#fff;background:rgba(255,255,255,0.05);text-decoration:none}
+.scroll-top{position:fixed;bottom:2rem;right:2rem;width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,#f5576c,#4facfe);color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.2rem;box-shadow:0 8px 32px rgba(245,87,108,0.3);transition:all .4s ease;opacity:0;transform:translateY(20px);pointer-events:none;z-index:9999}
+.scroll-top.visible{opacity:1;transform:translateY(0);pointer-events:auto}
+.scroll-top:hover{transform:translateY(-4px);box-shadow:0 12px 40px rgba(245,87,108,0.5)}
+</style>
+</head>
+<body>
+
+<div id="progress-bar" class="prog-bar" style="width:0%"></div>
+
+<div class="max-w-5xl mx-auto px-4 py-8">
+  <div class="text-center mb-12">
+    <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10 text-xs text-white/50 mb-4">
+      <i class="fa-regular fa-bookmark text-orange-400"></i> Medieval Indian History — Chapter 7
+    </div>
+    <h1 class="text-4xl md:text-5xl font-black gradient-text leading-tight mb-3">
+      <i class="fa-solid fa-crossed-swords mr-3" style="-webkit-text-fill-color:initial;background:linear-gradient(135deg,#f093fb,#f5576c);-webkit-background-clip:text;background-clip:text"></i>
+      Maratha — Part 1
+    </h1>
+    <p class="text-white/40 text-sm md:text-base max-w-xl mx-auto">
+      <i class="fa-regular fa-circle-info mr-1"></i> Shivaji &middot; Sambhaji &middot; Rajaram &middot; Administration &middot; Part 1
+    </p>
+  </div>
+
+  <div class="divider-grad my-8"></div>
+
+  <details class="bg-white/[0.03] rounded-2xl border border-white/10 mb-4 overflow-hidden group">
+    <summary class="flex items-center gap-3 p-5 cursor-pointer hover:bg-white/[0.02] transition-colors list-none marker:hidden">
+      <div class="bud-icon bud-icon-orange"><i class="fa-solid fa-list"></i></div>
+      <div class="flex-1"><span class="text-white font-semibold text-lg">Contents</span></div>
+      <i class="fa-solid fa-chevron-down text-white/30 group-open:rotate-180 transition-transform duration-300"></i>
+    </summary>
+    <div class="px-5 pb-5 grid grid-cols-1 md:grid-cols-2 gap-1">
+      <a href="#rise-marathas" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-pink-400"></i>Rise of Marathas</a>
+      <a href="#regional-politics" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-blue-400"></i>Rise of Regional Politics and States</a>
+      <a href="#shivaji-early-life" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-green-400"></i>Shivaji: Early Life</a>
+      <a href="#shivaji-battles" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-purple-400"></i>Shivaji: Battles</a>
+      <a href="#important-dates" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-orange-400"></i>Important Dates of Shivaji's Life</a>
+      <a href="#shivaji-coronation" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-orange-400"></i>Shivaji: Coronation</a>
+      <a href="#shivaji-admin" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-cyan-400"></i>Shivaji: Administration</a>
+      <a href="#shivaji-military" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-indigo-400"></i>Shivaji: Military &amp; Navy</a>
+      <a href="#battle-details" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-purple-400"></i>Battles &amp; Campaigns</a>
+      <a href="#sambhaji" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-rose-400"></i>Sambhaji (1680-1689)</a>
+      <a href="#rajaram" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-rose-400"></i>Rajaram (1689-1700) &amp; Shivaji II</a>
+      <a href="#maratha-kings" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-yellow-400"></i>Maratha Kings</a>
+      <a href="#shahuji" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-rose-400"></i>Shahuji (1707-1749)</a>
+      <a href="#kolhapur" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-rose-400"></i>Royal House of Kolhapur</a>
+    </div>
+  </details>
+
+  <section id="rise-marathas">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-pink mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-pink"><i class="fa-solid fa-mountain"></i></div>
+        <h2 class="text-2xl font-bold text-white">Rise of Marathas</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-star mr-2 text-pink-400"></i> The Marathas were the single most important power that emerged in the fading shadow of the Mughal dynasty.</p>
+        <p><i class="fa-solid fa-tree mr-2 text-green-400"></i> Many factors contributed to the rise of the Marathas in the 16th and 17th centuries. The physical environment of the Maratha country, such as mountainous regions and dense forests, probably resulted in shaping certain peculiar qualities among the Marathas.</p>
+        <p><i class="fa-solid fa-burst mr-2 text-orange-400"></i> This difficult terrain resulted in Maratha Soldiers being experts in <span class="chip chip-rose">guerilla tactics</span>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="regional-politics">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-blue mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-blue"><i class="fa-solid fa-landmark"></i></div>
+        <h2 class="text-2xl font-bold text-white">Rise of Regional Politics and States</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-solid fa-chess-board mr-2 text-blue-400"></i> The Marathas held key positions in the administrative and military systems of the Deccan Sultanates of <span class="chip chip-purple">Bijapur</span> and <span class="chip chip-purple">Ahmadnagar</span>, which offered them firsthand experience of administration, further facilitating the emergence and organisation of the Maratha state.</p>
+
+        <p><i class="fa-solid fa-pray mr-2 text-orange-400"></i> The spread of the <span class="chip chip-green">Bhakti movement</span> in Maharashtra under the influence of spiritual leaders like <span class="chip chip-cyan">Tukaram</span>, <span class="chip chip-cyan">Ramdas</span>, <span class="chip chip-cyan">Vaman Pandit</span>, and <span class="chip chip-cyan">Eknath</span> fostered social unity among them, and the much-required political unity was conferred by <span class="chip chip-rose">Shahji Bhonsle</span> and his son <span class="chip chip-rose">Shivaji</span>.</p>
+
+        <p><i class="fa-solid fa-up-long mr-2 text-green-400"></i> Seizing upon the opportunity to disintegrate the Mughal empire, the Marathas began their northward expansion. They overran <span class="chip chip-blue">Malwa</span>, <span class="chip chip-blue">Gujarat</span>, and <span class="chip chip-blue">Bundelkhand</span>, and in due course of time, posed a formidable challenge to the authority of the Mughals.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="shivaji-early-life">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-green mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-green"><i class="fa-solid fa-child"></i></div>
+        <h2 class="text-2xl font-bold text-white">Shivaji Maharaj — Early Life (1630-1647)</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-star mr-2 text-green-400"></i> Shivaji Maharaj is one of the great national heroes of our nation who created an independent and sovereign state in Maharashtra based on justice, the welfare of the people and tolerance of all faiths. A new path to contemporary politics of India was provided by the aims and objectives of the Maratha Swaraj under Chhatrapati Shivaji. In due course of time, his movement turned into an all-India struggle, a struggle to change India's political map.</p>
+
+        <p><i class="fa-regular fa-calendar mr-2 text-green-400"></i> He was born on <span class="chip chip-rose">19 February 1630</span> at the <span class="chip chip-purple">Shivneri fort</span> near Junnar in Pune district.</p>
+
+        <p><i class="fa-solid fa-person-dress mr-2 text-pink-400"></i> His mother, <span class="chip chip-rose">Jijabai</span>, was the daughter of <span class="chip chip-blue">Lakhuji Jadhavrao</span> of Sindkhed, and his father <span class="chip chip-rose">Shahajiraje Bhosale</span> was a prominent Sardar in the Deccan.</p>
+
+        <p><i class="fa-regular fa-clock mr-2 text-orange-400"></i> At the time of his birth, most of the territories of Maharashtra were under the control of the <span class="chip chip-purple">Nizamshah of Ahmednagar</span> and the <span class="chip chip-purple">Adilshah of Bijapur</span>.</p>
+
+        <p><i class="fa-solid fa-user-tie mr-2 text-cyan-400"></i> In <span class="chip chip-blue">1647</span>, his guardian <span class="chip chip-rose">Dadaji Khondev</span> died. Between <span class="chip chip-blue">1643-47</span>, he captured the forts of <span class="chip chip-purple">Kondana</span>, <span class="chip chip-purple">Torana</span> and <span class="chip chip-purple">Raigarh</span>.</p>
+
+        <p><i class="fa-solid fa-trophy mr-2 text-yellow-400"></i> In <span class="chip chip-blue">1656</span>, Shivaji conquered <span class="chip chip-purple">Javli</span> from <span class="chip chip-rose">Chandra Rao More</span>.</p>
+
+        <p><i class="fa-solid fa-crossed-swords mr-2 text-red-400"></i> In <span class="chip chip-blue">1657</span>, he had conflict with the Mughals because of raids into Ahmednagar.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="shivaji-battles">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-purple mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-purple"><i class="fa-solid fa-crossed-swords"></i></div>
+        <h2 class="text-2xl font-bold text-white">Shivaji: Battles &amp; Campaigns</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+
+        <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5 my-3">
+          <h3 class="text-white font-semibold text-sm mb-2"><i class="fa-solid fa-skull mr-2 text-red-400"></i>Afzal Khan Episode (1659)</h3>
+          <p class="text-sm text-white/70">When the sultan of Bijapur in <span class="chip chip-blue">1659</span> sent an army of <span class="chip chip-rose">20,000</span> under <span class="chip chip-purple">Afzal Khan</span> to defeat him, Shivaji, pretending to be intimidated, enticed the force deep into difficult mountain terrain and then killed Afzal Khan at a meeting to which he had lured him by submissive appeals. Meanwhile, handpicked troops that had been previously positioned swooped down on the unwary Bijapur army and routed it. Overnight, Shivaji had become a formidable warlord, possessing the horses, the guns, and the ammunition of the Bijapur army.</p>
+        </div>
+
+        <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5 my-3">
+          <h3 class="text-white font-semibold text-sm mb-2"><i class="fa-solid fa-user-shield mr-2 text-blue-400"></i>Shaista Khan (1663)</h3>
+          <p class="text-sm text-white/70">Alarmed by Shivaji's rising strength, the Mughal emperor <span class="chip chip-rose">Aurangzeb</span> ordered his viceroy of the south <span class="chip chip-purple">Shaista Khan</span> to march against him. Shivaji countered by carrying out a daring midnight raid right within the viceroy's encampment, in which the viceroy lost the fingers of one hand and his son was killed. Discomfited by this reverse, the viceroy withdrew his force.</p>
+        </div>
+
+        <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5 my-3">
+          <h3 class="text-white font-semibold text-sm mb-2"><i class="fa-solid fa-sack-dollar mr-2 text-yellow-400"></i>Surat Raid (1664)</h3>
+          <p class="text-sm text-white/70">Shivaji, as though to provoke the Mughals further, attacked the rich coastal town of <span class="chip chip-purple">Surat</span> and took immense booty.</p>
+        </div>
+
+        <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5 my-3">
+          <h3 class="text-white font-semibold text-sm mb-2"><i class="fa-solid fa-file-contract mr-2 text-orange-400"></i>Treaty of Purandar (1665)</h3>
+          <p class="text-sm text-white/70">Aurangzeb could hardly ignore so flaunting a challenge and sent out his most prominent general, <span class="chip chip-rose">Mirza Raja Jai Singh</span>, at the head of an army said to number some <span class="chip chip-blue">12,0000 men</span>. The pressure exerted by this vast force, combined with the drive and tenacity of Jai Singh, soon compelled Shivaji to sue for peace and to undertake that he and his son would attend Aurangzeb's court at Agra to be formally accepted as Mughal vassals. According to this peace treaty, known as the <span class="chip chip-green">Treaty of Purandhar</span>, Shivaji was asked to surrender <span class="chip chip-rose">23 forts out of 35</span> and pay the land revenue of the remaining <span class="chip chip-rose">12 forts</span>. Furthermore, he was to pay <span class="chip chip-cyan">1 lac huns annually</span>. In return, his son <span class="chip chip-purple">Shambhaji</span> was to get a mansab of <span class="chip chip-blue">5000</span>. In Agra, hundreds of miles from their homeland, Shivaji and his son were placed under house arrest, where they lived under the threat of execution.</p>
+        </div>
+
+        <input type="checkbox" id="faq-agra" class="faq-checkbox">
+        <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5 my-3">
+          <label for="faq-agra" class="faq-toggle flex items-center justify-between cursor-pointer">
+            <h3 class="text-white font-semibold text-sm"><i class="fa-solid fa-basket-shopping mr-2 text-green-400"></i>Escape from Agra (1666)</h3>
+            <i class="fa-solid fa-chevron-down text-white/30 transition-transform duration-300"></i>
+          </label>
+          <div class="faq-content mt-3 text-sm text-white/70">
+            <p>Undaunted, Shivaji feigned illness and, as a form of penance, began to send out enormous baskets filled with sweets to be distributed among the poor. On <span class="chip chip-rose">August 17, 1666</span>, he and his son had themselves carried past their guards in these baskets. His escape, possibly the most thrilling episode in a life filled with high drama, was to change the course of Indian history. His followers welcomed him back as their leader, and within two years he not only had won back all the lost territory but had expanded his domain. He collected tribute from Mughal regions and plundered their rich cities; he reorganized the army and instituted reforms for the welfare of his subjects. Taking a lesson from the Portuguese and English traders who had already gained toeholds in India, he began the building of a naval force; he was the <span class="chip chip-purple">first Indian ruler of his time</span> to use his sea power for trade as well as for defence.</p>
+          </div>
+        </div>
+
+        <input type="checkbox" id="faq-aurangzeb" class="faq-checkbox">
+        <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5 my-3">
+          <label for="faq-aurangzeb" class="faq-toggle flex items-center justify-between cursor-pointer">
+            <h3 class="text-white font-semibold text-sm"><i class="fa-solid fa-fire mr-2 text-red-400"></i>Aurangzeb's Persecution of Hindus</h3>
+            <i class="fa-solid fa-chevron-down text-white/30 transition-transform duration-300"></i>
+          </label>
+          <div class="faq-content mt-3 text-sm text-white/70">
+            <p>Almost as though prodded by Shivaji's meteoric rise, Aurangzeb intensified his persecution of Hindus; he imposed a <span class="chip chip-rose">poll tax</span> on them, connived at forcible conversions, and demolished temples, erecting mosques in their places.</p>
+          </div>
+        </div>
+
+        <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5 my-3">
+          <h3 class="text-white font-semibold text-sm mb-2"><i class="fa-solid fa-handshake mr-2 text-green-400"></i>Religious Tolerance &amp; Southern Campaign</h3>
+          <p class="text-sm text-white/70">Though both Christians and Muslims often imposed their creeds on the populace by force, he respected the beliefs and protected the places of worship of both communities. Many Muslims were in his service. After his coronation, his most noteworthy campaign was in the south, during which he forged an alliance with the Sultans and thereby blocked the grand design of the Mughals to spread their rule over the entire subcontinent.</p>
+        </div>
+
+        <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5 my-3">
+          <h3 class="text-white font-semibold text-sm mb-2"><i class="fa-solid fa-family mr-2 text-pink-400"></i>Shivaji's Family &amp; Final Years</h3>
+          <p class="text-sm text-white/70">Shivaji had several wives and two sons. His last years were shadowed by the apostasy of his elder son, who, at one stage, defected to the Mughals and was brought back only with the utmost difficulty. The strain of guarding his kingdom from its enemies in the face of bitter domestic strife and discord among his ministers hastened his end.</p>
+        </div>
+
+        <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5 my-3">
+          <h3 class="text-white font-semibold text-sm mb-2"><i class="fa-solid fa-scroll mr-2 text-yellow-400"></i>Legacy</h3>
+          <p class="text-sm text-white/70">Shivaji breathed new life into a moribund race that for centuries had resigned itself to abject serfdom and led them against Aurangzeb, a powerful Mughal ruler. Above all, in a place and age stained by religious savagery, he was one of few rulers who practised true religious tolerance.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="important-dates">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-orange mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-orange"><i class="fa-solid fa-timeline"></i></div>
+        <h2 class="text-2xl font-bold text-white">Important Dates of Shivaji's Life</h2>
+      </div>
+      <div class="overflow-x-auto">
+        <table class="w-full text-sm text-white/80">
+          <thead>
+            <tr class="border-b border-white/10">
+              <th class="text-left py-2 px-3 text-white/50 font-medium">Year</th>
+              <th class="text-left py-2 px-3 text-white/50 font-medium">Event</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="border-b border-white/5">
+              <td class="py-2 px-3"><span class="chip chip-rose">1630</span></td>
+              <td class="py-2 px-3 text-white/70">Shivaji was born in the hill fort of Shivner</td>
+            </tr>
+            <tr class="border-b border-white/5">
+              <td class="py-2 px-3"><span class="chip chip-purple">1643-47</span></td>
+              <td class="py-2 px-3 text-white/70">Capture of forts of Kondana, Torana and Raigarh</td>
+            </tr>
+            <tr class="border-b border-white/5">
+              <td class="py-2 px-3"><span class="chip chip-blue">1647</span></td>
+              <td class="py-2 px-3 text-white/70">Shivaji's Guardian Dadaji Khondev died</td>
+            </tr>
+            <tr class="border-b border-white/5">
+              <td class="py-2 px-3"><span class="chip chip-green">1656</span></td>
+              <td class="py-2 px-3 text-white/70">Shivaji conquered Javli from Chandra Rao More</td>
+            </tr>
+            <tr class="border-b border-white/5">
+              <td class="py-2 px-3"><span class="chip chip-orange">1657</span></td>
+              <td class="py-2 px-3 text-white/70">Conflict with Mughals because of raids into Ahmednagar</td>
+            </tr>
+            <tr class="border-b border-white/5">
+              <td class="py-2 px-3"><span class="chip chip-rose">1659</span></td>
+              <td class="py-2 px-3 text-white/70">Afzal Khan of Bijapur was killed by Shivaji</td>
+            </tr>
+            <tr class="border-b border-white/5">
+              <td class="py-2 px-3"><span class="chip chip-purple">1660</span></td>
+              <td class="py-2 px-3 text-white/70">Mughal Governor Shaista Khan occupied Pune</td>
+            </tr>
+            <tr class="border-b border-white/5">
+              <td class="py-2 px-3"><span class="chip chip-cyan">1663</span></td>
+              <td class="py-2 px-3 text-white/70">Shivaji attacked Shaista Khan's harem and wounded him</td>
+            </tr>
+            <tr class="border-b border-white/5">
+              <td class="py-2 px-3"><span class="chip chip-yellow">1664</span></td>
+              <td class="py-2 px-3 text-white/70">Shivaji raided and looted Surat</td>
+            </tr>
+            <tr class="border-b border-white/5">
+              <td class="py-2 px-3"><span class="chip chip-indigo">1665</span></td>
+              <td class="py-2 px-3 text-white/70">Jai Singh besieged Purandar fort and forced Shivaji to sign the treaty of Purandar</td>
+            </tr>
+            <tr class="border-b border-white/5">
+              <td class="py-2 px-3"><span class="chip chip-rose">1666</span></td>
+              <td class="py-2 px-3 text-white/70">Shivaji escaped from Agra</td>
+            </tr>
+            <tr class="border-b border-white/5">
+              <td class="py-2 px-3"><span class="chip chip-green">1670</span></td>
+              <td class="py-2 px-3 text-white/70">Shivaji attacked Surat for the second time</td>
+            </tr>
+            <tr class="border-b border-white/5">
+              <td class="py-2 px-3"><span class="chip chip-orange">1674</span></td>
+              <td class="py-2 px-3 text-white/70">Shivaji crowned himself at Raighad (Maharaja Chhatrapati)</td>
+            </tr>
+            <tr class="border-b border-white/5">
+              <td class="py-2 px-3"><span class="chip chip-purple">1676</span></td>
+              <td class="py-2 px-3 text-white/70">Last campaign against Jijapuri Karnataka, Jinji and Vellore</td>
+            </tr>
+            <tr class="border-b border-white/5">
+              <td class="py-2 px-3"><span class="chip chip-rose">1680</span></td>
+              <td class="py-2 px-3 text-white/70">Shivaji died</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="shivaji-coronation">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-orange mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-orange"><i class="fa-solid fa-crown"></i></div>
+        <h2 class="text-2xl font-bold text-white">Shivaji: Coronation (1674)</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-calendar mr-2 text-orange-400"></i> In the summer of <span class="chip chip-rose">1674</span>, Shivaji had himself enthroned with great fanfare as an independent sovereign. The suppressed Hindu majority rallied to him as their leader. He ruled his domain for six years, through a cabinet of eight ministers.</p>
+
+        <p><i class="fa-solid fa-temple mr-2 text-orange-400"></i> A devout Hindu who prided himself as the protector of his religion, he broke tradition by commanding that two of his relatives, who had been forcibly converted to Islam, should be taken back into the Hindu fold.</p>
+
+        <p><i class="fa-solid fa-heart mr-2 text-pink-400"></i> Yet even though both Christians and Muslims often imposed their creeds on the populace by force, he respected the beliefs and protected the places of worship of both communities. Many Muslims were in his service.</p>
+
+        <p><i class="fa-regular fa-clock mr-2 text-gray-400"></i> The man that British politician and author <span class="chip chip-cyan">Thomas Babington Macaulay</span> called <span class="chip chip-rose">"the Great Shivaji"</span> died after an illness in <span class="chip chip-blue">April 1680</span>, in the mountain stronghold of <span class="chip chip-purple">Rajgarh</span>, which he had made his capital.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="shivaji-admin">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-cyan mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-cyan"><i class="fa-solid fa-building-columns"></i></div>
+        <h2 class="text-2xl font-bold text-white">Shivaji's Administration</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-star mr-2 text-cyan-400"></i> He was a great administrator who laid the foundations of a sound system of Central, Provincial and Local administration.</p>
+
+        <input type="checkbox" id="faq-central-admin" class="faq-checkbox">
+        <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5 my-3">
+          <label for="faq-central-admin" class="faq-toggle flex items-center justify-between cursor-pointer">
+            <h3 class="text-white font-semibold text-sm"><i class="fa-solid fa-landmark mr-2 text-cyan-400"></i>Central Administration — Ashta Pradhan</h3>
+            <i class="fa-solid fa-chevron-down text-white/30 transition-transform duration-300"></i>
+          </label>
+          <div class="faq-content mt-3 text-sm text-white/70">
+            <p>The king, the pivot of the government, was assisted by a council of ministers called the <span class="chip chip-rose">Ashtapradhan</span>. Each one was directly responsible to Shivaji and headed a department. These offices were neither hereditary nor permanent under Shivaji and were also frequently transferred.</p>
+            <div class="mt-3 grid grid-cols-1 md:grid-cols-2 gap-2">
+              <div class="bg-white/[0.03] rounded-xl p-3 border border-white/5">
+                <span class="chip chip-rose">Peshwa – Pant Pradhan</span>
+                <p class="text-xs text-white/60 mt-1">Finance and General Administration (Prime Minister)</p>
+              </div>
+              <div class="bg-white/[0.03] rounded-xl p-3 border border-white/5">
+                <span class="chip chip-blue">Sar-i-Naubat / Senapati</span>
+                <p class="text-xs text-white/60 mt-1">Military commander</p>
+              </div>
+              <div class="bg-white/[0.03] rounded-xl p-3 border border-white/5">
+                <span class="chip chip-green">Amatya / Majumdar</span>
+                <p class="text-xs text-white/60 mt-1">Accountant General</p>
+              </div>
+              <div class="bg-white/[0.03] rounded-xl p-3 border border-white/5">
+                <span class="chip chip-purple">Waqenavis</span>
+                <p class="text-xs text-white/60 mt-1">Intelligence, police, posts, historical archives, household affairs</p>
+              </div>
+              <div class="bg-white/[0.03] rounded-xl p-3 border border-white/5">
+                <span class="chip chip-orange">Surnavis / Chitnis / Sachiv</span>
+                <p class="text-xs text-white/60 mt-1">General Secretary & Official correspondence</p>
+              </div>
+              <div class="bg-white/[0.03] rounded-xl p-3 border border-white/5">
+                <span class="chip chip-cyan">Sumant / Dabir</span>
+                <p class="text-xs text-white/60 mt-1">Master of Ceremonies and Foreign Affairs</p>
+              </div>
+              <div class="bg-white/[0.03] rounded-xl p-3 border border-white/5">
+                <span class="chip chip-yellow">Nyayadish</span>
+                <p class="text-xs text-white/60 mt-1">Justice</p>
+              </div>
+              <div class="bg-white/[0.03] rounded-xl p-3 border border-white/5">
+                <span class="chip chip-pink">Pandit Rao</span>
+                <p class="text-xs text-white/60 mt-1">Charities and ecclesiastical affairs</p>
+              </div>
+            </div>
+            <p class="mt-3">The hierarchy of officers from top to bottom was: <span class="chip chip-rose">Peshwa</span> → <span class="chip chip-blue">Majumdar</span> → <span class="chip chip-green">Sachiv</span> → <span class="chip chip-purple">Mantri</span>. All the ministers except <span class="chip chip-cyan">Pandita Rao</span> and <span class="chip chip-cyan">Nyayadhish</span> participated in the war.</p>
+            <p class="mt-2">Shivaji created the Ashtapradhan, and many of these officers such as Peshwa, Majumdar, Waqai Navis, Dabir, and Surnavis had existed earlier under the Deccani rulers too.</p>
+            <p class="mt-2">All Ashtapradhans were assisted by eight assistants, namely: <span class="chip chip-blue">Diwan</span>, <span class="chip chip-blue">Majumdar</span>, <span class="chip chip-blue">Fadnis</span> (responded to letters of commanders of the forts), <span class="chip chip-blue">Sabnis</span>, <span class="chip chip-blue">Karkhanis</span>, <span class="chip chip-blue">Chitnis</span> (dealt with all diplomatic correspondences and wrote all royal letters), <span class="chip chip-blue">Jamadar</span>, <span class="chip chip-blue">Potnis</span> (responsible for looking after the income and expenditure of the royal treasury).</p>
+          </div>
+        </div>
+
+        <input type="checkbox" id="faq-provincial-admin" class="faq-checkbox">
+        <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5 my-3">
+          <label for="faq-provincial-admin" class="faq-toggle flex items-center justify-between cursor-pointer">
+            <h3 class="text-white font-semibold text-sm"><i class="fa-solid fa-building mr-2 text-blue-400"></i>Provincial Administration</h3>
+            <i class="fa-solid fa-chevron-down text-white/30 transition-transform duration-300"></i>
+          </label>
+          <div class="faq-content mt-3 text-sm text-white/70">
+            <p>The Deccani and Mughal systems of provincial administration were employed by the Marathas. The Maratha Kingdom was also known as <span class="chip chip-rose">Swarajya</span> or <span class="chip chip-rose">Mulk-e-Kadim</span>.</p>
+            <p class="mt-2">Shivaji reorganised and renamed certain provinces. The provinces were known as <span class="chip chip-blue">Prants</span>, which were under the charge of the <span class="chip chip-purple">Subedar</span>. The <span class="chip chip-purple">Sarsubedar</span> was employed to control and supervise the work of the Subedar. After Prants came the <span class="chip chip-green">Tarfs</span>, which were headed by a <span class="chip chip-green">Havaldar</span>. <span class="chip chip-rose">Mauzas</span> or villages were the lowest units of administration.</p>
+            <p class="mt-2">The police officer in the rural area was called <span class="chip chip-orange">Faujdar</span>, and in the urban area was called <span class="chip chip-orange">Kotwal</span>.</p>
+            <p class="mt-2">Under the Marathas, performance-based Brahmin elites called <span class="chip chip-cyan">Kamvishdar</span> manned the central bureaucracy and the local administration and used to enjoy wide powers of tax assessment and collection. They kept records, adjudicated cases, and provided information about local conditions to the superior officials. Interestingly, the office of the <span class="chip chip-rose">British District Collector</span> was modelled on the Kamvishdar.</p>
+          </div>
+        </div>
+
+        <input type="checkbox" id="faq-revenue-admin" class="faq-checkbox">
+        <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5 my-3">
+          <label for="faq-revenue-admin" class="faq-toggle flex items-center justify-between cursor-pointer">
+            <h3 class="text-white font-semibold text-sm"><i class="fa-solid fa-coins mr-2 text-yellow-400"></i>Revenue Administration</h3>
+            <i class="fa-solid fa-chevron-down text-white/30 transition-transform duration-300"></i>
+          </label>
+          <div class="faq-content mt-3 text-sm text-white/70">
+            <p>The revenue system of Shivaji was also primarily based on that of the Mughals and Deccani states, such as that of <span class="chip chip-purple">Malik Amber of Ahmadnagar</span>. The land was measured using the measuring rod called <span class="chip chip-blue">lathi</span> and classified into <span class="chip chip-green">paddy fields</span>, <span class="chip chip-green">garden lands</span>, and <span class="chip chip-green">hilly tracts</span>.</p>
+            <p class="mt-2">Shivaji drastically reduced the powers of the existing <span class="chip chip-rose">Deshmukhs</span> and <span class="chip chip-rose">Kulkarnis</span> and appointed his own revenue officials called <span class="chip chip-cyan">karkuns</span>. Shivaji strongly discouraged revenue farming. A special script was employed by Marathas known as the <span class="chip chip-purple">'Modi script'</span> in the documents of the revenue and administrative records.</p>
+          </div>
+        </div>
+
+        <input type="checkbox" id="faq-chauth" class="faq-checkbox">
+        <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5 my-3">
+          <label for="faq-chauth" class="faq-toggle flex items-center justify-between cursor-pointer">
+            <h3 class="text-white font-semibold text-sm"><i class="fa-solid fa-percent mr-2 text-green-400"></i>Chauth &amp; Sardeshmukhi</h3>
+            <i class="fa-solid fa-chevron-down text-white/30 transition-transform duration-300"></i>
+          </label>
+          <div class="faq-content mt-3 text-sm text-white/70">
+            <p><span class="chip chip-rose">Chauth</span> and <span class="chip chip-rose">Sardeshmukhi</span> were the two most valuable sources of revenue. Still, these taxes were collected not in the Maratha kingdom but instead in the neighbouring territories of the Mughal empire or Deccan sultanates.</p>
+            <p class="mt-2"><span class="chip chip-rose">The Chauth</span>: This referred to <span class="chip chip-blue">1/4th</span> of the land revenue paid to the Marathas to avoid the Maratha raids.</p>
+            <p class="mt-2"><span class="chip chip-rose">Sardeshmukhi</span>: This referred to an additional levy of <span class="chip chip-blue">ten per cent</span>, that is, one-tenth of standard land revenue on the lands on which the Marathas claimed hereditary rights.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="shivaji-military">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-indigo mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-indigo"><i class="fa-solid fa-shield-halved"></i></div>
+        <h2 class="text-2xl font-bold text-white">Shivaji: Military &amp; Navy</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+
+        <input type="checkbox" id="faq-military" class="faq-checkbox">
+        <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5 my-3">
+          <label for="faq-military" class="faq-toggle flex items-center justify-between cursor-pointer">
+            <h3 class="text-white font-semibold text-sm"><i class="fa-solid fa-horse mr-2 text-indigo-400"></i>Military Administration</h3>
+            <i class="fa-solid fa-chevron-down text-white/30 transition-transform duration-300"></i>
+          </label>
+          <div class="faq-content mt-3 text-sm text-white/70">
+            <p>Shivaji was a military genius with a well-organised army. The Marathas were <span class="chip chip-rose">pioneers of commando actions</span>.</p>
+            <p class="mt-2">The regular standing army known as <span class="chip chip-blue">Paga</span> consisted of about <span class="chip chip-purple">30,000 to 40,000 cavalries</span> supervised by the <span class="chip chip-green">Havaldar</span>, who were given fixed salaries. A <span class="chip chip-cyan">Naik</span> was the lowest head of the cavalry. All the warhorses belonged to the state.</p>
+            <p class="mt-2">Two divisions were present in the Maratha cavalry:</p>
+            <ul class="space-y-1 mt-1 list-none pl-0">
+              <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i><span class="chip chip-green">Bargirs</span>: Equipped and paid by the state</li>
+              <li><i class="fa-solid fa-circle mr-2 text-blue-400" style="font-size:8px"></i><span class="chip chip-blue">Silahdars</span>: Maintained by the nobles</li>
+            </ul>
+            <p class="mt-2">The Marathas were famous for <span class="chip chip-rose">guerrilla warfare</span> and an innovative weapon, the <span class="chip chip-purple">Bagh naka</span>, meaning tiger claw. The infantry was highly mobile and light, and the <span class="chip chip-cyan">Mavli foot soldiers</span> played an important role. Here, peasants also functioned as part-time soldiers as they used to work for <span class="chip chip-orange">eight months in the field</span> and performed war duty for <span class="chip chip-orange">four months</span>.</p>
+          </div>
+        </div>
+
+        <input type="checkbox" id="faq-forts" class="faq-checkbox">
+        <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5 my-3">
+          <label for="faq-forts" class="faq-toggle flex items-center justify-between cursor-pointer">
+            <h3 class="text-white font-semibold text-sm"><i class="fa-solid fa-fort mr-2 text-orange-400"></i>Forts</h3>
+            <i class="fa-solid fa-chevron-down text-white/30 transition-transform duration-300"></i>
+          </label>
+          <div class="faq-content mt-3 text-sm text-white/70">
+            <p>Shivaji had about <span class="chip chip-rose">240 forts</span> by the end of his reign, and the forts played a crucial role in the military operations of the Marathas. Each fort was put under the control of <span class="chip chip-blue">three officers of equal rank</span> (<span class="chip chip-purple">Sabnis</span>, <span class="chip chip-purple">Kardadar</span>, <span class="chip chip-purple">Sar-i-naubat</span>) for mutual check and precaution against treachery.</p>
+          </div>
+        </div>
+
+        <input type="checkbox" id="faq-navy" class="faq-checkbox">
+        <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5 my-3">
+          <label for="faq-navy" class="faq-toggle flex items-center justify-between cursor-pointer">
+            <h3 class="text-white font-semibold text-sm"><i class="fa-solid fa-ship mr-2 text-cyan-400"></i>Establishment of Maratha Navy</h3>
+            <i class="fa-solid fa-chevron-down text-white/30 transition-transform duration-300"></i>
+          </label>
+          <div class="faq-content mt-3 text-sm text-white/70">
+            <p>When Shivaji became master of a long coastal strip, he deemed it necessary to construct a navy. Shivaji realised the importance of being the one who had a navy since they controlled the sea. He concentrated on building the navy to protect his territory from the <span class="chip chip-rose">Siddi's depredations</span>, and to protect the merchant ships and ports from securing and enhancing revenue incomes derived from maritime trade and customs duty. There were <span class="chip chip-blue">400 ships</span> of various kinds in the navy, including battleships like <span class="chip chip-purple">Gurab</span>, <span class="chip chip-purple">Galbat</span> and <span class="chip chip-purple">Pal</span>.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="battle-details">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-purple mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-purple"><i class="fa-solid fa-table-list"></i></div>
+        <h2 class="text-2xl font-bold text-white">Battles &amp; Campaigns of Shivaji</h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+        <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+          <span class="chip chip-rose">Battle of Pratapgad, 1659</span>
+          <p class="mt-1 text-sm text-white/70">Fought at the fort of Pratapgad near the town of Satara, Maharashtra, between the forces of the Maratha king Chhatrapati Shivaji Maharaj and the Adilshahi general Afzal Khan.</p>
+        </div>
+        <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+          <span class="chip chip-blue">Battle of Pavan Khind, 1660</span>
+          <p class="mt-1 text-sm text-white/70">Fought at a mountain pass in the vicinity of fort Vishalgad, near the city of Kolhapur, Maharashtra, between the Maratha Sardar Baji Prabhu Deshpande and Siddi Masud of Adilshahi.</p>
+        </div>
+        <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+          <span class="chip chip-orange">Sacking of Surat, 1664</span>
+          <p class="mt-1 text-sm text-white/70">Fought near the city of Surat, Gujarat, between Chhatrapati Shivaji Maharaj and Inayat Khan, a Mughal captain.</p>
+        </div>
+        <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+          <span class="chip chip-green">Battle of Purandar, 1665</span>
+          <p class="mt-1 text-sm text-white/70">Fought between the Mughal Empire and the Maratha Empire.</p>
+        </div>
+        <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+          <span class="chip chip-purple">Battle of Sinhagad, 1670</span>
+          <p class="mt-1 text-sm text-white/70">Fought on the fort of Sinhagad near the city of Pune, Maharashtra between Tanaji Malusare, a commander of Maratha ruler Shivaji Maharaj and Udaybhan Rathod, fortkeeper under Jai Singh I who was a Mughal Army Chief.</p>
+        </div>
+        <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+          <span class="chip chip-cyan">Battle of Kalyan, 1682-83</span>
+          <p class="mt-1 text-sm text-white/70">Bahadur Khan of the Mughal Empire defeated the Maratha army and took over Kalyan.</p>
+        </div>
+        <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+          <span class="chip chip-rose">Battle of Sangamner, 1679</span>
+          <p class="mt-1 text-sm text-white/70">Fought between the Mughal Empire and the Maratha Empire. This was the last battle in which the Maratha King Shivaji fought.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider-grad my-8"></div>
+
+  <section id="sambhaji">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-rose mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-rose"><i class="fa-solid fa-user"></i></div>
+        <h2 class="text-2xl font-bold text-white">Sambhaji (1680-1689)</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-star mr-2 text-rose-400"></i> Many Maratha chiefs did not support Sambhaji and instead turned to <span class="chip chip-blue">Rajaram</span>, the other son of Shivaji. This internal conflict weakened Maratha's power.</p>
+
+        <p><i class="fa-solid fa-tag mr-2 text-orange-400"></i> He was nicknamed as <span class="chip chip-purple">'Kalusha'</span>, meaning <span class="chip chip-cyan">Instigator of strife</span>.</p>
+
+        <p><i class="fa-solid fa-person-running mr-2 text-yellow-400"></i> <span class="chip chip-rose">Akbar</span> (the rebellious Mughal prince) took shelter with him.</p>
+
+        <p><i class="fa-solid fa-crossed-swords mr-2 text-red-400"></i> In a pursuing battle at <span class="chip chip-purple">Sangmeshwar</span> in <span class="chip chip-blue">1689</span>, Mughal commander <span class="chip chip-rose">Muqqarrab Khan</span> defeated him.</p>
+
+        <p><i class="fa-solid fa-person mr-2 text-gray-400"></i> <span class="chip chip-rose">Yesubai</span>, the widow of Sambhaji, could not protect the fort of Raigarh, and hence, she, along with her son, <span class="chip chip-blue">Shahu</span>, was made prisoner.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="rajaram">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-rose mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-rose"><i class="fa-solid fa-people-group"></i></div>
+        <h2 class="text-2xl font-bold text-white">Rajaram (1689-1700) &amp; Shivaji II (1700-1707)</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-star mr-2 text-rose-400"></i> Rajaram was the younger brother of Sambhaji. He never sat on the throne as he claimed that he was ruling on behalf of Shahu.</p>
+
+        <p><i class="fa-solid fa-location-dot mr-2 text-blue-400"></i> He had shifted his headquarters to <span class="chip chip-purple">Ginjee</span>. After the Mughal's conquest of Ginjee, he fled to <span class="chip chip-purple">Vishalgarh</span> and then to <span class="chip chip-purple">Satara</span>, giving <span class="chip chip-rose">Hukumat Panha</span> (King status) to Peshwa <span class="chip chip-cyan">Ramchandra Pant</span>.</p>
+
+        <p><i class="fa-solid fa-people-arrows mr-2 text-green-400"></i> During his reign, devoted Maratha leaders like <span class="chip chip-blue">Ramchandra Pant</span>, <span class="chip chip-blue">Prahlad Niraji</span>, and <span class="chip chip-blue">Dhanaji Jadhav</span> created havoc among the Mughals.</p>
+
+        <p><i class="fa-solid fa-person-dress mr-2 text-pink-400"></i> His widow <span class="chip chip-rose">Tarabai</span>, after he died in <span class="chip chip-blue">1700</span>, assumed control in the name of her infant son <span class="chip chip-purple">Shivaji II</span>.</p>
+
+        <p><i class="fa-solid fa-unlock mr-2 text-orange-400"></i> Around the same time, <span class="chip chip-purple">Zulfiqar Khan</span> released <span class="chip chip-rose">Shahu</span> hoping for a civil war among Marathas. As expected, the Mughals succeeded in dividing the Marathas into two rival camps — one under <span class="chip chip-cyan">Tara Bai</span> and the other under Sambhaji's son, <span class="chip chip-cyan">Shahu</span>.</p>
+
+        <p><i class="fa-solid fa-handshake mr-2 text-yellow-400"></i> Tarabai sent <span class="chip chip-blue">Dhanaji Jhadav</span> to oust Shahu from Maharashtra, but Shahu won over Dhanaji. In <span class="chip chip-blue">1707</span>, with the help of a Chitpavan Brahman named <span class="chip chip-rose">Balaji Vishwanath</span>, Shahu successfully defeated Tarabai at the <span class="chip chip-green">Battle of Khed</span> and went away from Kolhapur, establishing the <span class="chip chip-purple">Royal House of Kolhapur</span>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="maratha-kings">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-yellow mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-yellow"><i class="fa-solid fa-crown"></i></div>
+        <h2 class="text-2xl font-bold text-white">Maratha Kings (Chronology)</h2>
+      </div>
+      <div class="overflow-x-auto">
+        <table class="w-full text-sm text-white/80">
+          <thead>
+            <tr class="border-b border-white/10">
+              <th class="text-left py-2 px-3 text-white/50 font-medium">Ruler</th>
+              <th class="text-left py-2 px-3 text-white/50 font-medium">Reign</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="border-b border-white/5">
+              <td class="py-2 px-3"><span class="chip chip-rose">Shivaji</span></td>
+              <td class="py-2 px-3 text-white/70">Founded Maratha rule</td>
+            </tr>
+            <tr class="border-b border-white/5">
+              <td class="py-2 px-3"><span class="chip chip-blue">Sambhaji</span></td>
+              <td class="py-2 px-3 text-white/70">1680-1689</td>
+            </tr>
+            <tr class="border-b border-white/5">
+              <td class="py-2 px-3"><span class="chip chip-green">Raja Ram</span></td>
+              <td class="py-2 px-3 text-white/70">1689-1700</td>
+            </tr>
+            <tr class="border-b border-white/5">
+              <td class="py-2 px-3"><span class="chip chip-purple">Shivaji II</span></td>
+              <td class="py-2 px-3 text-white/70">1700-1707</td>
+            </tr>
+            <tr class="border-b border-white/5">
+              <td class="py-2 px-3"><span class="chip chip-orange">Shahu Ji</span></td>
+              <td class="py-2 px-3 text-white/70">1707-1749</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="shahuji">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-rose mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-rose"><i class="fa-solid fa-chess-king"></i></div>
+        <h2 class="text-2xl font-bold text-white">Shahuji (1707-1749)</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-star mr-2 text-rose-400"></i> During his reign, the states of <span class="chip chip-purple">Satara</span> and <span class="chip chip-purple">Kolhapur</span> came into being. By <span class="chip chip-blue">1710</span>, two separate principalities had become a fact, eventually confirmed by the <span class="chip chip-green">Treaty of Warna</span> in <span class="chip chip-blue">1731</span>.</p>
+
+        <p><i class="fa-solid fa-user-tie mr-2 text-cyan-400"></i> The period was also marked by the ascendancy of a lineage of <span class="chip chip-rose">Chitpavan Brahmin ministers</span>, who took the title of <span class="chip chip-blue">Peshwa</span> (chief minister) and virtually came to control central authority in the Maratha state, reducing the Bhonsles to mere figureheads. The first truly prominent figure in this line was <span class="chip chip-purple">Balaji Vishwanath</span>, who had helped Shahu in his rise to power.</p>
+
+        <p><i class="fa-solid fa-handshake mr-2 text-orange-400"></i> Shahu assisted the <span class="chip chip-green">Saiyyad brothers</span> (<span class="chip chip-blue">1719</span>) in the execution of <span class="chip chip-rose">Farrukh Siyar</span> under the advice of Peshwa Balaji Vishwanath and got his mother released. He declared the independence of Maratha land soon after.</p>
+
+        <p><i class="fa-solid fa-trophy mr-2 text-yellow-400"></i> Balaji Vishwanath belonged to the <span class="chip chip-cyan">Bhatt family</span> of Shri Vardhan in the Konkan region. In history, he is known for making the post of the Peshwa hereditary and for making the Peshwa's position one of the most important and powerful ones in the Maratha administration. He played a decisive role in the civil war and helped Shahu become the Maratha ruler by seeking the support of all Maratha leaders. In <span class="chip chip-blue">1719</span>, Balaji Vishwanath got certain rights from the then Mughal Emperor, <span class="chip chip-purple">Farrukh Siyar</span>, for instance, the recognition of Shahu as the Maratha king and the consent to collect <span class="chip chip-green">chauth</span> and <span class="chip chip-green">sardeshmukhi</span> from the six Mughal territories of the Deccan, including the Carnatic and Mysore.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="kolhapur">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-rose mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-rose"><i class="fa-solid fa-house"></i></div>
+        <h2 class="text-2xl font-bold text-white">Royal House of Kolhapur</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-star mr-2 text-rose-400"></i> <span class="chip chip-purple">Shivaji II (1710–1714)</span>: Son of Queen Tarabai and Rajaram, was under Queen Tarabai.</p>
+
+        <p><i class="fa-regular fa-star mr-2 text-rose-400"></i> <span class="chip chip-purple">Sambhaji II (1714–1760)</span>: He was the son of Rajaram and Rajabai (second wife), who deposed Shivaji II and Tarabai. He signed the <span class="chip chip-green">Treaty of Warna</span> in <span class="chip chip-blue">1731</span> with his cousin Shahu to formalise the two separate seats of the Bhonsle family.</p>
+
+        <p><i class="fa-solid fa-crossed-swords mr-2 text-red-400"></i> The British sent expeditions against Kolhapur in <span class="chip chip-blue">1765</span> and <span class="chip chip-blue">1792</span>. The state entered a treaty with the British after the collapse of the Maratha confederacy in <span class="chip chip-blue">1812</span>.</p>
+
+        <p><i class="fa-solid fa-user mr-2 text-gray-400"></i> Against Shahuji, [a rival] was sidelined after the arrival of Shahuji in <span class="chip chip-blue">1707</span>.</p>
+
+        <p><i class="fa-solid fa-info-circle mr-2 text-cyan-400"></i> Balaji Vishwanath (1713-1720) — He belonged to the Bhatt family of Shri Vardhan in the Konkan region. In history, he is known for making the post of the Peshwa hereditary and for making the Peshwa's position one of the most important and powerful ones in the Maratha administration. He played a decisive role in the civil war and helped Shahu become the Maratha ruler by seeking the support of all Maratha leaders. In 1719, Balaji Vishwanath got certain rights from the then Mughal Emperor, Farrukh Siyar, for instance, the recognition of Shahu as the Maratha king and the consent to collect chauth and sardeshmukhi from the six Mughal territories of the Deccan, including the Carnatic and Mysore.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider-grad my-8"></div>
+
+  <div class="text-center text-white/20 text-xs py-6">
+    <i class="fa-regular fa-copyright mr-1"></i> BPSC Medieval Indian History — <a href="med_ch6_part2.html" class="text-white/30 hover:text-white/60 transition">← Chapter 6 Part 2</a> &middot; <a href="med_ch7_part2.html" class="text-white/30 hover:text-white/60 transition">Chapter 7 Part 2 →</a>
+  </div>
+</div>
+
+<a id="scrollTopBtn" class="scroll-top" href="#" onclick="window.scrollTo({top:0,behavior:'smooth'});return false">
+  <i class="fa-solid fa-arrow-up"></i>
+</a>
+
+<script>
+window.addEventListener('scroll',function(){
+  var h = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+  var p = (window.scrollY / h) * 100;
+  document.getElementById('progress-bar').style.width = p + '%';
+  document.getElementById('scrollTopBtn').classList.toggle('visible', window.scrollY > 400);
+});
+</script>
+</body>
+</html>

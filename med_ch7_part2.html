@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maratha — Part 2 | BPSC Medieval History</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+*{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;background:#0a0a0f;background-image:radial-gradient(ellipse at 20% 50%,rgba(72,0,255,0.05) 0%,transparent 50%),radial-gradient(ellipse at 80% 50%,rgba(255,0,128,0.05) 0%,transparent 50%);min-height:100vh}
+.gradient-text{background:linear-gradient(135deg,#f093fb,#f5576c,#4facfe,#00f2fe,#43e97b);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;background-size:300% 300%;animation:gradientShift 4s ease infinite}
+@keyframes gradientShift{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+.glow-card{background:linear-gradient(145deg,rgba(255,255,255,0.05),rgba(255,255,255,0.02));backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,0.06);transition:all .4s cubic-bezier(.175,.885,.32,1.275)}
+.glow-card:hover{transform:translateY(-4px);border-color:rgba(255,255,255,0.15);box-shadow:0 20px 60px -12px rgba(0,0,0,0.5)}
+.accent-pink{border-left:3px solid #f5576c}.accent-blue{border-left:3px solid #4facfe}.accent-green{border-left:3px solid #43e97b}.accent-purple{border-left:3px solid #a855f7}.accent-orange{border-left:3px solid #fb923c}.accent-cyan{border-left:3px solid #22d3ee}.accent-yellow{border-left:3px solid #fbbf24}.accent-rose{border-left:3px solid #f43f5e}.accent-indigo{border-left:3px solid #6366f1}.accent-emerald{border-left:3px solid #34d399}
+.bud-icon{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:10px;font-size:16px}
+.bud-icon-pink{background:rgba(245,87,108,0.15);color:#f5576c}.bud-icon-blue{background:rgba(79,172,254,0.15);color:#4facfe}.bud-icon-green{background:rgba(67,233,123,0.15);color:#43e97b}.bud-icon-purple{background:rgba(168,85,247,0.15);color:#a855f7}.bud-icon-orange{background:rgba(251,146,60,0.15);color:#fb923c}.bud-icon-cyan{background:rgba(34,211,238,0.15);color:#22d3ee}.bud-icon-yellow{background:rgba(251,191,36,0.15);color:#fbbf24}.bud-icon-rose{background:rgba(244,63,94,0.15);color:#f43f5e}.bud-icon-indigo{background:rgba(99,102,241,0.15);color:#6366f1}.bud-icon-emerald{background:rgba(52,211,153,0.15);color:#34d399}
+.faq-checkbox{display:none}
+.faq-content{max-height:0;overflow:hidden;transition:max-height .5s ease,opacity .4s ease;opacity:0}
+.faq-checkbox:checked~.faq-content{max-height:5000px;opacity:1}
+.faq-checkbox:checked~.faq-toggle .fa-chevron-down{transform:rotate(180deg)}
+.faq-toggle{cursor:pointer;user-select:none}
+.faq-toggle .fa-chevron-down{transition:transform .4s ease}
+.chip{display:inline-block;padding:.2rem .7rem;border-radius:999px;font-size:.7rem;font-weight:600;letter-spacing:.02em}
+.chip-pink{background:rgba(245,87,108,0.15);color:#f5576c;border:1px solid rgba(245,87,108,0.25)}
+.chip-blue{background:rgba(79,172,254,0.15);color:#4facfe;border:1px solid rgba(79,172,254,0.25)}
+.chip-green{background:rgba(67,233,123,0.15);color:#43e97b;border:1px solid rgba(67,233,123,0.25)}
+.chip-purple{background:rgba(168,85,247,0.15);color:#a855f7;border:1px solid rgba(168,85,247,0.25)}
+.chip-orange{background:rgba(251,146,60,0.15);color:#fb923c;border:1px solid rgba(251,146,60,0.25)}
+.chip-cyan{background:rgba(34,211,238,0.15);color:#22d3ee;border:1px solid rgba(34,211,238,0.25)}
+.chip-yellow{background:rgba(251,191,36,0.15);color:#fbbf24;border:1px solid rgba(251,191,36,0.25)}
+.chip-rose{background:rgba(244,63,94,0.15);color:#f43f5e;border:1px solid rgba(244,63,94,0.25)}
+.chip-emerald{background:rgba(52,211,153,0.15);color:#34d399;border:1px solid rgba(52,211,153,0.25)}
+.chip-indigo{background:rgba(99,102,241,0.15);color:#6366f1;border:1px solid rgba(99,102,241,0.25)}
+.divider-grad{height:2px;background:linear-gradient(90deg,transparent,rgba(255,255,255,0.1),transparent)}
+.prog-bar{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,#f5576c,#4facfe,#43e97b,#a855f7,#fbbf24);background-size:200% 100%;animation:shimmer 2s linear infinite;z-index:9999;transition:width .3s ease}
+@keyframes shimmer{0%{background-position:0% 0%}100%{background-position:200% 0%}}
+.toc-link{color:rgba(255,255,255,0.6);transition:all .3s ease;font-size:.85rem;padding:.3rem .75rem;border-radius:6px;display:block}
+.toc-link:hover{color:#fff;background:rgba(255,255,255,0.05);text-decoration:none}
+.scroll-top{position:fixed;bottom:2rem;right:2rem;width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,#f5576c,#4facfe);color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.2rem;box-shadow:0 8px 32px rgba(245,87,108,0.3);transition:all .4s ease;opacity:0;transform:translateY(20px);pointer-events:none;z-index:9999}
+.scroll-top.visible{opacity:1;transform:translateY(0);pointer-events:auto}
+.scroll-top:hover{transform:translateY(-4px);box-shadow:0 12px 40px rgba(245,87,108,0.5)}
+</style>
+</head>
+<body>
+
+<div id="progress-bar" class="prog-bar" style="width:0%"></div>
+
+<div class="max-w-5xl mx-auto px-4 py-8">
+  <div class="text-center mb-12">
+    <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10 text-xs text-white/50 mb-4">
+      <i class="fa-regular fa-bookmark text-orange-400"></i> Medieval Indian History — Chapter 7
+    </div>
+    <h1 class="text-4xl md:text-5xl font-black gradient-text leading-tight mb-3">
+      <i class="fa-solid fa-crossed-swords mr-3" style="-webkit-text-fill-color:initial;background:linear-gradient(135deg,#f093fb,#f5576c);-webkit-background-clip:text;background-clip:text"></i>
+      Maratha — Part 2
+    </h1>
+    <p class="text-white/40 text-sm md:text-base max-w-xl mx-auto">
+      <i class="fa-regular fa-circle-info mr-1"></i> Peshwas &middot; Confederacy &middot; Anglo-Maratha Wars &middot; Decline &middot; Part 2
+    </p>
+  </div>
+
+  <div class="divider-grad my-8"></div>
+
+  <details class="bg-white/[0.03] rounded-2xl border border-white/10 mb-4 overflow-hidden group">
+    <summary class="flex items-center gap-3 p-5 cursor-pointer hover:bg-white/[0.02] transition-colors list-none marker:hidden">
+      <div class="bud-icon bud-icon-orange"><i class="fa-solid fa-list"></i></div>
+      <div class="flex-1"><span class="text-white font-semibold text-lg">Contents</span></div>
+      <i class="fa-solid fa-chevron-down text-white/30 group-open:rotate-180 transition-transform duration-300"></i>
+    </summary>
+    <div class="px-5 pb-5 grid grid-cols-1 md:grid-cols-2 gap-1">
+      <a href="#peshwas" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-pink-400"></i>Peshwas (1713-1818)</a>
+      <a href="#balaji-vishwanath" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-pink-400"></i>Balaji Vishwanath (1713-1720)</a>
+      <a href="#baji-rao" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-pink-400"></i>Baji Rao I (1720-1740)</a>
+      <a href="#balaji-baji-rao" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-pink-400"></i>Balaji Baji Rao / Nana Saheb (1740-1761)</a>
+      <a href="#madhav-rao" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-pink-400"></i>Madhav Rao I (1761-1772)</a>
+      <a href="#narayan-rao" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-pink-400"></i>Narayan Rao (1772-1773)</a>
+      <a href="#sawai-madhav-rao" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-pink-400"></i>Sawai Madhav Rao (1773-1795)</a>
+      <a href="#baji-rao-ii" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-pink-400"></i>Baji Rao II (1795-1818)</a>
+      <a href="#maratha-confederacy" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-blue-400"></i>Maratha Confederacy (1720-1818)</a>
+      <a href="#gaikwads" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-blue-400"></i>Gaikwads of Baroda</a>
+      <a href="#holkars" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-blue-400"></i>Holkar of Indore</a>
+      <a href="#bhonsles" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-blue-400"></i>Bhonsles of Nagpur</a>
+      <a href="#scindias" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-blue-400"></i>Scindias of Gwalior</a>
+      <a href="#anglo-maratha-wars" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-green-400"></i>Anglo-Maratha Wars</a>
+      <a href="#first-war" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-green-400"></i>First Anglo-Maratha War (1775-82)</a>
+      <a href="#second-war" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-green-400"></i>Second Anglo-Maratha War (1803-05)</a>
+      <a href="#third-war" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-green-400"></i>Third Anglo-Maratha War (1817-18)</a>
+      <a href="#decline" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-purple-400"></i>Decline of Marathas</a>
+      <a href="#conclusion" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-purple-400"></i>Conclusion</a>
+    </div>
+  </details>
+
+  <section id="peshwas">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-pink mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-pink"><i class="fa-solid fa-landmark"></i></div>
+        <h2 class="text-2xl font-bold text-white">Peshwas (1713-1818)</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-compass mr-2 text-pink-400"></i> The Office of the Peshwa (1640–1818): The word <span class="chip chip-rose">'Peshwa'</span> perhaps originated in Persian, meaning <span class="chip chip-blue">'foremost'</span>, and was used in Deccan by the Muslim rulers. The duties of a Peshwa were equal to that of a <span class="chip chip-green">Prime Minister</span>.</p>
+
+        <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5 my-3">
+          <h3 class="text-white font-semibold text-sm mb-2"><i class="fa-solid fa-timeline mr-2 text-pink-400"></i>Early Peshwas Before Shivaji's Era</h3>
+          <ul class="space-y-1 text-sm text-white/70 list-none pl-0">
+            <li><i class="fa-solid fa-circle mr-2 text-pink-400" style="font-size:8px"></i><span class="chip chip-blue">Sonopant Dabir (1640–1652)</span>: He was the first unofficial Peshwa.</li>
+            <li><i class="fa-solid fa-circle mr-2 text-pink-400" style="font-size:8px"></i><span class="chip chip-blue">Shyampant Kulkarni Ranzekar (1652–1657)</span>: Peshwa under Shahji Bhonsle.</li>
+            <li><i class="fa-solid fa-circle mr-2 text-pink-400" style="font-size:8px"></i><span class="chip chip-blue">Moropant Trimbak Pingle (1657–1683)</span>: Appointed Peshwa by Chhatrapati Shivaji.</li>
+            <li><i class="fa-solid fa-circle mr-2 text-pink-400" style="font-size:8px"></i><span class="chip chip-blue">Moreshwar Pingale (1683–1689)</span>: He was Peshwa under Sambhaji.</li>
+            <li><i class="fa-solid fa-circle mr-2 text-pink-400" style="font-size:8px"></i><span class="chip chip-blue">Ramchandra Pant Amatya (1689–1708)</span>: Peshwa under Rajaram. When Rajaram escaped to Ginjee in 1689, he gave <span class="chip chip-purple">Hukumat Panha</span> (King status) to Pant. He was an able administrator managing the state under many challenges like the influx of Mughals, betrayal from Vatandars, and socioeconomic challenges like food scarcity. He acted as <span class="chip chip-orange">"shadow/proxy king"</span> and got military help from Santaji Ghorpade and Dhanaji Jadhav. In 1698, Rajaram offered the post of Peshwa to his wife Tarabai, and he happily stepped down. Tarabai gave him an important position. He wrote <span class="chip chip-cyan">Adnyapatra</span>, explaining different techniques of war, maintenance of forts, and administration. Since he owed loyalty to Tarabai (not Shahuji), he was not counted among the official Peshwas.</li>
+          </ul>
+        </div>
+
+        <p><i class="fa-solid fa-info-circle mr-2 text-pink-400"></i> Balaji Vishwanath obtained from the then Mughal Emperor <span class="chip chip-purple">Farrukh Siyar</span>, the recognition of <span class="chip chip-blue">Shahu</span> as the Maratha king and the consent to collect <span class="chip chip-green">chauth</span> and <span class="chip chip-green">sardeshmukhi</span> from the six Mughal territories of the Deccan, including the Carnatic and Mysore. The Chapekar brothers and Nana Sahib belonged to this family. He negotiated with <span class="chip chip-purple">Kanhoji Angre</span> (admiral of the navy and an ally of Tarabai) and gradually won over Kanhoji to become the admiral (Sarkhel) of Shahu's navy. He also assisted the Saiyyad brothers in dethroning Farrukh Siyar from Delhi.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="balaji-vishwanath">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-pink mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-pink"><i class="fa-solid fa-user-tie"></i></div>
+        <h2 class="text-2xl font-bold text-white">Balaji Vishwanath (1713-1720)</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-star mr-2 text-pink-400"></i> Balaji Vishwanath was the first in the line of Peshwas. He obtained from Mughal Emperor <span class="chip chip-purple">Farrukh Siyar</span> the recognition of <span class="chip chip-blue">Shahu</span> as the Maratha king and the right to collect <span class="chip chip-green">chauth</span> and <span class="chip chip-green">sardeshmukhi</span> from the six Mughal provinces of the Deccan, including Carnatic and Mysore.</p>
+        <p><i class="fa-solid fa-ship mr-2 text-blue-400"></i> He successfully brought <span class="chip chip-purple">Kanhoji Angre</span> (the Maratha naval chief and Tarabai's ally) into Shahu's fold, appointing him Sarkhel (admiral) of Shahu's navy.</p>
+        <p><i class="fa-solid fa-handcuffs mr-2 text-red-400"></i> He assisted the <span class="chip chip-cyan">Saiyyad brothers</span> in dethroning Emperor Farrukh Siyar in Delhi.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="baji-rao">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-pink mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-pink"><i class="fa-solid fa-crown"></i></div>
+        <h2 class="text-2xl font-bold text-white">Baji Rao I (1720-1740)</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-star mr-2 text-pink-400"></i> He was the eldest son of <span class="chip chip-blue">Balaji Vishwanath</span> and succeeded him as Peshwa at the young age of <span class="chip chip-rose">20</span>. He was the most famous of all nine Peshwas. He was also known as <span class="chip chip-green">"Thorale"</span> ('Elder' Baji Rao).</p>
+        <p><i class="fa-solid fa-crosshairs mr-2 text-pink-400"></i> Baji Rao was the greatest exponent of <span class="chip chip-purple">guerrilla tactics</span> after Shivaji. He never lost a battle during his lifetime, and the Maratha power reached its zenith under him.</p>
+        <p><i class="fa-solid fa-map mr-2 text-green-400"></i> He formulated the policy of <span class="chip chip-blue">Northward expansion</span> so that the Maratha flag would fly from Krishna to Attock. He preached and popularised the idea of <span class="chip chip-cyan">Hindu-padpadshahi</span> (Hindu Empire) to secure the support of Hindu chiefs against the common enemy, the Mughals.</p>
+        <p><i class="fa-solid fa-user mr-2 text-orange-400"></i> His rival in Deccan was <span class="chip chip-rose">Nizam-ul-Mulk</span>, who continuously plotted intrigues with Kolhapur Raja against Baji Rao and Shahu. Baji Rao, however, defeated the Nizam on both occasions when they fought at <span class="chip chip-purple">Palkhed</span> and <span class="chip chip-purple">Bhopal</span> and forced him to grant chauth and sardeshmukhi of the six provinces of Deccan.</p>
+        <p><i class="fa-solid fa-flag mr-2 text-red-400"></i> In <span class="chip chip-blue">1722</span>, he captured <span class="chip chip-purple">Salsette</span> and <span class="chip chip-purple">Bassein</span> from the Portuguese.</p>
+        <p><i class="fa-solid fa-building mr-2 text-cyan-400"></i> The administrative capital was shifted from <span class="chip chip-rose">Satara</span> to <span class="chip chip-green">Pune</span> in <span class="chip chip-blue">1728</span>.</p>
+        <p><i class="fa-solid fa-network-wired mr-2 text-pink-400"></i> He began the system of the <span class="chip chip-purple">confederacy</span> among the Maratha chiefs. Each Maratha chief was assigned a territory that could be administered autonomously. As a result, many Maratha families became prominent: <span class="chip chip-blue">Gaekwads at Baroda</span>, <span class="chip chip-blue">Bhonsles at Nagpur</span>, <span class="chip chip-blue">Holkars at Indore</span>, <span class="chip chip-blue">Scindias at Gwalior</span>, and <span class="chip chip-blue">Peshwas at Poona</span>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="balaji-baji-rao">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-pink mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-pink"><i class="fa-solid fa-user"></i></div>
+        <h2 class="text-2xl font-bold text-white">Balaji Baji Rao / Nana Saheb (1740-1761)</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-star mr-2 text-pink-400"></i> Baji Rao was succeeded by his son <span class="chip chip-blue">Balaji Baji Rao</span> at the young age of <span class="chip chip-rose">19</span> and was appointed Peshwa by <span class="chip chip-purple">Shahuji</span>.</p>
+        <p><i class="fa-solid fa-skull mr-2 text-gray-400"></i> During his reign, Maratha king <span class="chip chip-purple">Shahu</span> died in <span class="chip chip-blue">1749</span> without an issue. <span class="chip chip-rose">Ramraja</span>, his nominated successor, was imprisoned by the Peshwa Balaji Baji Rao at Satara, and the supreme power of the Maratha confederacy passed into the hands of the Peshwa (by the <span class="chip chip-green">Sangola Agreement of 1750</span>).</p>
+        <p><i class="fa-solid fa-trophy mr-2 text-yellow-400"></i> He defeated Bengal Nawab <span class="chip chip-purple">Alivardi Khan</span>, and <span class="chip chip-cyan">1/3rd of the Indian sub-continent</span> was under the Marathas.</p>
+        <p><i class="fa-solid fa-crossed-swords mr-2 text-red-400"></i> The Peshwa agreed with the Mughal Emperor in <span class="chip chip-blue">1752</span>, according to which, the Peshwa assured the Mughal Emperor that he would safeguard the Mughal Empire from internal and external enemies, for which the Chauth of the north-west provinces and the total revenue of the Agra and Ajmer provinces would be collected by the Marathas. Honouring the agreement, Marathas fought the <span class="chip chip-rose">Third Battle of Panipat (1761)</span> when Ahmad Shah Abdali invaded India, in which the Marathas were defeated. The lives of many Maratha leaders and thousands of soldiers were lost in this battle. Balaji Baji Rao also died upon hearing the sad end of this battle. The defeat of Panipat stopped the expansion of Marathas and fragmented the empire. After the battle, Marathas never fought again as one unit.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="madhav-rao">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-pink mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-pink"><i class="fa-solid fa-star"></i></div>
+        <h2 class="text-2xl font-bold text-white">Peshwa Madhav Rao I (1761-1772)</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-star mr-2 text-pink-400"></i> He was a remarkable Peshwa who, within a short period of <span class="chip chip-purple">11 years</span>, restored the lost fortunes of the Maratha Empire. He defeated the <span class="chip chip-blue">Nizam</span>, compelled <span class="chip chip-purple">Haidar Ali of Mysore</span> to pay tribute, and reasserted control over northern India by conquering the Rohillas and subjugating the Rajput state and Jat chiefs.</p>
+        <p><i class="fa-solid fa-crown mr-2 text-yellow-400"></i> In <span class="chip chip-green">1772</span>, he brought back Emperor <span class="chip chip-rose">Shah Alam</span> to Delhi.</p>
+        <p><i class="fa-solid fa-sitemap mr-2 text-pink-400"></i> He saw the division of the Maratha kingdom into semi-independent states. Of these, the most important were the <span class="chip chip-blue">Gaikwads (Gaekwars)</span>, the <span class="chip chip-blue">Holkars</span>, and the <span class="chip chip-blue">Scindias</span>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="narayan-rao">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-pink mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-pink"><i class="fa-solid fa-user-minus"></i></div>
+        <h2 class="text-2xl font-bold text-white">Raghunath Rao &amp; Narayan Rao (1772-1773)</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-solid fa-people-arrows mr-2 text-orange-400"></i> <span class="chip chip-rose">Raghunath Rao (1772–1773)</span>: After Madhav Rao's death (1772), a power struggle ensued between Raghunath Rao, the younger brother of Nana Sahib, and Narayan Rao, the younger brother of Madhav Rao.</p>
+        <p><i class="fa-solid fa-skull mr-2 text-red-400"></i> <span class="chip chip-purple">Narayan Rao (1772-1773)</span>: He was killed on Raghunath Rao's orders in <span class="chip chip-blue">1773</span>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="sawai-madhav-rao">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-pink mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-pink"><i class="fa-solid fa-user-shield"></i></div>
+        <h2 class="text-2xl font-bold text-white">Sawai Madhav Rao (1773-1795)</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-star mr-2 text-pink-400"></i> He was the son of <span class="chip chip-blue">Narayan Rao</span>. The empire was managed by <span class="chip chip-green">Nana Phadnavis</span>, a capable administrator and warrior par excellence, with the help of a 12-member regency council, called the <span class="chip chip-purple">Barbhai Council</span>.</p>
+        <p><i class="fa-solid fa-handshake mr-2 text-orange-400"></i> Out of frustration, <span class="chip chip-rose">Raghunath Rao</span> went to the British for help, resulting in the <span class="chip chip-blue">First Anglo-Maratha War (1775–82)</span>.</p>
+        <p><i class="fa-solid fa-trophy mr-2 text-green-400"></i> At the famous battle of <span class="chip chip-purple">Talegaon (1776)</span>, Nana Phadnavis defeated the British and the famous <span class="chip chip-green">Treaty of Purandhar (1776)</span> and the <span class="chip chip-green">Treaty of Salbai (1782)</span> were signed. The treaty virtually restored the <span class="chip chip-blue">status quo</span> except for the fact that the English retained <span class="chip chip-rose">Salsette</span> and dropped the cause of Raghunath Rao.</p>
+        <p><i class="fa-solid fa-hourglass-end mr-2 text-gray-400"></i> After the death of <span class="chip chip-purple">Nana Phadnavis</span> in <span class="chip chip-blue">1800</span>, the Marathas could not sustain themselves against the British and could never regain their past glory.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="baji-rao-ii">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-pink mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-pink"><i class="fa-solid fa-user-xmark"></i></div>
+        <h2 class="text-2xl font-bold text-white">Baji Rao II (1795-1818)</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-star mr-2 text-pink-400"></i> He was the <span class="chip chip-rose">last Peshwa</span> and the son of <span class="chip chip-blue">Raghunath Rao</span>. He is considered the weakest and most incompetent Peshwa.</p>
+        <p><i class="fa-solid fa-file-signature mr-2 text-red-400"></i> He signed the humiliating <span class="chip chip-green">Treaty of Bassein</span> with the British (<span class="chip chip-purple">1802</span>), which gave the effective British control of not only the Maratha region but also of Deccan and western India.</p>
+        <p><i class="fa-solid fa-crossed-swords mr-2 text-red-400"></i> The East India Company defeated him in the <span class="chip chip-cyan">Third Anglo–Maratha War</span> in <span class="chip chip-blue">1818</span>, after which the Peshwa's territory in central Maharashtra was annexed to the British East India Company's Bombay province, and he was pensioned off.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider-grad my-8"></div>
+
+  <section id="maratha-confederacy">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-blue mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-blue"><i class="fa-solid fa-network-wired"></i></div>
+        <h2 class="text-2xl font-bold text-white">The Maratha Confederacy (1720-1818)</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-solid fa-info-circle mr-2 text-blue-400"></i> The <span class="chip chip-purple">Peshwas of Poona</span> were the chief of the Maratha Sardars sitting at Poona. Under the confederacy system begun by Baji Rao I, each Maratha chief was assigned an autonomous territory, leading to the rise of several prominent families.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="gaikwads">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-blue mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-blue"><i class="fa-solid fa-city"></i></div>
+        <h2 class="text-2xl font-bold text-white">The Gaikwads of Baroda</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-solid fa-info-circle mr-2 text-blue-400"></i> The Gaikwads, who gathered prominence in <span class="chip chip-blue">1720</span>, were initially subordinate not only to the Bhonsles but also to the powerful <span class="chip chip-purple">Dabhade family</span>. However, after the death of <span class="chip chip-rose">Shahu</span>, when the power of the Peshwas was further enhanced, the position of the Gaikwads also improved. By the early 1750s, their rights to a large portion of the revenues of Gujarat were recognised by the Peshwa.</p>
+        <p><i class="fa-solid fa-building mr-2 text-cyan-400"></i> The Gaikwads established their capital at <span class="chip chip-green">Baroda</span>. One of the most prominent rulers was <span class="chip chip-purple">Damaji (1768)</span>, who was succeeded by <span class="chip chip-rose">Fateh Singh (1771–89)</span>. Fateh Singh broke out of the hold of the Peshwa in the late 1770s and early 1780s and negotiated a settlement with the English East India Company, which eventually led to increased British interference in his affairs. By <span class="chip chip-blue">1800</span>, the British, instead of the Peshwa, were the final arbiters in determining succession among the Gaikwads, who became subordinate rulers under them in the 19th century.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="holkars">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-blue mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-blue"><i class="fa-solid fa-chess-queen"></i></div>
+        <h2 class="text-2xl font-bold text-white">The Holkars of Indore</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-solid fa-info-circle mr-2 text-blue-400"></i> There was a marked and rapid rise in the status and wealth of the Holkars. Though initially they had very little political power, by the <span class="chip chip-blue">1730s</span>, their prominent ruler, <span class="chip chip-purple">Malhar Rao Holkar</span>, consolidated his position and succeeded in obtaining a large share of the Chauth collection in <span class="chip chip-rose">Malwa</span>, <span class="chip chip-rose">eastern Gujarat</span>, and <span class="chip chip-rose">Khandesh</span>.</p>
+        <p><i class="fa-solid fa-building mr-2 text-cyan-400"></i> Within a short period, Malhar Rao consolidated his principality at <span class="chip chip-green">Indore</span>, and later his successors controlled the important trade routes as well as the important trading centre of <span class="chip chip-purple">Burhanpur</span>.</p>
+        <p><i class="fa-solid fa-crown mr-2 text-yellow-400"></i> After him, the control of the dynastic fortunes fell mainly to his son's widow, <span class="chip chip-rose">Ahalya Bai</span>, who ruled from <span class="chip chip-blue">1765 to 1794</span> and brought great glory to the Holkars.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="bhonsles">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-blue mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-blue"><i class="fa-solid fa-location-dot"></i></div>
+        <h2 class="text-2xl font-bold text-white">The Bhonsles of Nagpur</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-solid fa-info-circle mr-2 text-blue-400"></i> The Bhonsles of Nagpur were subordinate to the <span class="chip chip-purple">Satara rulers</span>. <span class="chip chip-rose">Raghuji Bhonsle (1727–55)</span> was an important ruler from this line, responsible for the Maratha incursions on <span class="chip chip-blue">Bengal</span> and <span class="chip chip-blue">Bihar</span> in the 1740s and early 1750s. He occupied <span class="chip chip-green">Orissa</span> from Nawab Alivardi Khan.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="scindias">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-blue mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-blue"><i class="fa-solid fa-fort"></i></div>
+        <h2 class="text-2xl font-bold text-white">The Scindias of Gwalior</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-solid fa-info-circle mr-2 text-blue-400"></i> Following the decades of the <span class="chip chip-rose">Third Battle of Panipat (1761)</span>, they carved a prominent place for themselves in North India. Like the Holkars, the Scindias were mainly based in central India, first at <span class="chip chip-purple">Ujjain</span> and later in <span class="chip chip-purple">Gwalior</span>.</p>
+        <p><i class="fa-regular fa-star mr-2 text-yellow-400"></i> During the long reign of <span class="chip chip-blue">Mahadaji Scindia (1761–94)</span>, an effective and innovative military commander, the family's fortunes were consolidated. Mahadaji organised a powerful <span class="chip chip-green">European-style army</span> consisting equally of Hindu and Muslim soldiers along with employing a large number of European officers, soldiers, and gunners. He also established his ordinance factories near <span class="chip chip-cyan">Agra</span>.</p>
+        <p><i class="fa-solid fa-handshake mr-2 text-orange-400"></i> The officers of the East India Company were also very cautious in dealing with him. But his relations with the acting Peshwa, <span class="chip chip-purple">Nana Phadnavis</span> of Pune, and Holkar of Indore were fraught with tensions.</p>
+        <p><i class="fa-solid fa-down mr-2 text-red-400"></i> Eventually, the momentum generated by Mahadaji could not be maintained by his successor <span class="chip chip-rose">Daulat Rao Scindia (1794–1827)</span>, who was defeated by the British and forced to surrender his territories both to the north and to the west.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider-grad my-8"></div>
+
+  <section id="anglo-maratha-wars">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-green mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-green"><i class="fa-solid fa-crossed-swords"></i></div>
+        <h2 class="text-2xl font-bold text-white">Anglo-Maratha Wars</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-solid fa-info-circle mr-2 text-green-400"></i> These are the three conflicts fought between the <span class="chip chip-blue">British East India Company</span> and the <span class="chip chip-purple">Maratha Confederacy</span> in India. They are referred to as the Great Maratha Wars or the Anglo-Maratha Wars. Starting in <span class="chip chip-rose">1777</span>, these wars ended in <span class="chip chip-rose">1818</span>, with the victory of the British and the destruction of the Maratha Empire in India.</p>
+
+        <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5 my-3">
+          <h3 class="text-white font-semibold text-sm mb-2"><i class="fa-solid fa-question-circle mr-2 text-green-400"></i>Reasons</h3>
+          <p class="text-sm text-white/70">The third Peshwa <span class="chip chip-rose">Balaji Baji Rao</span> could not tolerate the defeat of Marathas in the battle of Panipat and died on <span class="chip chip-blue">23 June 1761</span>. He was succeeded by his son <span class="chip chip-purple">Madhav Rao</span> who was an able and efficient leader. Madhav Rao maintained unity among his nobles and chiefs and soon retrieved the lost power and prestige of the Marathas. The rising importance of the Marathas made the British more cautious, and they wanted to demolish their re-establishment. In <span class="chip chip-blue">1772</span> when Madhav Rao died, it set off the doors of the British to confront the Marathas.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="first-war">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-green mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-green"><i class="fa-solid fa-1"></i></div>
+        <h2 class="text-2xl font-bold text-white">First Anglo-Maratha War (1775-82)</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-solid fa-play mr-2 text-green-400"></i> The first war began with British support for <span class="chip chip-rose">Raghunath Rao's</span> bid for the office of Peshwa (chief minister) of the confederacy. The British promised to assist Raghunath Rao and supplied him with <span class="chip chip-blue">2,500 soldiers</span>. The collective armies of the English and Raghunath Rao attacked the Peshwa and ended up being victorious.</p>
+        <p><i class="fa-solid fa-file-signature mr-2 text-orange-400"></i> On <span class="chip chip-blue">6 March 1775</span>, the <span class="chip chip-green">Treaty of Surat</span> was signed but was not approved by the British Calcutta Council. The treaty was invalidated at Pune by Colonel Upton, in which the supremacy of Raghunath was refused, and he was promised only a pension.</p>
+        <p><i class="fa-solid fa-ship mr-2 text-cyan-400"></i> In <span class="chip chip-blue">1777</span>, <span class="chip chip-purple">Nana Phadnis</span> gave the French a port on the west coast, against the treaty with the Calcutta Council. As a result, the armies of the British and Maratha met at <span class="chip chip-rose">Wadgaon</span> on the outskirts of Pune. Here, the British army was beaten by the Marathas and the British surrendered by mid-January <span class="chip chip-blue">1779</span>.</p>
+        <p><i class="fa-solid fa-file-contract mr-2 text-green-400"></i> The Maratha and the British signed the <span class="chip chip-green">Treaty of Wadgaon</span>, in which the Bombay government took hold of all territories conquered by them in 1775. However, this defeat did not stop the British. They repeatedly fought against the Marathas, and in <span class="chip chip-blue">May 1782</span>, the <span class="chip chip-green">Treaty of Salbai</span> was signed.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="second-war">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-green mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-green"><i class="fa-solid fa-2"></i></div>
+        <h2 class="text-2xl font-bold text-white">Second Anglo-Maratha War (1803-05)</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-solid fa-play mr-2 text-green-400"></i> The second war was fought between the British and the Maratha between <span class="chip chip-blue">1803 and 1805</span>. The main reason for the second Maratha war was the defeat of the Peshwa <span class="chip chip-rose">Baji Rao II</span> by the <span class="chip chip-purple">Holkars</span>, one of the leading Maratha clans.</p>
+        <p><i class="fa-solid fa-file-signature mr-2 text-orange-400"></i> The Holkars defeated the Peshwa because he accepted British protection by signing the <span class="chip chip-green">Treaty of Bassein</span> in <span class="chip chip-blue">December 1802</span>. The other Maratha rulers, such as the <span class="chip chip-purple">Scindia of Gwalior</span> and the <span class="chip chip-purple">Bhonsle of Nagpur and Berar</span>, did not accept this, and they declared to fight against the British. As a result, the second Anglo-Maratha war began in <span class="chip chip-blue">1803</span>.</p>
+        <p><i class="fa-solid fa-trophy mr-2 text-yellow-400"></i> In the second Maratha war, the British had the victory, and in the period between <span class="chip chip-blue">1803 and 1805</span>, three most important treaties were signed between the Maratha Empire and the British Empire, which had the British take back many of the Indian territories. These treaties were:</p>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-2 mt-2">
+          <div class="bg-white/[0.03] rounded-xl p-3 border border-white/5 text-center">
+            <span class="chip chip-green">Treaty of Deogaon (1803)</span>
+          </div>
+          <div class="bg-white/[0.03] rounded-xl p-3 border border-white/5 text-center">
+            <span class="chip chip-green">Treaty of Surji-Anjangaon (1803)</span>
+          </div>
+          <div class="bg-white/[0.03] rounded-xl p-3 border border-white/5 text-center">
+            <span class="chip chip-green">Treaty of Rajghat (1805)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="third-war">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-green mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-green"><i class="fa-solid fa-3"></i></div>
+        <h2 class="text-2xl font-bold text-white">Third Anglo-Maratha War (1817-18)</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-solid fa-play mr-2 text-green-400"></i> The main causes that led to the third and final difference between the British and the Marathas:</p>
+        <ul class="space-y-2 text-sm text-white/70 list-none pl-0 ml-4">
+          <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i>Growing desire of the Marathas to get back their lost territories.</li>
+          <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i>Excessive handling over Maratha nobles and chiefs by the British.</li>
+          <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i>Invasion of Maratha territory in the course of operations against <span class="chip chip-purple">Pindari</span> robber bands by the British governor-general, <span class="chip chip-rose">Lord Hastings</span>.</li>
+        </ul>
+        <p><i class="fa-solid fa-crossed-swords mr-2 text-red-400"></i> The war broke out in Maharashtra and neighbouring areas in the year between <span class="chip chip-blue">1817 and 1818</span>. This final war resulted in the <span class="chip chip-rose">complete downfall</span> and the end of the <span class="chip chip-rose">Maratha Empire</span> in India. Almost entire India came under the control of the <span class="chip chip-blue">British East India Company</span>.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider-grad my-8"></div>
+
+  <section id="decline">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-purple mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-purple"><i class="fa-solid fa-chart-line"></i></div>
+        <h2 class="text-2xl font-bold text-white">Decline of Marathas</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-clock mr-2 text-purple-400"></i> The English captured the empire of India not from the Mughals but from the Marathas. After the <span class="chip chip-rose">Aurangzeb's death</span>, the Mughal empire degenerated very quickly. It was broken into pieces, and the Marathas became the most powerful in India among the regional powers. Indeed, there were many independent kingdoms in various parts of India, but they were all terrorised by the Marathas. The Marathas even made the Mughal emperor their pensioner.</p>
+        <p><i class="fa-solid fa-map mr-2 text-purple-400"></i> They ruled over the provinces of <span class="chip chip-blue">Maharashtra</span>, <span class="chip chip-blue">Gujarat</span>, <span class="chip chip-blue">Malwa</span> and <span class="chip chip-blue">Bundelkhand</span> and collected Chauth and Sardeshmukhi from the rulers of Hyderabad Karnataka, Mysore, Rajasthan, Avadh and Bengal. From <span class="chip chip-purple">Punjab</span> in the North to the <span class="chip chip-purple">Cape Comorin</span> in the South and from <span class="chip chip-purple">Gujarat</span> in the West to <span class="chip chip-purple">Bengal</span> in the East, the Marathas enjoyed supremacy.</p>
+        <p><i class="fa-solid fa-triangle-exclamation mr-2 text-yellow-400"></i> Yet, the Maratha power trembled its foundations in its very first confrontation with the English.</p>
+
+        <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5 my-3">
+          <h3 class="text-white font-semibold text-sm mb-3"><i class="fa-solid fa-list mr-2 text-purple-400"></i>Causes of Maratha's Decline</h3>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-2">
+            <div class="bg-white/[0.03] rounded-xl p-3 border border-white/5">
+              <span class="chip chip-rose">Internal Weakness</span>
+              <p class="text-xs text-white/60 mt-1">Structural weaknesses within the Maratha state and society.</p>
+            </div>
+            <div class="bg-white/[0.03] rounded-xl p-3 border border-white/5">
+              <span class="chip chip-orange">Lack of Political Foresight</span>
+              <p class="text-xs text-white/60 mt-1">Inability to see the long-term threat posed by the British.</p>
+            </div>
+            <div class="bg-white/[0.03] rounded-xl p-3 border border-white/5">
+              <span class="chip chip-purple">Incapable Leadership</span>
+              <p class="text-xs text-white/60 mt-1">Weak Peshwas like Baji Rao II lacked strategic vision.</p>
+            </div>
+            <div class="bg-white/[0.03] rounded-xl p-3 border border-white/5">
+              <span class="chip chip-blue">Weakness in Social Organisation</span>
+              <p class="text-xs text-white/60 mt-1">Lack of a unified social structure to support the empire.</p>
+            </div>
+            <div class="bg-white/[0.03] rounded-xl p-3 border border-white/5">
+              <span class="chip chip-cyan">Jagirdari System</span>
+              <p class="text-xs text-white/60 mt-1">The feudal Jagirdari system weakened central authority.</p>
+            </div>
+            <div class="bg-white/[0.03] rounded-xl p-3 border border-white/5">
+              <span class="chip chip-green">British Superior Diplomatic Skills &amp; Systems</span>
+              <p class="text-xs text-white/60 mt-1">The British excelled in diplomacy, divide-and-rule, and modern military organisation.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="conclusion">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-purple mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-purple"><i class="fa-solid fa-flag-checkered"></i></div>
+        <h2 class="text-2xl font-bold text-white">Conclusion</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-star mr-2 text-purple-400"></i> There was a time, especially after the decline of the Mughal empire, when the Maratha was in line to establish an all-India empire. However, the lack of continued unity and cooperation among the Maratha chiefs and the British diplomacy led to the downfall of the Maratha empire.</p>
+        <p><i class="fa-solid fa-quote-left mr-2 text-yellow-400"></i> It is rightly said that the British did not get full control of Indian territories from the Mughals but from the Marathas.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider-grad my-8"></div>
+
+  <div class="glow-card rounded-2xl p-6 accent-indigo mb-6">
+    <div class="flex items-center gap-4 mb-4">
+      <div class="bud-icon bud-icon-indigo"><i class="fa-solid fa-timeline"></i></div>
+      <h2 class="text-xl font-bold text-white">Important Maratha Peshwas — Quick Reference</h2>
+    </div>
+    <div class="overflow-x-auto">
+      <table class="w-full text-sm text-white/80">
+        <thead>
+          <tr class="border-b border-white/10">
+            <th class="text-left py-2 px-3 text-white/50 font-medium">Peshwa</th>
+            <th class="text-left py-2 px-3 text-white/50 font-medium">Tenure</th>
+            <th class="text-left py-2 px-3 text-white/50 font-medium">Key Highlights</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="border-b border-white/5">
+            <td class="py-2 px-3"><span class="chip chip-rose">Balaji Vishwanath</span></td>
+            <td class="py-2 px-3">1713-1720</td>
+            <td class="py-2 px-3 text-white/60">First Peshwa; obtained recognition of Shahu from Farrukh Siyar; won over Kanhoji Angre</td>
+          </tr>
+          <tr class="border-b border-white/5">
+            <td class="py-2 px-3"><span class="chip chip-blue">Baji Rao I</span></td>
+            <td class="py-2 px-3">1720-1740</td>
+            <td class="py-2 px-3 text-white/60">"Thorale"; greatest guerrilla tactician; never lost a battle; Hindu-padpadshahi; shifted capital to Pune; began confederacy system</td>
+          </tr>
+          <tr class="border-b border-white/5">
+            <td class="py-2 px-3"><span class="chip chip-green">Balaji Baji Rao / Nana Saheb</span></td>
+            <td class="py-2 px-3">1740-1761</td>
+            <td class="py-2 px-3 text-white/60">Defeated Alivardi Khan; 1/3rd subcontinent under Marathas; Sangola Agreement 1750; Third Battle of Panipat 1761</td>
+          </tr>
+          <tr class="border-b border-white/5">
+            <td class="py-2 px-3"><span class="chip chip-purple">Madhav Rao I</span></td>
+            <td class="py-2 px-3">1761-1772</td>
+            <td class="py-2 px-3 text-white/60">Restored Maratha fortunes in 11 years; defeated Nizam; brought Shah Alam to Delhi 1772</td>
+          </tr>
+          <tr class="border-b border-white/5">
+            <td class="py-2 px-3"><span class="chip chip-rose">Narayan Rao</span></td>
+            <td class="py-2 px-3">1772-1773</td>
+            <td class="py-2 px-3 text-white/60">Killed on Raghunath Rao's orders in 1773</td>
+          </tr>
+          <tr class="border-b border-white/5">
+            <td class="py-2 px-3"><span class="chip chip-cyan">Sawai Madhav Rao</span></td>
+            <td class="py-2 px-3">1773-1795</td>
+            <td class="py-2 px-3 text-white/60">Managed by Nana Phadnavis & Barbhai Council; Battle of Talegaon 1776; Treaty of Purandhar 1776; Treaty of Salbai 1782</td>
+          </tr>
+          <tr class="border-b border-white/5">
+            <td class="py-2 px-3"><span class="chip chip-orange">Baji Rao II</span></td>
+            <td class="py-2 px-3">1795-1818</td>
+            <td class="py-2 px-3 text-white/60">Last Peshwa; weakest; Treaty of Bassein 1802; defeated in Third Anglo-Maratha War 1818; pensioned off</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="divider-grad my-8"></div>
+
+  <div class="text-center text-white/20 text-xs py-6">
+    <i class="fa-regular fa-copyright mr-1"></i> BPSC Medieval Indian History — <a href="med_ch7_part1.html" class="text-white/30 hover:text-white/60 transition">← Chapter 7 Part 1</a> &middot; <a href="med_ch6_part2.html" class="text-white/30 hover:text-white/60 transition">← Chapter 6 Part 2</a> &middot; <a href="index.html" class="text-white/30 hover:text-white/60 transition">Back to Index →</a>
+  </div>
+</div>
+
+<a id="scrollTopBtn" class="scroll-top" href="#" onclick="window.scrollTo({top:0,behavior:'smooth'});return false">
+  <i class="fa-solid fa-arrow-up"></i>
+</a>
+
+<script>
+window.addEventListener('scroll',function(){
+  var h = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+  var p = (window.scrollY / h) * 100;
+  document.getElementById('progress-bar').style.width = p + '%';
+  document.getElementById('scrollTopBtn').classList.toggle('visible', window.scrollY > 400);
+});
+</script>
+</body>
+</html>

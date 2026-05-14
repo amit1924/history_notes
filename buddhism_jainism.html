@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Buddhism & Jainism — Part 1 | BPSC</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+*{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;background:#0a0a0f;background-image:radial-gradient(ellipse at 20% 50%,rgba(72,0,255,0.05) 0%,transparent 50%),radial-gradient(ellipse at 80% 50%,rgba(255,0,128,0.05) 0%,transparent 50%);min-height:100vh}
+.gradient-text{background:linear-gradient(135deg,#f093fb,#f5576c,#4facfe,#00f2fe,#43e97b);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;background-size:300% 300%;animation:gradientShift 4s ease infinite}
+@keyframes gradientShift{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+.glow-card{background:linear-gradient(145deg,rgba(255,255,255,0.05),rgba(255,255,255,0.02));backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,0.06);transition:all .4s cubic-bezier(.175,.885,.32,1.275)}
+.glow-card:hover{transform:translateY(-4px);border-color:rgba(255,255,255,0.15);box-shadow:0 20px 60px -12px rgba(0,0,0,0.5)}
+.accent-pink{border-left:3px solid #f5576c}.accent-blue{border-left:3px solid #4facfe}.accent-green{border-left:3px solid #43e97b}.accent-purple{border-left:3px solid #a855f7}.accent-orange{border-left:3px solid #fb923c}.accent-cyan{border-left:3px solid #22d3ee}.accent-yellow{border-left:3px solid #fbbf24}.accent-rose{border-left:3px solid #f43f5e}.accent-indigo{border-left:3px solid #6366f1}.accent-emerald{border-left:3px solid #34d399}
+.bud-icon{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:10px;font-size:16px}
+.bud-icon-pink{background:rgba(245,87,108,0.15);color:#f5576c}.bud-icon-blue{background:rgba(79,172,254,0.15);color:#4facfe}.bud-icon-green{background:rgba(67,233,123,0.15);color:#43e97b}.bud-icon-purple{background:rgba(168,85,247,0.15);color:#a855f7}.bud-icon-orange{background:rgba(251,146,60,0.15);color:#fb923c}.bud-icon-cyan{background:rgba(34,211,238,0.15);color:#22d3ee}.bud-icon-yellow{background:rgba(251,191,36,0.15);color:#fbbf24}.bud-icon-rose{background:rgba(244,63,94,0.15);color:#f43f5e}.bud-icon-indigo{background:rgba(99,102,241,0.15);color:#6366f1}.bud-icon-emerald{background:rgba(52,211,153,0.15);color:#34d399}
+.faq-checkbox{display:none}
+.faq-content{max-height:0;overflow:hidden;transition:max-height .5s ease,opacity .4s ease;opacity:0}
+.faq-checkbox:checked~.faq-content{max-height:5000px;opacity:1}
+.faq-checkbox:checked~.faq-toggle .fa-chevron-down{transform:rotate(180deg)}
+.faq-toggle{cursor:pointer;user-select:none}
+.faq-toggle .fa-chevron-down{transition:transform .4s ease}
+.chip{display:inline-block;padding:.2rem .7rem;border-radius:999px;font-size:.7rem;font-weight:600;letter-spacing:.02em}
+.chip-pink{background:rgba(245,87,108,0.15);color:#f5576c;border:1px solid rgba(245,87,108,0.25)}
+.chip-blue{background:rgba(79,172,254,0.15);color:#4facfe;border:1px solid rgba(79,172,254,0.25)}
+.chip-green{background:rgba(67,233,123,0.15);color:#43e97b;border:1px solid rgba(67,233,123,0.25)}
+.chip-purple{background:rgba(168,85,247,0.15);color:#a855f7;border:1px solid rgba(168,85,247,0.25)}
+.chip-orange{background:rgba(251,146,60,0.15);color:#fb923c;border:1px solid rgba(251,146,60,0.25)}
+.chip-cyan{background:rgba(34,211,238,0.15);color:#22d3ee;border:1px solid rgba(34,211,238,0.25)}
+.chip-yellow{background:rgba(251,191,36,0.15);color:#fbbf24;border:1px solid rgba(251,191,36,0.25)}
+.chip-rose{background:rgba(244,63,94,0.15);color:#f43f5e;border:1px solid rgba(244,63,94,0.25)}
+.chip-emerald{background:rgba(52,211,153,0.15);color:#34d399;border:1px solid rgba(52,211,153,0.25)}
+.divider-grad{height:2px;background:linear-gradient(90deg,transparent,rgba(255,255,255,0.1),transparent)}
+.prog-bar{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,#f5576c,#4facfe,#43e97b,#a855f7,#fbbf24);background-size:200% 100%;animation:shimmer 2s linear infinite;z-index:9999;transition:width .3s ease}
+@keyframes shimmer{0%{background-position:0% 0%}100%{background-position:200% 0%}}
+.toc-link{color:rgba(255,255,255,0.6);transition:all .3s ease;font-size:.85rem;padding:.3rem .75rem;border-radius:6px}
+.toc-link:hover{color:#fff;background:rgba(255,255,255,0.05)}
+::-webkit-scrollbar{width:6px}::-webkit-scrollbar-track{background:#0a0a0f}::-webkit-scrollbar-thumb{background:rgba(255,255,255,0.1);border-radius:3px}
+.floating-btn{position:fixed;bottom:24px;right:24px;width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,#667eea,#764ba2);color:white;display:flex;align-items:center;justify-content:center;font-size:18px;box-shadow:0 8px 32px rgba(102,126,234,0.4);z-index:999;transition:all .3s ease;opacity:0;transform:translateY(20px);pointer-events:none}
+.floating-btn.visible{opacity:1;transform:translateY(0);pointer-events:auto}
+.floating-btn:hover{transform:translateY(-4px);box-shadow:0 12px 40px rgba(102,126,234,0.6)}
+</style>
+</head>
+<body>
+<div id="progressBar" class="prog-bar" style="width:0%"></div>
+<button id="scrollTopBtn" class="floating-btn" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Scroll to top"><i class="fas fa-arrow-up"></i></button>
+<div class="max-w-4xl mx-auto px-4 sm:px-6 py-6 sm:py-10 relative">
+
+<div class="text-center mb-8 sm:mb-12 pt-4 sm:pt-8">
+<div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs text-gray-400 mb-4 sm:mb-6"><i class="fas fa-dharmachakra text-orange-400"></i><span>BPSC Ancient Indian History</span></div>
+<h1 class="text-3xl sm:text-5xl md:text-6xl font-black leading-tight mb-4"><span class="gradient-text">Buddhism &amp;<br class="sm:hidden"> Jainism — Part 1</span></h1>
+<p class="text-gray-400 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed"><i class="fas fa-quote-left text-orange-400/60 mr-2"></i>Rise of new religious identities, life of Buddha, teachings, councils &amp; art<i class="fas fa-quote-right text-orange-400/60 ml-2"></i></p>
+<div class="flex flex-wrap justify-center gap-3 mt-5 text-xs">
+<span class="chip chip-orange"><i class="fas fa-dharmachakra mr-1"></i> 563 BCE</span>
+<span class="chip chip-blue"><i class="fas fa-crown mr-1"></i> 4 Noble Truths</span>
+<span class="chip chip-green"><i class="fas fa-road mr-1"></i> Eightfold Path</span>
+<span class="chip chip-purple"><i class="fas fa-building mr-1"></i> 4 Councils</span>
+<span class="chip chip-pink"><i class="fas fa-pray mr-1"></i> Mahayana &amp; Hinayana</span>
+</div>
+</div>
+
+<div class="mb-8">
+<div class="glow-card rounded-2xl p-4 sm:p-6 accent-indigo">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-indigo"><i class="fas fa-list"></i></div><h2 class="text-lg sm:text-xl font-bold text-white"><i class="fas fa-bars mr-2 text-indigo-400"></i>Table of Contents</h2></div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5 text-sm">
+<a href="#intro" class="toc-link"><i class="fas fa-globe w-5 text-orange-400"></i> Rise of New Religions</a>
+<a href="#buddha-life" class="toc-link"><i class="fas fa-child w-5 text-amber-400"></i> Early Life of Buddha</a>
+<a href="#renunciation" class="toc-link"><i class="fas fa-walking w-5 text-yellow-400"></i> Renunciation &amp; Enlightenment</a>
+<a href="#sermon" class="toc-link"><i class="fas fa-bullhorn w-5 text-green-400"></i> First Sermon &amp; Sangha</a>
+<a href="#teachings" class="toc-link"><i class="fas fa-book w-5 text-blue-400"></i> Teachings of Buddha</a>
+<a href="#sites" class="toc-link"><i class="fas fa-map-marker-alt w-5 text-cyan-400"></i> Buddhist Sites</a>
+<a href="#stupas" class="toc-link"><i class="fas fa-archway w-5 text-purple-400"></i> Stupas &amp; Art</a>
+<a href="#councils" class="toc-link"><i class="fas fa-gavel w-5 text-rose-400"></i> Buddhist Councils</a>
+<a href="#sects" class="toc-link"><i class="fas fa-code-branch w-5 text-pink-400"></i> Buddhist Sects</a>
+<a href="#oneliners" class="toc-link"><i class="fas fa-star w-5 text-yellow-400"></i> BPSC One-Liners</a>
+</div>
+</div>
+</div>
+
+<section id="intro">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-orange">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-orange"><i class="fas fa-globe"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-orange-400">🌍</span> Rise of New Religious Identities</h2></div>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-4">
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-orange-300 font-bold text-xs sm:text-sm"><i class="fas fa-clock mr-2"></i>Time</h4><p class="text-gray-400 text-xs">Mid-1st millennium BCE</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-orange-300 font-bold text-xs sm:text-sm"><i class="fas fa-user-graduate mr-2"></i>Important Thinkers of the World</h4><p class="text-gray-400 text-xs"><span class="text-yellow-300">Iran:</span> Zarathustra &nbsp; <span class="text-yellow-300">China:</span> Confucius &nbsp; <span class="text-yellow-300">Greece:</span> Socrates, Plato, Aristotle &nbsp; <span class="text-yellow-300">India:</span> Mahavira, Gautama Buddha</p></div>
+</div>
+
+<div>
+<input type="checkbox" id="causes" class="faq-checkbox">
+<label for="causes" class="faq-toggle flex items-center justify-between p-3 sm:p-4 rounded-xl bg-white/5 border border-white/5 hover:border-orange-500/30 transition-all">
+<div class="flex items-center gap-3"><div class="bud-icon bud-icon-orange"><i class="fas fa-question-circle"></i></div><div><h3 class="text-white font-bold text-sm sm:text-base">Causes for Rise of New Religions</h3></div></div>
+<i class="fas fa-chevron-down text-gray-500 transition-transform duration-300"></i>
+</label>
+<div class="faq-content"><div class="bg-white/[0.03] rounded-xl p-4 space-y-2">
+<p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-orange-400 mr-2"></i>Reaction against Brahmanical dominance</p>
+<p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-orange-400 mr-2"></i>Opposition to costly sacrifices</p>
+<p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-orange-400 mr-2"></i>Need for protection of cattle</p>
+<p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-orange-400 mr-2"></i>Support from Vaishyas &amp; merchants</p>
+<p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-orange-400 mr-2"></i>Simpler teachings attracted masses</p>
+</div></div>
+</div>
+</div>
+</section>
+
+<section id="buddha-life" class="mt-6">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-amber">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-yellow"><i class="fas fa-child"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-amber-400">☸️</span> Early Life of Buddha</h2></div>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-4">
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-amber-300 font-bold text-xs sm:text-sm"><i class="fas fa-tag mr-2"></i>Original Name</h4><p class="text-gray-400 text-xs"><span class="text-yellow-300">Siddhartha Gautama</span></p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-amber-300 font-bold text-xs sm:text-sm"><i class="fas fa-calendar mr-2"></i>Birth</h4><p class="text-gray-400 text-xs">Year: 563 BCE &nbsp; Day: Vaishakha Purnima</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-amber-300 font-bold text-xs sm:text-sm"><i class="fas fa-map-pin mr-2"></i>Birth Place</h4><p class="text-gray-400 text-xs"><span class="text-yellow-300">Lumbini</span> — Near Kapilavastu (Nepal)</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-amber-300 font-bold text-xs sm:text-sm"><i class="fas fa-crown mr-2"></i>Father</h4><p class="text-gray-400 text-xs"><span class="text-white">Suddhodhana</span> — Chief of Sakya clan</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-amber-300 font-bold text-xs sm:text-sm"><i class="fas fa-crown mr-2"></i>Mother</h4><p class="text-gray-400 text-xs"><span class="text-white">Mahamaya</span> — Died 7 days after Buddha's birth</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-amber-300 font-bold text-xs sm:text-sm"><i class="fas fa-female mr-2"></i>Foster Mother</h4><p class="text-gray-400 text-xs"><span class="text-white">Gautami</span></p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-amber-300 font-bold text-xs sm:text-sm"><i class="fas fa-tags mr-2"></i>Other Names</h4><p class="text-gray-400 text-xs"><span class="text-white">Sakyamuni</span> (sage of Sakya), <span class="text-white">Tathagata</span></p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-amber-300 font-bold text-xs sm:text-sm"><i class="fas fa-eye mr-2"></i>Prediction at Birth</h4><p class="text-gray-400 text-xs">Brahmanas saw 32 marks of Mahapurusha. Prediction: World conqueror or Great renouncer.</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5 sm:col-span-2"><h4 class="text-amber-300 font-bold text-xs sm:text-sm"><i class="fas fa-ring mr-2"></i>Marriage</h4><p class="text-gray-400 text-xs">Married at age 16 &nbsp; Wife: <span class="text-white">Yashodhara</span> &nbsp; Son: <span class="text-white">Rahula</span></p></div>
+</div>
+</div>
+</section>
+
+<section id="renunciation" class="mt-6">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-yellow">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-yellow"><i class="fas fa-walking"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-yellow-400">🚶</span> Renunciation &amp; Enlightenment</h2></div>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-4">
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-yellow-300 font-bold text-xs sm:text-sm"><i class="fas fa-door-open mr-2"></i>Great Renunciation</h4><p class="text-gray-400 text-xs">Age 29 years. Left palace with: <span class="text-white">Channa</span> (charioteer) &amp; <span class="text-white">Kanthaka</span> (horse). Event: <span class="text-yellow-300">Mahabhinishkramana</span></p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-yellow-300 font-bold text-xs sm:text-sm"><i class="fas fa-eye mr-2"></i>Four Sights</h4><p class="text-gray-400 text-xs">Old man, Sick man, Dead body, Ascetic</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-yellow-300 font-bold text-xs sm:text-sm"><i class="fas fa-chalkboard-teacher mr-2"></i>Teachers</h4><p class="text-gray-400 text-xs"><span class="text-white">Alara Kalama</span> &amp; <span class="text-white">Uddaka Ramaputta</span></p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-yellow-300 font-bold text-xs sm:text-sm"><i class="fas fa-cup mr-2"></i>Sujata Episode</h4><p class="text-gray-400 text-xs">Sujata offered: milk-rice to Buddha</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-yellow-300 font-bold text-xs sm:text-sm"><i class="fas fa-lightbulb mr-2"></i>Enlightenment</h4><p class="text-gray-400 text-xs">Age <span class="text-yellow-300">35 years</span>. Place: <span class="text-white">Uruvela</span> (Gaya, Bihar) on banks of <span class="text-white">Niranjana River</span>. Tree: <span class="text-yellow-300">Bodhi Tree</span> (Peepal). Became: <span class="text-yellow-300">Buddha</span> ("Enlightened One")</p></div>
+</div>
+</div>
+</section>
+
+<section id="sermon" class="mt-6">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-green">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-green"><i class="fas fa-bullhorn"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-green-400">🦌</span> First Sermon &amp; Sangha</h2></div>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-4">
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-green-300 font-bold text-xs sm:text-sm"><i class="fas fa-map-pin mr-2"></i>Place</h4><p class="text-gray-400 text-xs"><span class="text-yellow-300">Sarnath</span> — Deer Park</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-green-300 font-bold text-xs sm:text-sm"><i class="fas fa-cog mr-2"></i>Dhammachakra Pravartana</h4><p class="text-gray-400 text-xs">Meaning: Turning the wheel of Dharma</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-green-300 font-bold text-xs sm:text-sm"><i class="fas fa-users mr-2"></i>First Disciples</h4><p class="text-gray-400 text-xs">Five ascetics became: <span class="text-yellow-300">Arhats</span></p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-green-300 font-bold text-xs sm:text-sm"><i class="fas fa-people-group mr-2"></i>Sangha</h4><p class="text-gray-400 text-xs">Organization of: monks &amp; nuns</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-green-300 font-bold text-xs sm:text-sm"><i class="fas fa-female mr-2"></i>First Bhikkhuni</h4><p class="text-gray-400 text-xs"><span class="text-white">Mahapajapati Gotami</span></p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-green-300 font-bold text-xs sm:text-sm"><i class="fas fa-skull mr-2"></i>Mahaparinirvana</h4><p class="text-gray-400 text-xs">Age 80 years &nbsp; Place: <span class="text-yellow-300">Kusinara</span> (Malla region)</p></div>
+</div>
+
+<div class="bg-white/5 rounded-xl p-4 border border-white/5">
+<h4 class="text-green-300 font-bold text-xs sm:text-sm"><i class="fas fa-quote-right mr-2"></i>Last Words</h4>
+<p class="text-gray-400 text-xs italic">"All composite things decay, strive diligently."</p>
+</div>
+</div>
+</section>
+
+<section id="teachings" class="mt-6">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-blue">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-blue"><i class="fas fa-book"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-blue-400">📖</span> Teachings of Buddha</h2></div>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-4">
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-blue-300 font-bold text-xs sm:text-sm"><i class="fas fa-globe mr-2"></i>Nature of World</h4><p class="text-gray-400 text-xs"><span class="text-yellow-300">Anicca</span> = Impermanence &nbsp; <span class="text-yellow-300">Anatta</span> = No soul</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-blue-300 font-bold text-xs sm:text-sm"><i class="fas fa-times-circle mr-2"></i>Buddha Rejected</h4><p class="text-gray-400 text-xs">God concept &amp; Permanent soul (Atman)</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-blue-300 font-bold text-xs sm:text-sm"><i class="fas fa-redo mr-2"></i>Buddha Accepted</h4><p class="text-gray-400 text-xs">Rebirth, Karma, Transmigration</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-blue-300 font-bold text-xs sm:text-sm"><i class="fas fa-scale-balanced mr-2"></i>Karma in Buddhism</h4><p class="text-gray-400 text-xs">Depends mainly on: <span class="text-yellow-300">intention</span></p></div>
+</div>
+
+<div>
+<input type="checkbox" id="noble-truths" class="faq-checkbox">
+<label for="noble-truths" class="faq-toggle flex items-center justify-between p-3 sm:p-4 rounded-xl bg-white/5 border border-white/5 hover:border-blue-500/30 transition-all">
+<div class="flex items-center gap-3"><div class="bud-icon bud-icon-blue"><i class="fas fa-list"></i></div><div><h3 class="text-white font-bold text-sm sm:text-base">☸️ Four Noble Truths</h3></div></div>
+<i class="fas fa-chevron-down text-gray-500 transition-transform duration-300"></i>
+</label>
+<div class="faq-content"><div class="bg-white/[0.03] rounded-xl p-4 space-y-2">
+<p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-blue-400 mr-2"></i>Truth of suffering</p>
+<p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-blue-400 mr-2"></i>Cause of suffering</p>
+<p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-blue-400 mr-2"></i>End of suffering</p>
+<p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-blue-400 mr-2"></i>Path leading to end of suffering</p>
+</div></div>
+</div>
+
+<div class="mt-3">
+<input type="checkbox" id="eightfold" class="faq-checkbox">
+<label for="eightfold" class="faq-toggle flex items-center justify-between p-3 sm:p-4 rounded-xl bg-white/5 border border-white/5 hover:border-blue-500/30 transition-all">
+<div class="flex items-center gap-3"><div class="bud-icon bud-icon-blue"><i class="fas fa-road"></i></div><div><h3 class="text-white font-bold text-sm sm:text-base">🛤️ Noble Eightfold Path</h3></div></div>
+<i class="fas fa-chevron-down text-gray-500 transition-transform duration-300"></i>
+</label>
+<div class="faq-content"><div class="bg-white/[0.03] rounded-xl p-4">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+<div class="bg-white/5 rounded-lg p-2"><span class="text-blue-300 text-xs font-medium">Right</span><span class="text-gray-400 text-xs ml-2">Understanding</span></div>
+<div class="bg-white/5 rounded-lg p-2"><span class="text-blue-300 text-xs font-medium">Right</span><span class="text-gray-400 text-xs ml-2">Thought</span></div>
+<div class="bg-white/5 rounded-lg p-2"><span class="text-blue-300 text-xs font-medium">Right</span><span class="text-gray-400 text-xs ml-2">Speech</span></div>
+<div class="bg-white/5 rounded-lg p-2"><span class="text-blue-300 text-xs font-medium">Right</span><span class="text-gray-400 text-xs ml-2">Action</span></div>
+<div class="bg-white/5 rounded-lg p-2"><span class="text-blue-300 text-xs font-medium">Right</span><span class="text-gray-400 text-xs ml-2">Livelihood</span></div>
+<div class="bg-white/5 rounded-lg p-2"><span class="text-blue-300 text-xs font-medium">Right</span><span class="text-gray-400 text-xs ml-2">Effort</span></div>
+<div class="bg-white/5 rounded-lg p-2"><span class="text-blue-300 text-xs font-medium">Right</span><span class="text-gray-400 text-xs ml-2">Mindfulness</span></div>
+<div class="bg-white/5 rounded-lg p-2"><span class="text-blue-300 text-xs font-medium">Right</span><span class="text-gray-400 text-xs ml-2">Concentration</span></div>
+</div>
+</div></div>
+</div>
+
+<div class="mt-3 bg-white/5 rounded-xl p-4 border border-white/5">
+<h4 class="text-blue-300 font-bold text-xs sm:text-sm"><i class="fas fa-om mr-2"></i>Nirvana</h4>
+<p class="text-gray-400 text-xs">End of: desire, greed, attachment, hatred, ego. <span class="text-yellow-300">Not physical death.</span></p>
+</div>
+
+<div class="mt-3 bg-white/5 rounded-xl p-4 border border-white/5">
+<h4 class="text-blue-300 font-bold text-xs sm:text-sm"><i class="fas fa-user mr-2"></i>Followers — Monks (Bhikkhus)</h4>
+<p class="text-gray-400 text-xs">Lifestyle: Lived on alms, Simple living</p>
+</div>
+</div>
+</section>
+
+<section id="sites" class="mt-6">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-cyan">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-cyan"><i class="fas fa-map-marker-alt"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-cyan-400">🏺</span> Important Buddhist Sites</h2></div>
+
+<div class="overflow-x-auto mb-3">
+<table class="w-full text-xs sm:text-sm text-gray-300 border-collapse">
+<thead><tr class="border-b border-white/10"><th class="text-left py-2 pr-3 text-cyan-300 font-medium">Place</th><th class="text-left py-2 text-cyan-300 font-medium">Importance</th></tr></thead>
+<tbody>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Lumbini</td><td class="py-2 text-gray-400">Birth</td></tr>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Bodh Gaya</td><td class="py-2 text-gray-400">Enlightenment</td></tr>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Sarnath</td><td class="py-2 text-gray-400">First Sermon</td></tr>
+<tr><td class="py-2 pr-3 text-white">Kushinagar</td><td class="py-2 text-gray-400">Nirvana</td></tr>
+</tbody></table>
+</div>
+<div class="bg-white/5 rounded-xl p-3 border border-white/5">
+<p class="text-gray-400 text-xs"><i class="fas fa-asterisk text-cyan-400 mr-1"></i>Ashoka erected pillar at: <span class="text-yellow-300">Lumbini</span></p>
+</div>
+</div>
+</section>
+
+<section id="stupas" class="mt-6">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-purple">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-purple"><i class="fas fa-archway"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-purple-400">🏺</span> Stupas &amp; Buddhist Art</h2></div>
+
+<div>
+<input type="checkbox" id="stupas-detail" class="faq-checkbox">
+<label for="stupas-detail" class="faq-toggle flex items-center justify-between p-3 sm:p-4 rounded-xl bg-white/5 border border-white/5 hover:border-purple-500/30 transition-all">
+<div class="flex items-center gap-3"><div class="bud-icon bud-icon-purple"><i class="fas fa-archway"></i></div><div><h3 class="text-white font-bold text-sm sm:text-base">🏗️ Stupa Structure &amp; Purpose</h3></div></div>
+<i class="fas fa-chevron-down text-gray-500 transition-transform duration-300"></i>
+</label>
+<div class="faq-content"><div class="bg-white/[0.03] rounded-xl p-4 space-y-3">
+<p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-purple-400 mr-2"></i>Why Built: To preserve relics of Buddha</p>
+<p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-purple-400 mr-2"></i>Ashokavadana: Ashoka distributed Buddha relics, built stupas</p>
+<div class="overflow-x-auto"><table class="w-full text-xs sm:text-sm text-gray-300 border-collapse">
+<thead><tr class="border-b border-white/10"><th class="text-left py-2 pr-3 text-purple-300 font-medium">Part</th><th class="text-left py-2 text-purple-300 font-medium">Meaning</th></tr></thead>
+<tbody>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Anda</td><td class="py-2 text-gray-400">Semi-circular mound</td></tr>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Harmika</td><td class="py-2 text-gray-400">Abode of gods</td></tr>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Yashti</td><td class="py-2 text-gray-400">Central mast</td></tr>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Chhatri</td><td class="py-2 text-gray-400">Umbrella</td></tr>
+<tr><td class="py-2 pr-3 text-white">Railing</td><td class="py-2 text-gray-400">Sacred boundary</td></tr>
+</tbody></table></div>
+</div></div>
+</div>
+
+<div class="mt-3">
+<input type="checkbox" id="art-motifs" class="faq-checkbox">
+<label for="art-motifs" class="faq-toggle flex items-center justify-between p-3 sm:p-4 rounded-xl bg-white/5 border border-white/5 hover:border-purple-500/30 transition-all">
+<div class="flex items-center gap-3"><div class="bud-icon bud-icon-purple"><i class="fas fa-palette"></i></div><div><h3 class="text-white font-bold text-sm sm:text-base">🎨 Buddhist Art Motifs</h3></div></div>
+<i class="fas fa-chevron-down text-gray-500 transition-transform duration-300"></i>
+</label>
+<div class="faq-content"><div class="bg-white/[0.03] rounded-xl p-4 space-y-3">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+<div class="bg-white/5 rounded-xl p-3 border border-white/5"><h4 class="text-purple-300 font-bold text-xs"><i class="fas fa-snake mr-2"></i>Naga &amp; Nagi</h4><p class="text-gray-400 text-xs">Symbolized fertility, water, protection</p></div>
+<div class="bg-white/5 rounded-xl p-3 border border-white/5"><h4 class="text-purple-300 font-bold text-xs"><i class="fas fa-tree mr-2"></i>Yaksha &amp; Yakshini</h4><p class="text-gray-400 text-xs">Nature spirits representing prosperity &amp; protection</p></div>
+</div>
+<div class="bg-white/5 rounded-xl p-3 border border-white/5 mt-2">
+<h4 class="text-purple-300 font-bold text-xs"><i class="fas fa-book-open mr-2"></i>Jataka Tales</h4>
+<p class="text-gray-400 text-xs">Stories of Buddha's previous births. Teachings: Honesty, Kindness, Generosity.</p>
+</div>
+</div></div>
+</div>
+
+<div class="mt-3">
+<input type="checkbox" id="mudras" class="faq-checkbox">
+<label for="mudras" class="faq-toggle flex items-center justify-between p-3 sm:p-4 rounded-xl bg-white/5 border border-white/5 hover:border-purple-500/30 transition-all">
+<div class="flex items-center gap-3"><div class="bud-icon bud-icon-purple"><i class="fas fa-hand-paper"></i></div><div><h3 class="text-white font-bold text-sm sm:text-base">🙏 Important Mudras</h3></div></div>
+<i class="fas fa-chevron-down text-gray-500 transition-transform duration-300"></i>
+</label>
+<div class="faq-content"><div class="bg-white/[0.03] rounded-xl p-4">
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-2">
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><h4 class="text-purple-300 font-bold text-xs">Bhumisparsha</h4><p class="text-gray-400 text-xs">Enlightenment</p></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><h4 class="text-purple-300 font-bold text-xs">Abhaya</h4><p class="text-gray-400 text-xs">Fearlessness</p></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><h4 class="text-purple-300 font-bold text-xs">Mara Vijaya</h4><p class="text-gray-400 text-xs">Victory over evil</p></div>
+</div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5 mt-2">
+<h4 class="text-purple-300 font-bold text-xs"><i class="fas fa-dharmachakra mr-2"></i>Dharma Chakra</h4>
+<p class="text-gray-400 text-xs">Symbol of Buddhist teachings — Wheel of Dharma</p>
+</div>
+</div></div>
+</div>
+</div>
+</section>
+
+<section id="councils" class="mt-6">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-rose">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-rose"><i class="fas fa-gavel"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-rose-400">🏛️</span> Buddhist Councils</h2></div>
+
+<div class="overflow-x-auto">
+<table class="w-full text-xs sm:text-sm text-gray-300 border-collapse">
+<thead><tr class="border-b border-white/10"><th class="text-left py-2 pr-2 text-rose-300 font-medium">#</th><th class="text-left py-2 pr-2 text-rose-300 font-medium">Patron</th><th class="text-left py-2 pr-2 text-rose-300 font-medium">Year</th><th class="text-left py-2 pr-2 text-rose-300 font-medium">Place</th><th class="text-left py-2 text-rose-300 font-medium">President / Work</th></tr></thead>
+<tbody>
+<tr class="border-b border-white/5"><td class="py-2 pr-2 text-white">1st</td><td class="py-2 pr-2 text-gray-400">Ajatashatru</td><td class="py-2 pr-2 text-gray-400">483 BCE</td><td class="py-2 pr-2 text-gray-400">Rajagriha</td><td class="py-2 text-gray-400">Mahakassapa. Ananda → Sutta Pitaka, Mahakassapa → Vinaya Pitaka</td></tr>
+<tr class="border-b border-white/5"><td class="py-2 pr-2 text-white">2nd</td><td class="py-2 pr-2 text-gray-400">Kalasoka</td><td class="py-2 pr-2 text-gray-400">383 BCE</td><td class="py-2 pr-2 text-gray-400">Vaishali</td><td class="py-2 text-gray-400">Sabakami</td></tr>
+<tr class="border-b border-white/5"><td class="py-2 pr-2 text-white">3rd</td><td class="py-2 pr-2 text-gray-400">Ashoka</td><td class="py-2 pr-2 text-gray-400">250 BCE</td><td class="py-2 pr-2 text-gray-400">Pataliputra</td><td class="py-2 text-gray-400">Moggaliputta Tissa. Abhidhamma Pitaka composed</td></tr>
+<tr><td class="py-2 pr-2 text-white">4th</td><td class="py-2 pr-2 text-gray-400">Kanishka</td><td class="py-2 pr-2 text-gray-400">72 AD</td><td class="py-2 pr-2 text-gray-400">Kundalvana (Kashmir)</td><td class="py-2 text-gray-400">Vasumitra &amp; Ashvaghosha</td></tr>
+</tbody></table>
+</div>
+</div>
+</section>
+
+<section id="sects" class="mt-6">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-pink">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-pink"><i class="fas fa-code-branch"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-pink-400">☸️</span> Buddhist Sects &amp; Symbols</h2></div>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-4">
+<div class="bg-white/5 rounded-xl p-4 border border-yellow-500/20"><h4 class="text-yellow-300 font-bold text-xs sm:text-sm"><i class="fas fa-sun mr-2"></i>Mahayana</h4><p class="text-gray-400 text-xs">Idol worship, Rituals, Bodhisattva concept, Buddha treated as God, Sanskrit texts</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-blue-500/20"><h4 class="text-blue-300 font-bold text-xs sm:text-sm"><i class="fas fa-moon mr-2"></i>Hinayana</h4><p class="text-gray-400 text-xs">Original teachings of Buddha, Simpler practices, Pali scriptures</p></div>
+</div>
+
+<div>
+<input type="checkbox" id="symbols" class="faq-checkbox">
+<label for="symbols" class="faq-toggle flex items-center justify-between p-3 sm:p-4 rounded-xl bg-white/5 border border-white/5 hover:border-pink-500/30 transition-all">
+<div class="flex items-center gap-3"><div class="bud-icon bud-icon-pink"><i class="fas fa-icons"></i></div><div><h3 class="text-white font-bold text-sm sm:text-base">🎨 Symbols of Buddha</h3></div></div>
+<i class="fas fa-chevron-down text-gray-500 transition-transform duration-300"></i>
+</label>
+<div class="faq-content"><div class="bg-white/[0.03] rounded-xl p-4">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-yellow-300 font-medium text-xs">Lotus &amp; Bull</span><span class="text-gray-400 text-xs ml-2">Birth</span></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-yellow-300 font-medium text-xs">Horse</span><span class="text-gray-400 text-xs ml-2">Renunciation</span></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-yellow-300 font-medium text-xs">Bodhi Tree</span><span class="text-gray-400 text-xs ml-2">Enlightenment</span></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-yellow-300 font-medium text-xs">Dharmachakra</span><span class="text-gray-400 text-xs ml-2">First Sermon</span></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5 sm:col-span-2"><span class="text-yellow-300 font-medium text-xs">Footprints</span><span class="text-gray-400 text-xs ml-2">Nirvana</span></div>
+</div>
+</div></div>
+</div>
+</div>
+</section>
+
+<div class="divider-grad my-6 sm:my-8"></div>
+
+<section id="oneliners">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-yellow border-2 border-yellow-500/20">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-yellow"><i class="fas fa-star"></i></div><h2 class="text-xl sm:text-2xl font-bold"><span class="gradient-text">🎯 Super Important BPSC One-Liners</span></h2></div>
+<p class="text-gray-400 text-xs sm:text-sm mb-4"><i class="fas fa-exclamation-triangle text-yellow-400 mr-2"></i>Most frequently asked in BPSC Prelims &amp; Mains</p>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2 sm:gap-3">
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Buddha born at</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Lumbini</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Buddha's father</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Suddhodana</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Buddha's wife</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Yashodhara</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Buddha's son</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Rahula</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Great Renunciation</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Mahabhinishkramana</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Enlightenment place</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Bodh Gaya</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">River near enlightenment</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Niranjana</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">First sermon place</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Sarnath</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Buddha died at</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Kusinara</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">First woman disciple</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Mahapajapati Gotami</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Four Noble Truths</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Core Buddhist teaching</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Eightfold Path</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Path to Nirvana</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">No soul doctrine</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Anatta</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Impermanence doctrine</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Anicca</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">First Buddhist Council</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Rajagriha</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Third Buddhist Council patron</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Ashoka</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Fourth Buddhist Council patron</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Kanishka</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Mahayana uses</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Sanskrit</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Hinayana uses</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Pali</span></div>
+</div>
+</div>
+</section>
+
+<div class="divider-grad my-6 sm:my-8"></div>
+
+<footer class="text-center py-6 text-gray-500 text-xs sm:text-sm">
+<i class="fas fa-dharmachakra text-orange-400 mr-2"></i>BPSC Ancient Indian History — Buddhism &amp; Jainism: Part 1
+<p class="mt-1 text-gray-600">📚 All content preserved from original notes. Interactive UI powered by Tailwind CSS &amp; Font Awesome.</p>
+</footer>
+</div>
+
+<script>
+window.onscroll=function(){var e=document.documentElement.scrollTop||document.body.scrollTop,t=document.documentElement.scrollHeight-document.documentElement.clientHeight;document.getElementById("progressBar").style.width=e/t*100+"%";document.getElementById("scrollTopBtn").classList.toggle("visible",e>300)};
+document.querySelectorAll('.faq-checkbox').forEach(function(e){e.addEventListener('change',function(){if(this.checked){document.querySelectorAll('.faq-checkbox').forEach(function(e){if(e!==this)e.checked=false},this)}})});
+</script>
+</body>
+</html>

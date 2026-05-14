@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Buddhism & Jainism — Part 2 | BPSC</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+*{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;background:#0a0a0f;background-image:radial-gradient(ellipse at 20% 50%,rgba(72,0,255,0.05) 0%,transparent 50%),radial-gradient(ellipse at 80% 50%,rgba(255,0,128,0.05) 0%,transparent 50%);min-height:100vh}
+.gradient-text{background:linear-gradient(135deg,#f093fb,#f5576c,#4facfe,#00f2fe,#43e97b);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;background-size:300% 300%;animation:gradientShift 4s ease infinite}
+@keyframes gradientShift{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+.glow-card{background:linear-gradient(145deg,rgba(255,255,255,0.05),rgba(255,255,255,0.02));backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,0.06);transition:all .4s cubic-bezier(.175,.885,.32,1.275)}
+.glow-card:hover{transform:translateY(-4px);border-color:rgba(255,255,255,0.15);box-shadow:0 20px 60px -12px rgba(0,0,0,0.5)}
+.accent-pink{border-left:3px solid #f5576c}.accent-blue{border-left:3px solid #4facfe}.accent-green{border-left:3px solid #43e97b}.accent-purple{border-left:3px solid #a855f7}.accent-orange{border-left:3px solid #fb923c}.accent-cyan{border-left:3px solid #22d3ee}.accent-yellow{border-left:3px solid #fbbf24}.accent-rose{border-left:3px solid #f43f5e}.accent-indigo{border-left:3px solid #6366f1}.accent-emerald{border-left:3px solid #34d399}
+.bud-icon{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:10px;font-size:16px}
+.bud-icon-pink{background:rgba(245,87,108,0.15);color:#f5576c}.bud-icon-blue{background:rgba(79,172,254,0.15);color:#4facfe}.bud-icon-green{background:rgba(67,233,123,0.15);color:#43e97b}.bud-icon-purple{background:rgba(168,85,247,0.15);color:#a855f7}.bud-icon-orange{background:rgba(251,146,60,0.15);color:#fb923c}.bud-icon-cyan{background:rgba(34,211,238,0.15);color:#22d3ee}.bud-icon-yellow{background:rgba(251,191,36,0.15);color:#fbbf24}.bud-icon-rose{background:rgba(244,63,94,0.15);color:#f43f5e}.bud-icon-indigo{background:rgba(99,102,241,0.15);color:#6366f1}.bud-icon-emerald{background:rgba(52,211,153,0.15);color:#34d399}
+.faq-checkbox{display:none}
+.faq-content{max-height:0;overflow:hidden;transition:max-height .5s ease,opacity .4s ease;opacity:0}
+.faq-checkbox:checked~.faq-content{max-height:5000px;opacity:1}
+.faq-checkbox:checked~.faq-toggle .fa-chevron-down{transform:rotate(180deg)}
+.faq-toggle{cursor:pointer;user-select:none}
+.faq-toggle .fa-chevron-down{transition:transform .4s ease}
+.chip{display:inline-block;padding:.2rem .7rem;border-radius:999px;font-size:.7rem;font-weight:600;letter-spacing:.02em}
+.chip-pink{background:rgba(245,87,108,0.15);color:#f5576c;border:1px solid rgba(245,87,108,0.25)}
+.chip-blue{background:rgba(79,172,254,0.15);color:#4facfe;border:1px solid rgba(79,172,254,0.25)}
+.chip-green{background:rgba(67,233,123,0.15);color:#43e97b;border:1px solid rgba(67,233,123,0.25)}
+.chip-purple{background:rgba(168,85,247,0.15);color:#a855f7;border:1px solid rgba(168,85,247,0.25)}
+.chip-orange{background:rgba(251,146,60,0.15);color:#fb923c;border:1px solid rgba(251,146,60,0.25)}
+.chip-cyan{background:rgba(34,211,238,0.15);color:#22d3ee;border:1px solid rgba(34,211,238,0.25)}
+.chip-yellow{background:rgba(251,191,36,0.15);color:#fbbf24;border:1px solid rgba(251,191,36,0.25)}
+.chip-rose{background:rgba(244,63,94,0.15);color:#f43f5e;border:1px solid rgba(244,63,94,0.25)}
+.chip-emerald{background:rgba(52,211,153,0.15);color:#34d399;border:1px solid rgba(52,211,153,0.25)}
+.divider-grad{height:2px;background:linear-gradient(90deg,transparent,rgba(255,255,255,0.1),transparent)}
+.prog-bar{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,#f5576c,#4facfe,#43e97b,#a855f7,#fbbf24);background-size:200% 100%;animation:shimmer 2s linear infinite;z-index:9999;transition:width .3s ease}
+@keyframes shimmer{0%{background-position:0% 0%}100%{background-position:200% 0%}}
+.toc-link{color:rgba(255,255,255,0.6);transition:all .3s ease;font-size:.85rem;padding:.3rem .75rem;border-radius:6px}
+.toc-link:hover{color:#fff;background:rgba(255,255,255,0.05)}
+::-webkit-scrollbar{width:6px}::-webkit-scrollbar-track{background:#0a0a0f}::-webkit-scrollbar-thumb{background:rgba(255,255,255,0.1);border-radius:3px}
+.floating-btn{position:fixed;bottom:24px;right:24px;width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,#667eea,#764ba2);color:white;display:flex;align-items:center;justify-content:center;font-size:18px;box-shadow:0 8px 32px rgba(102,126,234,0.4);z-index:999;transition:all .3s ease;opacity:0;transform:translateY(20px);pointer-events:none}
+.floating-btn.visible{opacity:1;transform:translateY(0);pointer-events:auto}
+.floating-btn:hover{transform:translateY(-4px);box-shadow:0 12px 40px rgba(102,126,234,0.6)}
+</style>
+</head>
+<body>
+<div id="progressBar" class="prog-bar" style="width:0%"></div>
+<button id="scrollTopBtn" class="floating-btn" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Scroll to top"><i class="fas fa-arrow-up"></i></button>
+<div class="max-w-4xl mx-auto px-4 sm:px-6 py-6 sm:py-10 relative">
+
+<div class="text-center mb-8 sm:mb-12 pt-4 sm:pt-8">
+<div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs text-gray-400 mb-4 sm:mb-6"><i class="fas fa-spa text-green-400"></i><span>BPSC Ancient Indian History</span></div>
+<h1 class="text-3xl sm:text-5xl md:text-6xl font-black leading-tight mb-4"><span class="gradient-text">Buddhism &amp;<br class="sm:hidden"> Jainism — Part 2</span></h1>
+<p class="text-gray-400 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed"><i class="fas fa-quote-left text-green-400/60 mr-2"></i>Spread &amp; decline of Buddhism, scholars, Vajrayana, Jainism &amp; Mahavira<i class="fas fa-quote-right text-green-400/60 ml-2"></i></p>
+<div class="flex flex-wrap justify-center gap-3 mt-5 text-xs">
+<span class="chip chip-green"><i class="fas fa-globe mr-1"></i> Spread of Buddhism</span>
+<span class="chip chip-purple"><i class="fas fa-user-graduate mr-1"></i> 5 Scholars</span>
+<span class="chip chip-orange"><i class="fas fa-bolt mr-1"></i> Vajrayana</span>
+<span class="chip chip-pink"><i class="fas fa-spa mr-1"></i> 24 Tirthankaras</span>
+<span class="chip chip-cyan"><i class="fas fa-gem mr-1"></i> Triratna</span>
+</div>
+</div>
+
+<div class="mb-8">
+<div class="glow-card rounded-2xl p-4 sm:p-6 accent-indigo">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-indigo"><i class="fas fa-list"></i></div><h2 class="text-lg sm:text-xl font-bold text-white"><i class="fas fa-bars mr-2 text-indigo-400"></i>Table of Contents</h2></div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5 text-sm">
+<a href="#spread" class="toc-link"><i class="fas fa-globe w-5 text-green-400"></i> Spread of Buddhism</a>
+<a href="#decline-buddhism" class="toc-link"><i class="fas fa-chart-line w-5 text-rose-400"></i> Decline of Buddhism</a>
+<a href="#scholars" class="toc-link"><i class="fas fa-user-graduate w-5 text-purple-400"></i> Scholars of Buddhism</a>
+<a href="#vajrayana" class="toc-link"><i class="fas fa-bolt w-5 text-yellow-400"></i> Vajrayana Buddhism</a>
+<a href="#jainism" class="toc-link"><i class="fas fa-spa w-5 text-orange-400"></i> Jainism &amp; Mahavira</a>
+<a href="#teachings-jain" class="toc-link"><i class="fas fa-book w-5 text-cyan-400"></i> Teachings of Mahavira</a>
+<a href="#spread-jain" class="toc-link"><i class="fas fa-globe-asia w-5 text-blue-400"></i> Spread &amp; Decline of Jainism</a>
+<a href="#oneliners" class="toc-link"><i class="fas fa-star w-5 text-yellow-400"></i> BPSC One-Liners</a>
+</div>
+</div>
+</div>
+
+<section id="spread">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-green">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-green"><i class="fas fa-globe"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-green-400">☸️</span> Spread of Buddhism</h2></div>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-4">
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-green-300 font-bold text-xs sm:text-sm"><i class="fas fa-globe mr-2"></i>Areas of Spread</h4><p class="text-gray-400 text-xs">Central Asia, West Asia, Sri Lanka, Tibet, Eastern India</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-green-300 font-bold text-xs sm:text-sm"><i class="fas fa-crown mr-2"></i>Important Patron</h4><p class="text-gray-400 text-xs">Emperor <span class="text-yellow-300">Ashoka</span> greatly promoted Buddhism</p></div>
+</div>
+
+<div>
+<input type="checkbox" id="popular-reasons" class="faq-checkbox">
+<label for="popular-reasons" class="faq-toggle flex items-center justify-between p-3 sm:p-4 rounded-xl bg-white/5 border border-white/5 hover:border-green-500/30 transition-all">
+<div class="flex items-center gap-3"><div class="bud-icon bud-icon-green"><i class="fas fa-question-circle"></i></div><div><h3 class="text-white font-bold text-sm sm:text-base">🌟 Why Buddhism Became Popular?</h3></div></div>
+<i class="fas fa-chevron-down text-gray-500 transition-transform duration-300"></i>
+</label>
+<div class="faq-content"><div class="bg-white/[0.03] rounded-xl p-4 space-y-2">
+<p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-green-400 mr-2"></i>Simpler teachings</p>
+<p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-green-400 mr-2"></i>Opposition to caste system</p>
+<p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-green-400 mr-2"></i>Open to all castes</p>
+<p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-green-400 mr-2"></i>Women allowed in Sangha</p>
+<p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-green-400 mr-2"></i>Support from lower classes</p>
+</div></div>
+</div>
+</div>
+</section>
+
+<section id="decline-buddhism" class="mt-6">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-rose">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-rose"><i class="fas fa-chart-line"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-rose-400">📉</span> Decline of Buddhism</h2></div>
+
+<div>
+<input type="checkbox" id="internal-causes" class="faq-checkbox">
+<label for="internal-causes" class="faq-toggle flex items-center justify-between p-3 sm:p-4 rounded-xl bg-white/5 border border-white/5 hover:border-rose-500/30 transition-all">
+<div class="flex items-center gap-3"><div class="bud-icon bud-icon-rose"><i class="fas fa-box"></i></div><div><h3 class="text-white font-bold text-sm sm:text-base">Internal Causes</h3></div></div>
+<i class="fas fa-chevron-down text-gray-500 transition-transform duration-300"></i>
+</label>
+<div class="faq-content"><div class="bg-white/[0.03] rounded-xl p-4 space-y-2">
+<p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-rose-400 mr-2"></i><span class="text-yellow-300">Wealth &amp; Corruption:</span> Monasteries became wealthy. Monks abandoned austere life. Corruption increased.</p>
+<p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-rose-400 mr-2"></i><span class="text-yellow-300">Entry of Women:</span> Problems in monastic discipline emerged. Public faith weakened.</p>
+<p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-rose-400 mr-2"></i><span class="text-yellow-300">Sanskritization:</span> Earlier: Pali, Prakrit. Later: Sanskrit. Common people alienated.</p>
+</div></div>
+</div>
+
+<div class="mt-3">
+<input type="checkbox" id="external-causes" class="faq-checkbox">
+<label for="external-causes" class="faq-toggle flex items-center justify-between p-3 sm:p-4 rounded-xl bg-white/5 border border-white/5 hover:border-rose-500/30 transition-all">
+<div class="flex items-center gap-3"><div class="bud-icon bud-icon-rose"><i class="fas fa-shield-halved"></i></div><div><h3 class="text-white font-bold text-sm sm:text-base">External Causes</h3></div></div>
+<i class="fas fa-chevron-down text-gray-500 transition-transform duration-300"></i>
+</label>
+<div class="faq-content"><div class="bg-white/[0.03] rounded-xl p-4 space-y-3">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><h4 class="text-rose-300 font-bold text-xs"><i class="fas fa-crown mr-2"></i>Pushyamitra Shunga</h4><p class="text-gray-400 text-xs">Persecuted Buddhists, Destroyed stupas</p></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><h4 class="text-rose-300 font-bold text-xs"><i class="fas fa-crown mr-2"></i>Sasanka of Bengal</h4><p class="text-gray-400 text-xs">Destroyed Bodhi Tree</p></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><h4 class="text-rose-300 font-bold text-xs"><i class="fas fa-sword mr-2"></i>Muslim Invasion</h4><p class="text-gray-400 text-xs">Bakhtiyar Khalji destroyed Nalanda University — final blow</p></div>
+</div>
+</div></div>
+</div>
+
+<div class="mt-3">
+<input type="checkbox" id="socio-political-causes" class="faq-checkbox">
+<label for="socio-political-causes" class="faq-toggle flex items-center justify-between p-3 sm:p-4 rounded-xl bg-white/5 border border-white/5 hover:border-rose-500/30 transition-all">
+<div class="flex items-center gap-3"><div class="bud-icon bud-icon-rose"><i class="fas fa-users"></i></div><div><h3 class="text-white font-bold text-sm sm:text-base">Socio-Political Causes</h3></div></div>
+<i class="fas fa-chevron-down text-gray-500 transition-transform duration-300"></i>
+</label>
+<div class="faq-content"><div class="bg-white/[0.03] rounded-xl p-4 space-y-2">
+<p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-rose-400 mr-2"></i>Decline of royal patronage</p>
+<p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-rose-400 mr-2"></i>Decline of trade routes</p>
+<p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-rose-400 mr-2"></i>Absorption into Hinduism</p>
+<p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-rose-400 mr-2"></i>Weakening appeal of egalitarianism</p>
+<p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-rose-400 mr-2"></i>Bhakti movement revived Hinduism. Buddha accepted as: Vishnu avatar</p>
+</div></div>
+</div>
+</div>
+</section>
+
+<section id="scholars" class="mt-6">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-purple">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-purple"><i class="fas fa-user-graduate"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-purple-400">👨‍🏫</span> Scholars of Buddhism</h2></div>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+<div class="bg-white/5 rounded-xl p-4 border border-white/5 hover:border-purple-500/30 transition-all">
+<h4 class="text-purple-300 font-bold text-xs sm:text-sm"><i class="fas fa-feather mr-2"></i>Ashvaghosha</h4>
+<p class="text-gray-400 text-xs">Contemporary of Kanishka. Poet, dramatist &amp; scholar. Famous Work: <span class="text-yellow-300">Buddhacharita</span></p>
+</div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5 hover:border-purple-500/30 transition-all">
+<h4 class="text-purple-300 font-bold text-xs sm:text-sm"><i class="fas fa-brain mr-2"></i>Nagarjuna</h4>
+<p class="text-gray-400 text-xs">Founder of Madhyamaka school. Mahayana philosopher. Contemporary of Gautamiputra Satakarni.</p>
+</div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5 hover:border-purple-500/30 transition-all">
+<h4 class="text-purple-300 font-bold text-xs sm:text-sm"><i class="fas fa-users mr-2"></i>Asanga &amp; Vasubandhu</h4>
+<p class="text-gray-400 text-xs">Region: Punjab. Asanga: Teacher of Yogachara/Vijnanavada school. Guru: Maitreyanatha. Vasubandhu: Wrote <span class="text-yellow-300">Abhidharmakosa</span> — Encyclopaedia of Buddhism</p>
+</div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5 hover:border-purple-500/30 transition-all">
+<h4 class="text-purple-300 font-bold text-xs sm:text-sm"><i class="fas fa-book mr-2"></i>Buddhaghosa</h4>
+<p class="text-gray-400 text-xs">5th century CE. Pali scholar. Famous Work: <span class="text-yellow-300">Visuddhimagga</span> ("Path of Purification")</p>
+</div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5 hover:border-purple-500/30 transition-all">
+<h4 class="text-purple-300 font-bold text-xs sm:text-sm"><i class="fas fa-lightbulb mr-2"></i>Dinnaga</h4>
+<p class="text-gray-400 text-xs">Founder of Buddhist logic</p>
+</div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5 hover:border-purple-500/30 transition-all">
+<h4 class="text-purple-300 font-bold text-xs sm:text-sm"><i class="fas fa-lightbulb mr-2"></i>Dharmakirti</h4>
+<p class="text-gray-400 text-xs">Great Buddhist logician. 7th century AD.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="vajrayana" class="mt-6">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-yellow">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-yellow"><i class="fas fa-bolt"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-yellow-400">⚡</span> Vajrayana Buddhism</h2></div>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-yellow-300 font-bold text-xs sm:text-sm"><i class="fas fa-user mr-2"></i>Founder</h4><p class="text-gray-400 text-xs"><span class="text-white">Guru Padmasambhava</span></p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-yellow-300 font-bold text-xs sm:text-sm"><i class="fas fa-clock mr-2"></i>Time</h4><p class="text-gray-400 text-xs">Around 8th century AD</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-yellow-300 font-bold text-xs sm:text-sm"><i class="fas fa-globe mr-2"></i>Spread</h4><p class="text-gray-400 text-xs">Tibet, Bengal, Bihar</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-yellow-300 font-bold text-xs sm:text-sm"><i class="fas fa-star mr-2"></i>Main Belief</h4><p class="text-gray-400 text-xs">Salvation through magical power: <span class="text-yellow-300">Vajra</span></p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5 sm:col-span-2"><h4 class="text-yellow-300 font-bold text-xs sm:text-sm"><i class="fas fa-goddess mr-2"></i>Main Divinities</h4><p class="text-gray-400 text-xs"><span class="text-white">Taras</span> (goddesses)</p></div>
+</div>
+</div>
+</section>
+
+<section id="jainism" class="mt-6">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-orange">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-orange"><i class="fas fa-spa"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-orange-400">🪷</span> Jainism &amp; Mahavira</h2></div>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-4">
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-orange-300 font-bold text-xs sm:text-sm"><i class="fas fa-tag mr-2"></i>Meaning of Jaina</h4><p class="text-gray-400 text-xs">Follower of: <span class="text-yellow-300">Jina</span> (Victor)</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-orange-300 font-bold text-xs sm:text-sm"><i class="fas fa-water mr-2"></i>Tirthankara Meaning</h4><p class="text-gray-400 text-xs">"Ford builder" — Helps cross ocean of suffering</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-orange-300 font-bold text-xs sm:text-sm"><i class="fas fa-clock mr-2"></i>Concept of Time</h4><p class="text-gray-400 text-xs">Cycles: <span class="text-white">Utsarpini</span> (ascending) &amp; <span class="text-white">Avasarpini</span> (descending)</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-orange-300 font-bold text-xs sm:text-sm"><i class="fas fa-list mr-2"></i>Total Tirthankaras</h4><p class="text-gray-400 text-xs"><span class="text-yellow-300">24</span></p></div>
+</div>
+
+<div>
+<input type="checkbox" id="tirthankaras" class="faq-checkbox">
+<label for="tirthankaras" class="faq-toggle flex items-center justify-between p-3 sm:p-4 rounded-xl bg-white/5 border border-white/5 hover:border-orange-500/30 transition-all">
+<div class="flex items-center gap-3"><div class="bud-icon bud-icon-orange"><i class="fas fa-list"></i></div><div><h3 class="text-white font-bold text-sm sm:text-base">Important Tirthankaras</h3></div></div>
+<i class="fas fa-chevron-down text-gray-500 transition-transform duration-300"></i>
+</label>
+<div class="faq-content"><div class="bg-white/[0.03] rounded-xl p-4">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-orange-300 font-bold text-xs">1st</span><span class="text-white text-xs ml-2">Rishabhadeva</span></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-orange-300 font-bold text-xs">22nd</span><span class="text-white text-xs ml-2">Neminatha — Gujarat region</span></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-orange-300 font-bold text-xs">23rd</span><span class="text-white text-xs ml-2">Parshvanatha — Lived in Benaras</span></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-orange-300 font-bold text-xs">24th</span><span class="text-white text-xs ml-2">Mahavira — Last Tirthankara</span></div>
+</div>
+</div></div>
+</div>
+
+<div class="mt-3 bg-white/5 rounded-xl p-4 border border-white/5">
+<h4 class="text-orange-300 font-bold text-xs sm:text-sm"><i class="fas fa-child mr-2"></i>Life of Mahavira</h4>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-2 mt-2">
+<div class="bg-white/5 rounded-lg p-2 border border-white/5"><span class="text-orange-300 text-xs font-medium">Birth</span><span class="text-gray-400 text-xs ml-2">Around 599 BCE</span></div>
+<div class="bg-white/5 rounded-lg p-2 border border-white/5"><span class="text-orange-300 text-xs font-medium">Place</span><span class="text-gray-400 text-xs ml-2">Kundagrama near Vaishali</span></div>
+<div class="bg-white/5 rounded-lg p-2 border border-white/5"><span class="text-orange-300 text-xs font-medium">Father</span><span class="text-gray-400 text-xs ml-2">Siddhartha — Chief of Jnatri clan</span></div>
+<div class="bg-white/5 rounded-lg p-2 border border-white/5"><span class="text-orange-300 text-xs font-medium">Mother</span><span class="text-gray-400 text-xs ml-2">Trishala</span></div>
+<div class="bg-white/5 rounded-lg p-2 border border-white/5"><span class="text-orange-300 text-xs font-medium">Other Names</span><span class="text-gray-400 text-xs ml-2">Mahavira (Great Hero), Jitendriya (Conqueror of desires), Arihant (Worthy one)</span></div>
+<div class="bg-white/5 rounded-lg p-2 border border-white/5"><span class="text-orange-300 text-xs font-medium">Family</span><span class="text-gray-400 text-xs ml-2">Wife: Yashoda, Daughter: Priyadarshana</span></div>
+<div class="bg-white/5 rounded-lg p-2 border border-white/5"><span class="text-orange-300 text-xs font-medium">Renunciation</span><span class="text-gray-400 text-xs ml-2">Age 30 years</span></div>
+<div class="bg-white/5 rounded-lg p-2 border border-white/5"><span class="text-orange-300 text-xs font-medium">Tapasya</span><span class="text-gray-400 text-xs ml-2">Wandered for 12 years</span></div>
+<div class="bg-white/5 rounded-lg p-2 border border-white/5"><span class="text-orange-300 text-xs font-medium">Kevalajnana</span><span class="text-gray-400 text-xs ml-2">Omniscience — at Jrimbhikagrama on banks of Rijupalika River</span></div>
+<div class="bg-white/5 rounded-lg p-2 border border-white/5"><span class="text-orange-300 text-xs font-medium">Death</span><span class="text-gray-400 text-xs ml-2">Pavapuri near Patna, Around 527 BCE, Age 72</span></div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="teachings-jain" class="mt-6">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-cyan">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-cyan"><i class="fas fa-book"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-cyan-400">📖</span> Teachings of Mahavira</h2></div>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+<div class="bg-white/5 rounded-xl p-4 border border-white/5">
+<h4 class="text-cyan-300 font-bold text-xs sm:text-sm"><i class="fas fa-gem mr-2"></i>Triratna (Three Jewels)</h4>
+<p class="text-gray-400 text-xs"><span class="text-yellow-300">Samyag Darshana</span> — Right Faith<br><span class="text-yellow-300">Samyag Jnana</span> — Right Knowledge<br><span class="text-yellow-300">Samyag Charitra</span> — Right Conduct</p>
+</div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5">
+<h4 class="text-cyan-300 font-bold text-xs sm:text-sm"><i class="fas fa-hand-paper mr-2"></i>Pancha Mahavratas (Five Vows)</h4>
+<p class="text-gray-400 text-xs"><span class="text-yellow-300">Ahimsa</span> — Non-violence<br><span class="text-yellow-300">Satya</span> — Truth<br><span class="text-yellow-300">Asteya/Achaurya</span> — Non-stealing<br><span class="text-yellow-300">Brahmacharya</span> — Celibacy<br><span class="text-yellow-300">Aparigraha</span> — Non-possession</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="spread-jain" class="mt-6">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-blue">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-blue"><i class="fas fa-globe-asia"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-blue-400">🌍</span> Spread &amp; Decline of Jainism</h2></div>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-4">
+<div class="bg-white/5 rounded-xl p-4 border border-white/5">
+<h4 class="text-blue-300 font-bold text-xs sm:text-sm"><i class="fas fa-seedling mr-2"></i>Spread of Jainism</h4>
+<p class="text-gray-400 text-xs">Reasons: Use of Prakrit language, Royal patronage, Simpler teachings. Important Patron: <span class="text-yellow-300">Chandragupta Maurya</span> — became Jain ascetic, lived at Shravanabelagola.</p>
+</div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5">
+<h4 class="text-blue-300 font-bold text-xs sm:text-sm"><i class="fas fa-wheat mr-2"></i>Great Famine</h4>
+<p class="text-gray-400 text-xs">Lasted 12 years. Result: Spread of Jainism to South India.</p>
+</div>
+</div>
+
+<div>
+<input type="checkbox" id="division" class="faq-checkbox">
+<label for="division" class="faq-toggle flex items-center justify-between p-3 sm:p-4 rounded-xl bg-white/5 border border-white/5 hover:border-blue-500/30 transition-all">
+<div class="flex items-center gap-3"><div class="bud-icon bud-icon-blue"><i class="fas fa-code-branch"></i></div><div><h3 class="text-white font-bold text-sm sm:text-base">⚔️ Division of Jainism</h3></div></div>
+<i class="fas fa-chevron-down text-gray-500 transition-transform duration-300"></i>
+</label>
+<div class="faq-content"><div class="bg-white/[0.03] rounded-xl p-4 space-y-3">
+<p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-blue-400 mr-2"></i>Cause: Famine in Ganga Valley</p>
+<div class="overflow-x-auto"><table class="w-full text-xs sm:text-sm text-gray-300 border-collapse">
+<thead><tr class="border-b border-white/10"><th class="text-left py-2 pr-3 text-blue-300 font-medium">Group</th><th class="text-left py-2 pr-3 text-blue-300 font-medium">Leader</th><th class="text-left py-2 text-blue-300 font-medium">Action</th></tr></thead>
+<tbody>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">South migration</td><td class="py-2 pr-3 text-gray-400">Bhadrabahu</td><td class="py-2 text-gray-400">Moved south</td></tr>
+<tr><td class="py-2 pr-3 text-white">Stayed in Magadha</td><td class="py-2 pr-3 text-gray-400">Sthulabahu</td><td class="py-2 text-gray-400">Remained</td></tr>
+</tbody></table></div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-2 mt-2">
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-amber-600 font-bold text-xs">🟤 Digambara</span><p class="text-gray-400 text-xs">Sky-clad, Naked monks</p></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-gray-200 font-bold text-xs">⚪ Svetambara</span><p class="text-gray-400 text-xs">White-clad monks</p></div>
+</div>
+</div></div>
+</div>
+
+<div class="mt-3">
+<input type="checkbox" id="jain-councils" class="faq-checkbox">
+<label for="jain-councils" class="faq-toggle flex items-center justify-between p-3 sm:p-4 rounded-xl bg-white/5 border border-white/5 hover:border-blue-500/30 transition-all">
+<div class="flex items-center gap-3"><div class="bud-icon bud-icon-blue"><i class="fas fa-gavel"></i></div><div><h3 class="text-white font-bold text-sm sm:text-base">🏛️ Jain Councils</h3></div></div>
+<i class="fas fa-chevron-down text-gray-500 transition-transform duration-300"></i>
+</label>
+<div class="faq-content"><div class="bg-white/[0.03] rounded-xl p-4">
+<div class="overflow-x-auto"><table class="w-full text-xs sm:text-sm text-gray-300 border-collapse">
+<thead><tr class="border-b border-white/10"><th class="text-left py-2 pr-3 text-blue-300 font-medium">Council</th><th class="text-left py-2 pr-3 text-blue-300 font-medium">Place</th><th class="text-left py-2 pr-3 text-blue-300 font-medium">Leader</th><th class="text-left py-2 pr-3 text-blue-300 font-medium">Time</th><th class="text-left py-2 text-blue-300 font-medium">Result</th></tr></thead>
+<tbody>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">1st</td><td class="py-2 pr-3 text-gray-400">Pataliputra</td><td class="py-2 pr-3 text-gray-400">Sthulabahu</td><td class="py-2 pr-3 text-gray-400">3rd century BCE</td><td class="py-2 text-gray-400">Compilation of 12 Angas</td></tr>
+<tr><td class="py-2 pr-3 text-white">2nd</td><td class="py-2 pr-3 text-gray-400">Valabhi</td><td class="py-2 pr-3 text-gray-400">Devaradhi Kshamasramana</td><td class="py-2 pr-3 text-gray-400">5th century AD</td><td class="py-2 text-gray-400">Final compilation of 12 Angas &amp; 12 Upangas</td></tr>
+</tbody></table></div>
+</div></div>
+</div>
+
+<div class="mt-3">
+<input type="checkbox" id="decline-jain" class="faq-checkbox">
+<label for="decline-jain" class="faq-toggle flex items-center justify-between p-3 sm:p-4 rounded-xl bg-white/5 border border-white/5 hover:border-blue-500/30 transition-all">
+<div class="flex items-center gap-3"><div class="bud-icon bud-icon-blue"><i class="fas fa-chart-line"></i></div><div><h3 class="text-white font-bold text-sm sm:text-base">📉 Decline of Jainism</h3></div></div>
+<i class="fas fa-chevron-down text-gray-500 transition-transform duration-300"></i>
+</label>
+<div class="faq-content"><div class="bg-white/[0.03] rounded-xl p-4 space-y-2">
+<p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-blue-400 mr-2"></i>Competition with Hinduism &amp; Buddhism</p>
+<p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-blue-400 mr-2"></i>Division into sects</p>
+<p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-blue-400 mr-2"></i>Lack of royal support</p>
+<p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-blue-400 mr-2"></i>Revival of Hinduism</p>
+<p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-blue-400 mr-2"></i>Limited missionary activity</p>
+</div></div>
+</div>
+</div>
+</section>
+
+<div class="divider-grad my-6 sm:my-8"></div>
+
+<section id="oneliners">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-yellow border-2 border-yellow-500/20">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-yellow"><i class="fas fa-star"></i></div><h2 class="text-xl sm:text-2xl font-bold"><span class="gradient-text">🎯 Super Important BPSC One-Liners</span></h2></div>
+<p class="text-gray-400 text-xs sm:text-sm mb-4"><i class="fas fa-exclamation-triangle text-yellow-400 mr-2"></i>Most frequently asked in BPSC Prelims &amp; Mains</p>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2 sm:gap-3">
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Founder of Madhyamaka school</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Nagarjuna</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Buddhacharita written by</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Ashvaghosha</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Abhidharmakosa written by</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Vasubandhu</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Visuddhimagga written by</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Buddhaghosa</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Founder of Buddhist logic</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Dinnaga</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Vajrayana founder</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Padmasambhava</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Main deity of Vajrayana</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Tara</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">First Tirthankara</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Rishabhadeva</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">23rd Tirthankara</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Parshvanatha</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">24th Tirthankara</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Mahavira</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Birthplace of Mahavira</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Kundagrama</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Omniscience in Jainism</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Kevalajnana</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Three jewels of Jainism</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Triratna</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Five vows of Jainism</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Pancha Mahavrata</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">First Jain Council</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Pataliputra</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Second Jain Council</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Valabhi</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Naked Jain sect</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Digambara</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">White-clad Jain sect</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Svetambara</span></div>
+</div>
+</div>
+</section>
+
+<div class="divider-grad my-6 sm:my-8"></div>
+
+<footer class="text-center py-6 text-gray-500 text-xs sm:text-sm">
+<i class="fas fa-spa text-green-400 mr-2"></i>BPSC Ancient Indian History — Buddhism &amp; Jainism: Part 2
+<p class="mt-1 text-gray-600">📚 All content preserved from original notes. Interactive UI powered by Tailwind CSS &amp; Font Awesome.</p>
+</footer>
+</div>
+
+<script>
+window.onscroll=function(){var e=document.documentElement.scrollTop||document.body.scrollTop,t=document.documentElement.scrollHeight-document.documentElement.clientHeight;document.getElementById("progressBar").style.width=e/t*100+"%";document.getElementById("scrollTopBtn").classList.toggle("visible",e>300)};
+document.querySelectorAll('.faq-checkbox').forEach(function(e){e.addEventListener('change',function(){if(this.checked){document.querySelectorAll('.faq-checkbox').forEach(function(e){if(e!==this)e.checked=false},this)}})});
+</script>
+</body>
+</html>

@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Regional Kingdoms — Part 1 | BPSC Medieval History</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+*{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;background:#0a0a0f;background-image:radial-gradient(ellipse at 20% 50%,rgba(72,0,255,0.05) 0%,transparent 50%),radial-gradient(ellipse at 80% 50%,rgba(255,0,128,0.05) 0%,transparent 50%);min-height:100vh}
+.gradient-text{background:linear-gradient(135deg,#f093fb,#f5576c,#4facfe,#00f2fe,#43e97b);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;background-size:300% 300%;animation:gradientShift 4s ease infinite}
+@keyframes gradientShift{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+.glow-card{background:linear-gradient(145deg,rgba(255,255,255,0.05),rgba(255,255,255,0.02));backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,0.06);transition:all .4s cubic-bezier(.175,.885,.32,1.275)}
+.glow-card:hover{transform:translateY(-4px);border-color:rgba(255,255,255,0.15);box-shadow:0 20px 60px -12px rgba(0,0,0,0.5)}
+.accent-pink{border-left:3px solid #f5576c}.accent-blue{border-left:3px solid #4facfe}.accent-green{border-left:3px solid #43e97b}.accent-purple{border-left:3px solid #a855f7}.accent-orange{border-left:3px solid #fb923c}.accent-cyan{border-left:3px solid #22d3ee}.accent-yellow{border-left:3px solid #fbbf24}.accent-rose{border-left:3px solid #f43f5e}.accent-indigo{border-left:3px solid #6366f1}.accent-emerald{border-left:3px solid #34d399}
+.bud-icon{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:10px;font-size:16px}
+.bud-icon-pink{background:rgba(245,87,108,0.15);color:#f5576c}.bud-icon-blue{background:rgba(79,172,254,0.15);color:#4facfe}.bud-icon-green{background:rgba(67,233,123,0.15);color:#43e97b}.bud-icon-purple{background:rgba(168,85,247,0.15);color:#a855f7}.bud-icon-orange{background:rgba(251,146,60,0.15);color:#fb923c}.bud-icon-cyan{background:rgba(34,211,238,0.15);color:#22d3ee}.bud-icon-yellow{background:rgba(251,191,36,0.15);color:#fbbf24}.bud-icon-rose{background:rgba(244,63,94,0.15);color:#f43f5e}.bud-icon-indigo{background:rgba(99,102,241,0.15);color:#6366f1}.bud-icon-emerald{background:rgba(52,211,153,0.15);color:#34d399}
+.faq-checkbox{display:none}
+.faq-content{max-height:0;overflow:hidden;transition:max-height .5s ease,opacity .4s ease;opacity:0}
+.faq-checkbox:checked~.faq-content{max-height:5000px;opacity:1}
+.faq-checkbox:checked~.faq-toggle .fa-chevron-down{transform:rotate(180deg)}
+.faq-toggle{cursor:pointer;user-select:none}
+.faq-toggle .fa-chevron-down{transition:transform .4s ease}
+.chip{display:inline-block;padding:.2rem .7rem;border-radius:999px;font-size:.7rem;font-weight:600;letter-spacing:.02em}
+.chip-pink{background:rgba(245,87,108,0.15);color:#f5576c;border:1px solid rgba(245,87,108,0.25)}
+.chip-blue{background:rgba(79,172,254,0.15);color:#4facfe;border:1px solid rgba(79,172,254,0.25)}
+.chip-green{background:rgba(67,233,123,0.15);color:#43e97b;border:1px solid rgba(67,233,123,0.25)}
+.chip-purple{background:rgba(168,85,247,0.15);color:#a855f7;border:1px solid rgba(168,85,247,0.25)}
+.chip-orange{background:rgba(251,146,60,0.15);color:#fb923c;border:1px solid rgba(251,146,60,0.25)}
+.chip-cyan{background:rgba(34,211,238,0.15);color:#22d3ee;border:1px solid rgba(34,211,238,0.25)}
+.chip-yellow{background:rgba(251,191,36,0.15);color:#fbbf24;border:1px solid rgba(251,191,36,0.25)}
+.chip-rose{background:rgba(244,63,94,0.15);color:#f43f5e;border:1px solid rgba(244,63,94,0.25)}
+.chip-emerald{background:rgba(52,211,153,0.15);color:#34d399;border:1px solid rgba(52,211,153,0.25)}
+.chip-indigo{background:rgba(99,102,241,0.15);color:#6366f1;border:1px solid rgba(99,102,241,0.25)}
+.divider-grad{height:2px;background:linear-gradient(90deg,transparent,rgba(255,255,255,0.1),transparent)}
+.prog-bar{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,#f5576c,#4facfe,#43e97b,#a855f7,#fbbf24);background-size:200% 100%;animation:shimmer 2s linear infinite;z-index:9999;transition:width .3s ease}
+@keyframes shimmer{0%{background-position:0% 0%}100%{background-position:200% 0%}}
+.toc-link{color:rgba(255,255,255,0.6);transition:all .3s ease;font-size:.85rem;padding:.3rem .75rem;border-radius:6px;display:block}
+.toc-link:hover{color:#fff;background:rgba(255,255,255,0.05);text-decoration:none}
+.scroll-top{position:fixed;bottom:2rem;right:2rem;width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,#f5576c,#4facfe);color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.2rem;box-shadow:0 8px 32px rgba(245,87,108,0.3);transition:all .4s ease;opacity:0;transform:translateY(20px);pointer-events:none;z-index:9999}
+.scroll-top.visible{opacity:1;transform:translateY(0);pointer-events:auto}
+.scroll-top:hover{transform:translateY(-4px);box-shadow:0 12px 40px rgba(245,87,108,0.5)}
+</style>
+</head>
+<body>
+
+<div id="progress-bar" class="prog-bar" style="width:0%"></div>
+
+<div class="max-w-5xl mx-auto px-4 py-8">
+  <div class="text-center mb-12">
+    <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10 text-xs text-white/50 mb-4">
+      <i class="fa-regular fa-bookmark text-orange-400"></i> Medieval Indian History — Chapter 4
+    </div>
+    <h1 class="text-4xl md:text-5xl font-black gradient-text leading-tight mb-3">
+      <i class="fa-solid fa-chess-king mr-3" style="-webkit-text-fill-color:initial;background:linear-gradient(135deg,#f093fb,#f5576c);-webkit-background-clip:text;background-clip:text"></i>
+      Regional Kingdoms — Part 1
+    </h1>
+    <p class="text-white/40 text-sm md:text-base max-w-xl mx-auto">
+      <i class="fa-regular fa-circle-info mr-1"></i> Vijayanagar &amp; Bahmani Kingdoms &middot; Part 1
+    </p>
+  </div>
+
+  <div class="divider-grad my-8"></div>
+
+  <details class="bg-white/[0.03] rounded-2xl border border-white/10 mb-4 overflow-hidden group">
+    <summary class="flex items-center gap-3 p-5 cursor-pointer hover:bg-white/[0.02] transition-colors list-none marker:hidden">
+      <div class="bud-icon bud-icon-orange"><i class="fa-solid fa-list"></i></div>
+      <div class="flex-1"><span class="text-white font-semibold text-lg">Contents</span></div>
+      <i class="fa-solid fa-chevron-down text-white/30 group-open:rotate-180 transition-transform duration-300"></i>
+    </summary>
+    <div class="px-5 pb-5 grid grid-cols-1 md:grid-cols-2 gap-1">
+      <a href="#overview" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-orange-400"></i>Overview &amp; Sources</a>
+      <a href="#sangama" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-pink-400"></i>Sangama Dynasty (1336–1486)</a>
+      <a href="#saluva" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-blue-400"></i>Saluva Dynasty (1486–1505)</a>
+      <a href="#tuluva" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-green-400"></i>Tuluva Dynasty (1505–1570)</a>
+      <a href="#aravidu" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-purple-400"></i>Aravidu Dynasty (1570–1646)</a>
+      <a href="#vijay-admin" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-cyan-400"></i>Vijayanagar Administration</a>
+      <a href="#vijay-society" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-yellow-400"></i>Vijayanagar Society</a>
+      <a href="#vijay-economy" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-emerald-400"></i>Economy</a>
+      <a href="#cultural" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-rose-400"></i>Cultural Contributions</a>
+      <a href="#architecture" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-indigo-400"></i>Architecture</a>
+      <a href="#conflict" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-orange-400"></i>Vijayanagar–Bahmani Conflict</a>
+      <a href="#bahmani-founding" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-blue-400"></i>Bahmani Kingdom — Founding</a>
+      <a href="#bahmani-rulers" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-green-400"></i>Bahmani Political Formations</a>
+      <a href="#mahmud-gawan" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-purple-400"></i>Mahmud Gawan</a>
+      <a href="#deccan-sultanates" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-cyan-400"></i>Deccan Sultanates</a>
+      <a href="#bahmani-admin" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-yellow-400"></i>Bahmani Administration</a>
+      <a href="#bahmani-art" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-rose-400"></i>Bahmani Art &amp; Architecture</a>
+      <a href="#bahmani-conclusion" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-orange-400"></i>Bahmani Conclusion</a>
+      <a href="#gujarat" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-pink-400"></i>Gujarat Sultanate</a>
+      <a href="#malwa" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-indigo-400"></i>Malwa Sultanate</a>
+    </div>
+  </details>
+
+  <section id="overview">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-orange mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-orange"><i class="fa-solid fa-compass"></i></div>
+        <h2 class="text-2xl font-bold text-white">Overview &amp; Sources</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-calendar mr-2 text-orange-400"></i> The <span class="chip chip-rose">Vijayanagar Kingdom</span> was established by <span class="chip chip-blue">Harihara and Bukka</span>, two brothers who served in the army of Muhammad bin Tughlaq. After breaking away from the Delhi Sultanate, they founded an independent state in Karnataka and made the city Vijayanagar (meaning city of victory) their capital on the south bank of river <span class="chip chip-purple">Tungabhadra in 1336</span>. They were helped and inspired by contemporary scholars and saint <span class="chip chip-green">Vidyaranya</span>.</p>
+        <p><i class="fa-solid fa-globe mr-2 text-orange-400"></i> The empire included people from various cultural regions — the <span class="chip chip-cyan">Tamil, Telugu and Karnataka</span> regions, who all spoke different languages and had different cultures.</p>
+        <p><i class="fa-solid fa-timeline mr-2 text-orange-400"></i> The Vijayanagar kingdom constituted <span class="chip chip-rose">four dynasties</span>: <span class="chip chip-pink">Sangama (1336–1485)</span>, <span class="chip chip-blue">Saluva (1485–1503)</span>, <span class="chip chip-green">Tuluva (c.1503–1570)</span> and <span class="chip chip-purple">Aravidu (till the end of the 17th century)</span>.</p>
+
+        <div class="faq-section mt-4">
+          <input type="checkbox" id="faq-sources" class="faq-checkbox">
+          <label for="faq-sources" class="faq-toggle flex items-center gap-3 bg-white/[0.03] rounded-xl p-4 border border-white/5 cursor-pointer">
+            <i class="fa-solid fa-book-open text-blue-400"></i>
+            <span class="text-white font-medium flex-1">Sources of Vijayanagar Kingdom</span>
+            <i class="fa-solid fa-chevron-down text-white/30 transition-transform duration-300"></i>
+          </label>
+          <div class="faq-content mt-3 space-y-3">
+            <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+              <p class="text-white/80 text-sm leading-relaxed"><span class="chip chip-blue">Indigenous Literature</span> — Krishnadevaraya's <span class="chip chip-purple">Amukthamalyada</span>, Gangadevi's <span class="chip chip-green">Maduravijayam</span>, Allasani Peddanna's <span class="chip chip-cyan">Manucharitam</span>.</p>
+            </div>
+            <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+              <p class="text-white/80 text-sm leading-relaxed"><span class="chip chip-blue">Foreign Travellers</span> — The Moroccan <span class="chip chip-rose">Ibn Batuta</span>, Venetian <span class="chip chip-rose">Nicolo de Conti</span>, Persian <span class="chip chip-rose">Abdur Razzak</span>, and Portuguese <span class="chip chip-rose">Domingo Paes</span> left valuable accounts on the socio-economic conditions of the Vijayanagar kingdom.</p>
+            </div>
+            <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+              <p class="text-white/80 text-sm leading-relaxed"><span class="chip chip-blue">Inscriptions &amp; Coins</span> — The copper-plate inscriptions such as the <span class="chip chip-purple">Srirangam copper-plates</span> of Devaraya II give the genealogy and achievements of Vijayanagar kings. The <span class="chip chip-green">Hampi ruins</span> and several monuments are a source of information on cultural contributions. The numerous coins containing figures and legends issued by the Vijayanagar rulers light the titles and achievements.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="sangama">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-pink mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-pink"><i class="fa-solid fa-crown"></i></div>
+        <h2 class="text-2xl font-bold text-white">Sangama Dynasty <span class="text-white/40 text-base font-normal">(1336–1486)</span></h2>
+      </div>
+
+      <div class="space-y-4 text-white/80 leading-relaxed text-sm md:text-base">
+        <div class="bg-white/[0.03] rounded-xl p-5 border border-white/5">
+          <h3 class="font-semibold text-white mb-3"><i class="fa-solid fa-user mr-2 text-pink-400"></i>Harihara I <span class="chip chip-rose">1336–1356</span> &amp; Bukka I <span class="chip chip-rose">1356–1379</span></h3>
+          <p class="mb-2">The Sangama dynasty was founded by Harihara and Bukka. According to legends, they belonged to a family of <span class="chip chip-blue">five brothers</span> and were initially feudatories of the Kakatiyas of Warangal. After their fall, they served as ministers in the <span class="chip chip-purple">Kampili state</span> (modern Karnataka). When Muhammad bin Tughlaq overran Kampala for giving refuge to a Muslim rebel, the two brothers were imprisoned and converted to Islam. Later, they got back to the Hindu fold at the initiative of the saint <span class="chip chip-green">Vidyaranya</span>. They also proclaimed their independence, and to commemorate the memory of their guru, the brothers founded a new city of <span class="chip chip-cyan">Vidyanagar or Vijayanagar</span> (meaning city of victory) on the south bank of river Tungabhadra in <span class="chip chip-rose">1336</span>. By <span class="chip chip-green">1346</span>, they brought the whole of the Hoysala kingdom under their control. They were aided by their brothers, who, with their relations, took up the management of the areas conquered. Thus, the Vijayanagar kingdom was a kind of <span class="chip chip-yellow">cooperative commonwealth</span> at first. Bukka succeeded his brother in <span class="chip chip-rose">1356</span> and ruled till <span class="chip chip-rose">1377</span>. The <span class="chip chip-purple">Sultanate of Madurai</span> was destroyed during his reign.</p>
+        </div>
+
+        <div class="bg-white/[0.03] rounded-xl p-5 border border-white/5">
+          <h3 class="font-semibold text-white mb-3"><i class="fa-solid fa-user mr-2 text-pink-400"></i>Harihara II <span class="chip chip-rose">1379–1404</span></h3>
+          <p class="mb-2">The Vijayanagar empire embarked on expansion towards the eastern seacoast under his reign. He continued to expand the kingdom's territory through a series of conflicts against the <span class="chip chip-blue">Reddis of Kondavidu</span> to control the Andhra between Nellore and Kalinga. He was competent to maintain his position in the face of the <span class="chip chip-purple">Bahmani–Warangal</span> alliance. His greatest success was in seizing <span class="chip chip-green">Belgaum and Goa</span> in the west from Bahmani Sultanate.</p>
+        </div>
+
+        <div class="bg-white/[0.03] rounded-xl p-5 border border-white/5">
+          <h3 class="font-semibold text-white mb-3"><i class="fa-solid fa-user mr-2 text-pink-400"></i>Deva Raya I <span class="chip chip-rose">1406–1422</span></h3>
+          <p class="mb-2">Deva Raya I was a competent ruler. He constructed a dam across river <span class="chip chip-blue">Tungabhadra</span> to bring canals into the city to relieve water shortage. He also built a dam on the river <span class="chip chip-cyan">Haridra</span> to meet irrigation demands. He was continually at war with the <span class="chip chip-purple">Velamas of Telangana</span>, the <span class="chip chip-purple">Reddis of Kondavidu</span>, the <span class="chip chip-purple">Bahmani Sultan of Gulbarga</span>, and the traditional rivals of Vijayanagar, the <span class="chip chip-purple">Gajapatis of Kalinga</span>.</p>
+          <p class="mb-2">Early in his career, he was defeated by the Bahmani ruler <span class="chip chip-rose">Firoz Shah</span> and had to not only pay a huge indemnity but also had to marry his daughter to the Sultan. But this marriage could buy peace only for a short time, and later, with the ruler of Warangal on his side, the balance of power in the Deccan tilted in favour of Deva Raya I. In <span class="chip chip-rose">1420</span>, Pangal was invaded by Firoz Shah, taken by Vijayanagar earlier, but this time, Deva Raya imposed a shattering defeat on Firoz Shah. The two-year siege at Pangal ended in disaster for Firoz Shah's armies. The southern and eastern parts of his kingdom were handed over to Deva Raya I by Firoz Shah. Therefore, by <span class="chip chip-rose">1422</span>, Deva Raya I came to control territory up to the <span class="chip chip-green">Krishna–Tungabhadra doab</span>, including Pangal.</p>
+          <p class="mb-2">He modernised the Vijayanagar army by improving the cavalry, employing <span class="chip chip-cyan">Turkic archers</span>, and procuring horses from <span class="chip chip-purple">Arabia and Persia</span>. He maintained a secular attitude in administrative affairs. He had <span class="chip chip-rose">10,000 Muslims</span> in his army, being the first Vijayanagar king to do so. He had a <span class="chip chip-purple">mosque and a slaughterhouse</span> constructed for the convenience of the Muslim soldiers in his army.</p>
+          <p class="mb-2">Italian traveller <span class="chip chip-blue">Nicolo Conti</span> (in 1420), and Russian merchant <span class="chip chip-blue">Nikitin</span> (author of <span class="chip chip-cyan">Voyage to India</span>), visited during his reign. He was a patron of <span class="chip chip-green">Kannada literature and architecture</span>. There was a pearl hall where he honoured men of eminence. <span class="chip chip-purple">Madhura</span>, a prominent Jain poet, was in his court (also in the court of his father, King Harihara II). He wrote the <span class="chip chip-cyan">Dharmanathapurana</span> on the life of the 15th Jain Tirthankar in Kannada and a poem in the eulogy of <span class="chip chip-green">Gommateshvara of Shravanabelagola</span>. The <span class="chip chip-purple">Hazare Rama temple</span>, an excellent example of Deccan architecture, was constructed during his rule. He is owed the credit for making the capital city of the Vijayanagar kingdom <span class="chip chip-yellow">one of the biggest cities in the 15th century</span>.</p>
+        </div>
+
+        <div class="bg-white/[0.03] rounded-xl p-5 border border-white/5">
+          <h3 class="font-semibold text-white mb-3"><i class="fa-solid fa-user mr-2 text-pink-400"></i>Deva Raya II <span class="chip chip-rose">1423–1446</span></h3>
+          <p class="mb-2">He was the <span class="chip chip-yellow">greatest of the Sangama dynasty rulers</span> who was an able administrator, an ambitious warrior, and a man of letters. He authored famous works in the Kannada language (<span class="chip chip-purple">Sobagina Sone</span> and <span class="chip chip-purple">Amaruka</span>) and the Sanskrit language (<span class="chip chip-cyan">Mahanataka Sudhanidhi</span>). He also composed a commentary on the <span class="chip chip-green">Brahmasutra</span>.</p>
+          <p class="mb-2">He gave patronage to some of the most noted Kannada poets of his time, such as <span class="chip chip-blue">Chamarasa</span> and <span class="chip chip-blue">Kumara Vyasa</span>. The Sanskrit poet <span class="chip chip-purple">Gunda Dimdima</span>, and gifted Telugu poet <span class="chip chip-purple">Kavisarvabhauma</span> (Emperor among Poets) <span class="chip chip-purple">Srinatha</span>, author of <span class="chip chip-cyan">Haravilasam</span>, were also present at his court. In secular literature, the noted South Indian mathematician, <span class="chip chip-green">Parameshvara</span>, lived in his kingdom from the Kerala school of astronomy and mathematics.</p>
+          <p class="mb-2">He acquired the title of <span class="chip chip-rose">Gajabetegara</span>, which means <span class="chip chip-yellow">"Hunter of Elephants"</span>, an honorific title that explained his obsession with hunting elephants or a metaphor referring to his victories against enemies who were "as strong as elephants".</p>
+          <p class="mb-2">According to Persian chronicler <span class="chip chip-blue">Abdur Razzak</span>, Deva Raya II's empire extended from <span class="chip chip-cyan">Ceylon to Gulbarga and Orissa to the Malabar</span>. According to <span class="chip chip-blue">Nicolo Conti</span>, the king levied tribute on <span class="chip chip-purple">Ceylon, Quilon, Pegu, and Pulicat</span>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="saluva">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-blue mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-blue"><i class="fa-solid fa-crown"></i></div>
+        <h2 class="text-2xl font-bold text-white">Saluva Dynasty <span class="text-white/40 text-base font-normal">(1486–1505)</span></h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-user mr-2 text-blue-400"></i> The next dynasty, Saluva, founded by <span class="chip chip-rose">Saluva Narasimha</span> (the earlier king's minister), reigned only briefly (<span class="chip chip-blue">1486–1505</span>).</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="tuluva">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-green mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-green"><i class="fa-solid fa-crown"></i></div>
+        <h2 class="text-2xl font-bold text-white">Tuluva Dynasty <span class="text-white/40 text-base font-normal">(1505–1570)</span></h2>
+      </div>
+      <div class="space-y-4 text-white/80 leading-relaxed text-sm md:text-base">
+        <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+          <p><span class="chip chip-rose">Vira Narasimha</span> deposed the last Saluva ruler and seized the throne for himself. He was succeeded by his younger brother, <span class="chip chip-yellow">Krishna Deva Raya</span>.</p>
+        </div>
+
+        <div class="bg-white/[0.03] rounded-xl p-5 border border-white/5">
+          <h3 class="font-semibold text-white mb-3"><i class="fa-solid fa-star mr-2 text-yellow-400"></i>Krishna Deva Raya <span class="chip chip-rose">1509–1529</span></h3>
+          <p class="mb-2">The <span class="chip chip-yellow">greatest of the Vijayanagar rulers</span>, also known as <span class="chip chip-purple">'Abhinava Bhoja'</span>, <span class="chip chip-purple">'Andhra Pitamah'</span>, <span class="chip chip-purple">'Andhra Bhoja'</span> (as he was a great patron of literature and art). A great commander and an efficient administrator, his imposing personality was accompanied by high intellectual quality.</p>
+          <p class="mb-2">He had a series of wars with the independent kingdoms <span class="chip chip-blue">(Deccan Sultanates)</span> that came upon the ruins of the Bahmani kingdom. The <span class="chip chip-rose">battle of Diwani</span> saw the decisive defeat of Muslim armies. Then he invaded the <span class="chip chip-green">Raichur Doab</span> and completely shattered the Adil Shahi forces of Bijapur first, attacked Gulbarga and captured the city of <span class="chip chip-purple">Raichur in c.1520 CE</span>, and set free the three Bahmani princes who were imprisoned there. Thus, he restored the Bahmani Sultanate to Muhammad Shah, and Krishna Deva himself took the title of <span class="chip chip-yellow">Yavanarajya sthapanacharya</span>.</p>
+          <p class="mb-2">The <span class="chip chip-blue">Orissa campaign</span> of Krishna Deva Raya was also successful. He defeated the Gajapathi ruler <span class="chip chip-rose">Prataparudra</span> and conquered the whole of Telangana. He compelled the ruler of Orissa to restore to Vijayanagar all the territories up to the river Krishna.</p>
+          <p class="mb-2">He also maintained law and order and dealt with the <span class="chip chip-cyan">Portuguese influence</span> in the Deccan. He maintained friendly relations with the Portuguese. Portuguese King <span class="chip chip-purple">Albuquerque</span> sent his ambassador <span class="chip chip-blue">Domingo Paes</span> to the court of Krishna Deva Raya. <span class="chip chip-blue">Barbosa</span> also came to his court.</p>
+          <p class="mb-2">Though a <span class="chip chip-purple">Vaishnavaite</span>, he respected all religions. <span class="chip chip-yellow">Eight eminent scholars</span> of Telugu known as the <span class="chip chip-rose">'Ashta diggajas'</span> adorned his court. He built some fine stone temples, such as the famous <span class="chip chip-green">Vittalaswamy and Hazara Ramaswamy</span> temples at Vijayanagar. Apart from repairing many temples, he also added impressive <span class="chip chip-cyan">gopurams</span> or gateways to many important South Indian temples. The famous temple of <span class="chip chip-yellow">Tirupati</span> greatly developed during his period as the deity there was his titular deity. He also founded a suburban township near Vijayanagar called <span class="chip chip-purple">Nagalapuram</span> after his mother.</p>
+        </div>
+
+        <div class="bg-white/[0.03] rounded-xl p-5 border border-white/5">
+          <h3 class="font-semibold text-white mb-3"><i class="fa-solid fa-user mr-2 text-green-400"></i>Achyuta Deva Raya <span class="chip chip-rose">1529–1542</span></h3>
+          <p class="mb-2">Handpicked to be his successor, he was the younger brother of Krishna Deva Raya. <span class="chip chip-blue">Fernao Nuniz</span>, a Portuguese traveller, came to India during his reign. He patronised the Sanskrit scholar <span class="chip chip-purple">Rajanatha Dindima II</span>, Kannada poet <span class="chip chip-purple">Chatu Vittalanatha</span> and the great singer and composer <span class="chip chip-yellow">Purandaradasa</span> (father of Carnatic music). The <span class="chip chip-cyan">Tiruvengalanatha temple</span>, which is now widely known as the <span class="chip chip-green">Achyutaraya temple</span>, was built in Vijayanagar during his reign.</p>
+        </div>
+
+        <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+          <h3 class="font-semibold text-white mb-2"><i class="fa-solid fa-user mr-2 text-green-400"></i>Venkata I <span class="chip chip-rose">1542</span></h3>
+          <p class="mb-2">Upon Achyuta Deva Raya's death, the succession was disputed. His son, <span class="chip chip-rose">Venkata I</span> (Venkata Raya or Venkatadri Raya), succeeded him, but he was a weak ruler and was killed six months later. Then Krishna Deva Raya's son <span class="chip chip-purple">Sada Siva Raya</span> finally became king while yet a child, under the regency of <span class="chip chip-blue">Aravidu Aliya Rama Raya</span>, son-in-law of Krishna Deva Raya. The Aravidu brothers rose to eminence during the rule of Krishna Deva Raya, along with another brother, <span class="chip chip-blue">Venkatadri</span>. A successful army general, able administrator, and tactful diplomat, Rama Raya conducted many victorious campaigns during the rule of Krishna Deva Raya.</p>
+        </div>
+
+        <div class="bg-white/[0.03] rounded-xl p-5 border border-white/5">
+          <h3 class="font-semibold text-white mb-3"><i class="fa-solid fa-user mr-2 text-green-400"></i>Sadashiva Raya <span class="chip chip-rose">1543–1576</span></h3>
+          <p class="mb-2">Sadashiva Raya was the last ruler of the Tuluva dynasty. He was a puppet in the hands of his minister, <span class="chip chip-rose">Aliya Rama Raya</span>, who was the de facto king. He removed the old nobility and restored it with those loyal to him. Rama Raya attempted to balance the Deccan powers by way of playing one against the other.</p>
+          <p class="mb-2">In <span class="chip chip-rose">c. 1557 CE</span>, Rama Raya allied himself with <span class="chip chip-purple">Ali Adilshahi of Bijapur</span> and <span class="chip chip-purple">Baridshahi of Bidar</span> when the Sultan of Bijapur invaded Ahmednagar. His constantly changing sides to improve his own position eventually prompted the Sultanates to form an alliance. The Deccan states such as <span class="chip chip-cyan">Bijapur, Ahmadnagar, Golkonda and Bidar</span>, except Berar, formed a confederacy. They inflicted a crushing blow on the Vijayanagar armies at <span class="chip chip-rose">Bannihatti</span> in the <span class="chip chip-yellow">battle of Talaikotta in 1565</span>. This battle is also known as <span class="chip chip-purple">Rakshasa Thangadi</span>. Rama Raya was imprisoned and executed, and the city of Vijayanagar was destroyed. The <span class="chip chip-rose">Battle of Bannihatti</span> is largely considered to mark the <span class="chip chip-yellow">end of the Vijayanagar Empire</span>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="aravidu">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-purple mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-purple"><i class="fa-solid fa-crown"></i></div>
+        <h2 class="text-2xl font-bold text-white">Aravidu Dynasty <span class="text-white/40 text-base font-normal">(1570–1646)</span></h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-clock mr-2 text-purple-400"></i> The Vijayanagar empire existed under the Aravidu dynasty, which ruled from <span class="chip chip-cyan">Penukonda</span> and later from <span class="chip chip-cyan">Chandragiri</span> (near Tirupati) for about another century.</p>
+        <p><i class="fa-regular fa-user mr-2 text-purple-400"></i> <span class="chip chip-blue">Sri Ranga</span>, <span class="chip chip-blue">Thirumala</span>, and <span class="chip chip-blue">Venkata II</span> were the important rulers of this dynasty. <span class="chip chip-rose">Sri Ranga III (1642–1646)</span> was the last ruler of the Vijayanagar kingdom.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="vijay-admin">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-cyan mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-cyan"><i class="fa-solid fa-building-columns"></i></div>
+        <h2 class="text-2xl font-bold text-white">Administration of Vijayanagar Kingdom</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-gem mr-2 text-cyan-400"></i> Vijayanagar kingdom had a well-organised administration. The <span class="chip chip-rose">Rayas (king)</span> had absolute authority in executive, judicial and legislative matters. He was the highest court of appeal. Harsh punishments in the matter of justice were given, which included mutilation and throwing at elephants. Mostly, the succession to the throne was on the principle of hereditary, but sometimes usurpation also occurred, such as when Saluva Narasimha came to the throne by ending the Sangama dynasty. There were a <span class="chip chip-blue">council of ministers</span> to assist the king in his day-to-day administration.</p>
+
+        <p><i class="fa-solid fa-sitemap mr-2 text-cyan-400"></i> The kingdom was divided into different administrative units called <span class="chip chip-purple">Mandalams</span>, <span class="chip chip-purple">Nadus</span>, <span class="chip chip-purple">sthalas</span>, and finally into <span class="chip chip-purple">gramas</span>. The Governor of the Mandalam was called <span class="chip chip-green">Mandaleswara or Nayak</span>. Vijayanagar rulers awarded full powers to the local authorities in the administration. The <span class="chip chip-yellow">Chola traditions of village self-government</span> were considerably weakened under the Vijayanagar rulers. The growth of <span class="chip chip-rose">hereditary nayakships</span> curbed their freedom and initiative. At first, the governors of the provinces were royal princes. Later, persons belonging to vassals of the ruling families and nobles were also given the post of governors.</p>
+
+        <p><i class="fa-solid fa-user-tie mr-2 text-cyan-400"></i> The provincial governors had much autonomy as they convened their own courts, appointed their own officers, and retained their own armies. At times, they also issued their own coins (though in small denominations). The term for the provincial Governor was not fixed, and it depended on his ability and strength. Each Governor paid a fixed contribution to the central government. Thus, it would not be wrong to assume that Vijayanagar was <span class="chip chip-yellow">more a confederacy than a centralised empire</span>.</p>
+
+        <p><i class="fa-solid fa-coins mr-2 text-cyan-400"></i> Besides land revenue, tributes and gifts from vassals and feudal chiefs, the other sources of income to the government included customs collected at the ports, and taxes on various professions. Land revenue was mostly fixed at <span class="chip chip-rose">one-sixth of the produce</span>.</p>
+
+        <div class="faq-section mt-4">
+          <input type="checkbox" id="faq-admin-terms" class="faq-checkbox">
+          <label for="faq-admin-terms" class="faq-toggle flex items-center gap-3 bg-white/[0.03] rounded-xl p-4 border border-white/5 cursor-pointer">
+            <i class="fa-solid fa-table text-cyan-400"></i>
+            <span class="text-white font-medium flex-1">Key Administrative Terms</span>
+            <i class="fa-solid fa-chevron-down text-white/30 transition-transform duration-300"></i>
+          </label>
+          <div class="faq-content mt-3">
+            <div class="overflow-x-auto">
+              <table class="w-full text-sm text-white/70">
+                <thead>
+                  <tr class="border-b border-white/10">
+                    <th class="text-left py-2 px-3 text-white/50 font-medium">Concept</th>
+                    <th class="text-left py-2 px-3 text-white/50 font-medium">Meaning</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr class="border-b border-white/5"><td class="py-2 px-3"><span class="chip chip-purple">Pradhani</span></td><td class="py-2 px-3">Prime minister</td></tr>
+                  <tr class="border-b border-white/5"><td class="py-2 px-3"><span class="chip chip-cyan">Raysani</span></td><td class="py-2 px-3">Recorded oral order of the king</td></tr>
+                  <tr class="border-b border-white/5"><td class="py-2 px-3"><span class="chip chip-green">Karnikam</span></td><td class="py-2 px-3">Accountant</td></tr>
+                  <tr class="border-b border-white/5"><td class="py-2 px-3"><span class="chip chip-rose">Kadamal, Irai, Vrai</span></td><td class="py-2 px-3">Kinds of taxes</td></tr>
+                  <tr class="border-b border-white/5"><td class="py-2 px-3"><span class="chip chip-blue">Athavane</span></td><td class="py-2 px-3">Land revenue department</td></tr>
+                  <tr class="border-b border-white/5"><td class="py-2 px-3"><span class="chip chip-yellow">Mahanayakachara</span></td><td class="py-2 px-3">Acted as a linkage between kings &amp; villages</td></tr>
+                  <tr class="border-b border-white/5"><td class="py-2 px-3"><span class="chip chip-orange">Padikaval</span></td><td class="py-2 px-3">Selling of policing rights</td></tr>
+                  <tr class="border-b border-white/5"><td class="py-2 px-3"><span class="chip chip-indigo">Talara</span></td><td class="py-2 px-3">Watchman</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="vijay-society">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-yellow mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-yellow"><i class="fa-solid fa-people-group"></i></div>
+        <h2 class="text-2xl font-bold text-white">Vijayanagar Society</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-copy mr-2 text-yellow-400"></i> Allasani Peddanna, in his <span class="chip chip-purple">Manucharitam</span>, describes the existence of <span class="chip chip-rose">four castes</span> — Brahmins, Kshatriyas, Vaishyas, and Sudras — in the Vijayanagar society.</p>
+        <p><i class="fa-regular fa-building mr-2 text-yellow-400"></i> Foreign travellers left vivid accounts of the splendour of buildings along with luxurious social life in the city of Vijayanagar. <span class="chip chip-blue">Paes</span> speaks of the beautiful houses of the rich and a large number of their household servants. <span class="chip chip-blue">Nicolo Conti</span> mentions the prevalence of slavery.</p>
+        <p><i class="fa-solid fa-shirt mr-2 text-yellow-400"></i> Silk and cotton clothes were the choices, mainly for the dress. Dancing, music, gambling, wrestling, and cockfighting were some of the common forms of amusement.</p>
+        <p><i class="fa-solid fa-hands-praying mr-2 text-yellow-400"></i> The Sangama rulers were mainly <span class="chip chip-purple">Shaivaites</span>, and <span class="chip chip-rose">Virupaksha</span> was their family deity, while other dynasties were <span class="chip chip-blue">Vaishnavites</span>. <span class="chip chip-green">Ramanuja's Srivaishnavism</span> was very popular. All kings exhibited tolerance towards other religions. Muslims were employed in the administration, and they were generously allowed to build mosques and worship. Muslims were enrolled in the armed services by <span class="chip chip-rose">Deva Raya II</span>, who also allotted them jagirs, and built a mosque for their use in the city. Many temples were built during this period, and numerous festivals were celebrated.</p>
+        <p><i class="fa-solid fa-person mr-2 text-yellow-400"></i> The position of women was not much improved. <span class="chip chip-purple">Hannamma</span> and <span class="chip chip-purple">Thirumalamma</span> were two other famous poets. <span class="chip chip-blue">Nuniz's</span> account reveals that many women were employed as dancers, domestic servants, and palanquin bearers in the royal palaces. <span class="chip chip-rose">Sahagaman</span>, i.e., <span class="chip chip-rose">Sati</span> was honoured. The practice of <span class="chip chip-purple">devadasi</span> (attachment of dancing girls to temples) was in place. Even Paes refers to the flourishing devadasi system of this period. <span class="chip chip-yellow">Polygamy</span> was prevalent among the royal families. Interestingly, the temples were rich and took an active part in both internal and overseas trade.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="vijay-economy">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-emerald mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-emerald"><i class="fa-solid fa-chart-line"></i></div>
+        <h2 class="text-2xl font-bold text-white">Economy</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-solid fa-coins mr-2 text-emerald-400"></i> As suggested by the accounts of the foreign travellers, the Vijayanagar kingdom was <span class="chip chip-yellow">one of the wealthiest kingdoms of the world</span> at that time.</p>
+        <p><i class="fa-solid fa-wheat-awn mr-2 text-emerald-400"></i> Agriculture formed the chief occupation of the people. However, the Vijayanagar rulers also provided a stimulus to its further growth by providing irrigation facilities. The building of new tanks and constructing dams across the rivers like <span class="chip chip-blue">Tungabhadra</span> was a step in this direction.</p>
+        <p><i class="fa-solid fa-industry mr-2 text-emerald-400"></i> There were numerous industries, which were organised into <span class="chip chip-purple">guilds</span>. Metalworkers and other artisans flourished during this period. <span class="chip chip-cyan">Kurnool and Anantapur</span> districts had Diamond mines located there.</p>
+        <p><i class="fa-solid fa-ship mr-2 text-emerald-400"></i> Vijayanagar was a great centre of trade. The principal gold coin was the <span class="chip chip-rose">Varaha</span> but weights and measures varied from place to place. General prosperity was present because of inland, coastal, and overseas trade. There were several seaports on the <span class="chip chip-green">Malabar coast</span>, the chief one being <span class="chip chip-purple">Cannanore</span>.</p>
+        <p><i class="fa-regular fa-map mr-2 text-emerald-400"></i> Commercial contacts flourished with <span class="chip chip-blue">Arabia, Persia, South Africa, and Portugal</span> on the west and <span class="chip chip-blue">Burma, the Malay peninsula and China</span> on the east.</p>
+        <p><i class="fa-solid fa-arrow-right mr-2 text-green-400"></i> <span class="chip chip-yellow">Chief exports</span>: cotton and silk clothes, spices, sugar, rice, iron and saltpetre.</p>
+        <p><i class="fa-solid fa-arrow-left mr-2 text-orange-400"></i> <span class="chip chip-yellow">Imports</span>: horses, pearls, coral, mercury, copper, China silk, and velvet clothes.</p>
+        <p><i class="fa-solid fa-anchor mr-2 text-emerald-400"></i> The art of <span class="chip chip-cyan">shipbuilding</span> had developed.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="cultural">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-rose mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-rose"><i class="fa-solid fa-palette"></i></div>
+        <h2 class="text-2xl font-bold text-white">Cultural Contributions</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-solid fa-temple mr-2 text-rose-400"></i> The temple-building activity received a great deal of momentum during the Vijayanagar rule. The chief characteristics of the Vijayanagar architecture were the creation of tall <span class="chip chip-purple">Raya Gopurams</span> or gateways and the <span class="chip chip-purple">Kalyanamandapam</span> containing carved pillars in the temple premises. The pillar's sculptures were carved with distinctive features. The <span class="chip chip-rose">horse</span> was the most common motif found on these pillars. Large mandapams contain <span class="chip chip-blue">one hundred pillars</span> and <span class="chip chip-blue">one thousand pillars</span> in the case of some big temples. These mandapams were used for seating the deity on festival occasions. In addition, many <span class="chip chip-cyan">Amman shrines</span> were added to the already existing temples during this period.</p>
+        <p><i class="fa-solid fa-landmark mr-2 text-rose-400"></i> <span class="chip chip-yellow">Hampi ruins</span> or the city of Vijayanagar have the most important temples of the Vijayanagar style. <span class="chip chip-green">Vittalaswamy and Hazara Ramaswamy</span> temples were the best illustrations of this style. The <span class="chip chip-purple">Varadharaja and Ekamparanatha</span> temples at Kanchipuram were examples of the glory of the Vijayanagar style of temple architecture. The <span class="chip chip-cyan">Raya Gopurams at Thiruvannamalai and Chidambaram</span> represent the glorious epoch of Vijayanagar. The Nayak rulers continued them in the later period. The <span class="chip chip-blue">metal pictures of Krishna Deva Raya and his queens at Tirupati</span> are examples of casting metal images.</p>
+        <p><i class="fa-solid fa-music mr-2 text-rose-400"></i> The rulers of Vijayanagar also patronised <span class="chip chip-purple">music and dancing</span>. Different languages such as <span class="chip chip-blue">Sanskrit, Kannada, Telugu, and Tamil</span> flourished in the regions. There was a development in Sanskrit and Telugu literature. Therefore, the cultural contributions of the Vijayanagar rulers were many-sided and remarkable as the peak of literary achievement was grasped during the reign of <span class="chip chip-yellow">Krishna Deva Raya</span>. He was a scholar in Sanskrit and Telugu. <span class="chip chip-green">Allasani Peddanna</span>, his famous court poet, was distinguished in Telugu literature.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="architecture">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-indigo mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-indigo"><i class="fa-solid fa-draw-polygon"></i></div>
+        <h2 class="text-2xl font-bold text-white">Architecture</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-gem mr-2 text-indigo-400"></i> A vibrant combination of the <span class="chip chip-purple">Chalukya, Pandya, Hoysala, and Chola</span> styles, the Vijayanagar architecture evolved from previous empires in earlier centuries. It is also influenced by later Deccan and Dravidian styles. The architecture was such that the local conditions and topography were given proper thought.</p>
+        <p><i class="fa-solid fa-mountain mr-2 text-indigo-400"></i> Local hard <span class="chip chip-rose">granite</span>, preferred for its durability, was the building material of choice, as it had been for the <span class="chip chip-blue">Badami Chalukyas</span>. With Hampi being a rocky surface, monolithic rock carvings, and granite was pretty much common. Also, with the empire under constant threat of invasions, architects preferred granite, which was not too easy to destroy.</p>
+        <p><i class="fa-regular fa-circle mr-2 text-indigo-400"></i> While the use of granite was the characteristic of earlier Badami Chalukya styles, the <span class="chip chip-green">Hoysala, Western Chalukya</span> tradition of using soapstone, was implemented in some of the sculptures and buildings.</p>
+        <p><i class="fa-regular fa-building-columns mr-2 text-indigo-400"></i> <span class="chip chip-yellow">Ornate pillared halls</span> and <span class="chip chip-yellow">rayagopurams</span> characterise Vijayanagar temples or the monumental towers adorned with life-sized figures of gods and goddesses that stand at the temple entrance. The courtly architecture of Vijayanagar is mostly made of mortar mixed with stone rubble and often exhibits secular styles with <span class="chip chip-cyan">Islamic-influenced arches, domes, and vaults</span>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="conflict">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-orange mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-orange"><i class="fa-solid fa-hand-fist"></i></div>
+        <h2 class="text-2xl font-bold text-white">Conflict Between Vijayanagar and Bahmani Sultanate</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-map mr-2 text-orange-400"></i> <span class="chip chip-rose">Raichur doab</span>, the land between rivers Krishna and Tungabhadra, became a cause for constant conflicts between the Vijayanagar and the Bahamani kingdoms. The area of Raichur Doab was fertile and rich in mineral resources. In the eastern part of this doab region, the famous <span class="chip chip-purple">diamond mines of Golconda</span> were located.</p>
+        <p><i class="fa-solid fa-location-crosshairs mr-2 text-orange-400"></i> The geography was such of both kingdoms that expansion was probable only across Tungabhadra in the Deccan. The battles between the two were not decisive, and the status quo was maintained. Sometimes, Bahamani had an advantage, while sometimes, Vijayanagar had an advantage. A significant result of these wars was that both powers were so tangled amongst themselves that they never realised the growing power of the <span class="chip chip-blue">Portuguese</span> on the coast of South India. Besides, continuous warfare fatigued the resources of both states and weakened them.</p>
+        <p><i class="fa-solid fa-water mr-2 text-orange-400"></i> The <span class="chip chip-green">Marathwada region</span> and the <span class="chip chip-green">deltaic region of Krishna-Godavari</span> formed other areas of conflict. Both regions had fertile areas and significant ports which controlled trade with foreign countries. For instance, the Marathwada region's fertile area was the <span class="chip chip-cyan">Konkan belt</span> which also had the port of <span class="chip chip-purple">Goa</span>, an important region for trade and export and import, especially the import of horses from <span class="chip chip-rose">Iraq and Iran</span>.</p>
+        <p><i class="fa-solid fa-scale-balanced mr-2 text-orange-400"></i> Habitually, the battles between the Vijayanagar and the Bahamani states are believed as Hindu-Muslim conflicts. But the struggle was <span class="chip chip-yellow">not due to religious differences</span> but <span class="chip chip-rose">territorial and economic motives</span>, which were the main causes of the war.</p>
+        <p><i class="fa-solid fa-handshake mr-2 text-green-400"></i> Despite conflicts, there were indeed times when they also cooperated with each other. <span class="chip chip-yellow">Krishnadevaraya</span>, for example, supported some claimants to the throne in the Sultanates and took pride in the title <span class="chip chip-purple">"establisher of the Yavana kingdom"</span>. Likewise, the <span class="chip chip-blue">Sultan of Bijapur</span> intervened to resolve succession disputes in Vijayanagar following the death of Krishnadevaraya. Ideas were exchanged and shared, especially in the fields of <span class="chip chip-green">art, literature and architecture</span>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="bahmani-founding">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-blue mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-blue"><i class="fa-solid fa-flag"></i></div>
+        <h2 class="text-2xl font-bold text-white">Bahmani Kingdom — Founding</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-clock mr-2 text-blue-400"></i> The Deccan region formed a part of the provincial administration of the Delhi Sultanate. <span class="chip chip-rose">Mohammad bin Tughlaq</span> appointed <span class="chip chip-purple">Amir-i-sada / Sada Amir</span> to establish a stable administration in the Deccan. Sada Amir were the administrative heads of a hundred villages.</p>
+        <p><i class="fa-solid fa-calendar mr-2 text-blue-400"></i> From <span class="chip chip-rose">1337</span> onwards, the conflict accelerated between the officers in the Delhi Sultanate and Deccan. This resulted in the establishment of an independent state in the Deccan in <span class="chip chip-rose">1347</span>, having the capital at <span class="chip chip-green">Gulbarga</span> in Andhra Pradesh. Its founder, <span class="chip chip-yellow">Haran Kangu</span>, assumed the title <span class="chip chip-cyan">Alauddin Hasan Bahman Shah</span>.</p>
+        <p><i class="fa-solid fa-sitemap mr-2 text-blue-400"></i> The Bahamani kingdom was divided into <span class="chip chip-purple">four administrative units</span> known as <span class="chip chip-rose">'taraf'</span> or provinces. <span class="chip chip-blue">Daulatabad, Bidar, Berar and Gulbarga</span> were those four provinces.</p>
+        <p><i class="fa-solid fa-trophy mr-2 text-blue-400"></i> <span class="chip chip-green">Muhammad I</span> defeated the Vijayanagar kingdom, and thus, <span class="chip chip-purple">Golconda</span> was annexed to the Bahamani kingdom.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="bahmani-rulers">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-green mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-green"><i class="fa-solid fa-timeline"></i></div>
+        <h2 class="text-2xl font-bold text-white">Bahmani Political Formations</h2>
+      </div>
+      <div class="space-y-4 text-white/80 leading-relaxed text-sm md:text-base">
+
+        <div class="bg-white/[0.03] rounded-xl p-5 border border-white/5">
+          <h3 class="font-semibold text-white mb-3"><i class="fa-solid fa-user mr-2 text-green-400"></i>Alauddin Hasan Bahman Shah <span class="chip chip-rose">1347–1358</span></h3>
+          <p class="mb-2">Founder of the Bahmani Sultanate, an <span class="chip chip-purple">Afghan adventurer</span> who began his career as a general serving under Sultan Muhammad bin Tughlaq. He had regular confrontations with the Vijayanagar kingdom and Warangal state. He led his first campaign against Warangal in <span class="chip chip-rose">1350</span> and compelled its ruler <span class="chip chip-cyan">Kapaya Nayaka</span> to surrender to him the fortress of <span class="chip chip-purple">Kaulas</span>. By the time of his death, the kingdom stretched from north to south from the <span class="chip chip-blue">Wenganga River to Krishna</span> and east to west from <span class="chip chip-blue">Bhongir to Daulatabad</span>.</p>
+        </div>
+
+        <div class="bg-white/[0.03] rounded-xl p-5 border border-white/5">
+          <h3 class="font-semibold text-white mb-3"><i class="fa-solid fa-user mr-2 text-green-400"></i>Tajuddin Firoz Shah <span class="chip chip-rose">1397–1422</span></h3>
+          <p class="mb-2">Considered the <span class="chip chip-yellow">most remarkable figure in the Bahmani Sultanate</span> and the greatest of them all. He started the Bahmani expansion towards Berar by overcoming the <span class="chip chip-purple">Gond Raja Narsing Rai of Kherla</span>. Later, he invaded Vijayanagar with victories in <span class="chip chip-rose">1398</span> and <span class="chip chip-rose">1408</span> but faced a defeat in <span class="chip chip-rose">1420</span> at the hands of Deva Raya I.</p>
+          <p class="mb-2">He was very well acquainted with the religious sciences (jurisprudence, commentaries on the Quran) and natural sciences too (such as geometry, botany, logic, etc.). He was a decent <span class="chip chip-cyan">calligraphist</span> and a poet and often composed extempore verses. He was well-versed in <span class="chip chip-blue">Telugu, Kannada, Marathi, Persian, Arabic, and Turkish</span>. He also inducted a large number of <span class="chip chip-green">Hindus into his administration</span>.</p>
+        </div>
+
+        <div class="bg-white/[0.03] rounded-xl p-5 border border-white/5">
+          <h3 class="font-semibold text-white mb-3"><i class="fa-solid fa-user mr-2 text-green-400"></i>Ahmad Shah I <span class="chip chip-rose">1422–1436</span></h3>
+          <p class="mb-2">After the defeat of Firuz Shah in 1420, he was forced to abdicate in favour of his brother Ahmad Shah I, who is called a <span class="chip chip-purple">saint (wali)</span> on account of his connection with the famous Sufi saint <span class="chip chip-cyan">Gesu Daraz</span>. He continued the struggle for the domination of the southeastern seaboard.</p>
+          <p class="mb-2">In order to punish the ruler of Warangal for siding with the Vijayanagar in the previous battle, he invaded Warangal (<span class="chip chip-rose">1424–1425</span>), defeated and killed its ruler and annexed most of its territories. After this, he turned his attention toward <span class="chip chip-blue">Malwa (1425–1435), Gondwana, and the Konkan</span>. Also, the capital was shifted from <span class="chip chip-rose">Gulbarga to Bidar</span>.</p>
+          <p class="mb-2">After Ahmad Shah, <span class="chip chip-blue">Alaudin Ahmed Shah Bahmani (1436–58)</span> ruled, succeeded by <span class="chip chip-blue">Humayun Shah Zalim Bahmani (1458–61)</span>, followed by <span class="chip chip-blue">Nizam Shah Bahmani (1461–63)</span> and <span class="chip chip-blue">Muhammad Shah Bahmani III (1463–1482)</span>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="mahmud-gawan">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-purple mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-purple"><i class="fa-solid fa-user-graduate"></i></div>
+        <h2 class="text-2xl font-bold text-white">Mahmud Gawan <span class="text-white/40 text-base font-normal">(1461–1481)</span></h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-solid fa-scale-balanced mr-2 text-purple-400"></i> The balance of power in south India was changed by the loss of Warangal to the Bahmani kingdom. The Bahmani kingdom gradually expanded and reached the <span class="chip chip-yellow">height of its power and territorial limits</span> under the able guidance of <span class="chip chip-rose">Mahmud Gawan</span>.</p>
+        <p><i class="fa-solid fa-ship mr-2 text-purple-400"></i> He was a <span class="chip chip-blue">Persian merchant</span> who came to India (Deccan) at the age of <span class="chip chip-rose">42 years</span> and joined the services of the Bahmani kingdom. He was granted the title of <span class="chip chip-purple">Malik-ul-Tujjar</span>, i.e., <span class="chip chip-cyan">'Chief of the Merchants'</span> by the Bahmani ruler, Humayun Shah.</p>
+        <p><i class="fa-solid fa-crown mr-2 text-purple-400"></i> The sudden death of Humayun resulted in the coronation of his minor son Nizam Shah, and a regency council was established for the administration of which Mahmud Gawan was an important member. Slowly, due to his personal qualities, he was made <span class="chip chip-rose">wazir (the prime minister)</span> and was given the title of <span class="chip chip-purple">'Khwaju-i-Jahan'</span>. He not only efficiently controlled the kingdom but also provided stability to it.</p>
+        <p><i class="fa-solid fa-pen-ruler mr-2 text-purple-400"></i> Gawan carried out many internal administrative reforms and attempted to end the strife in the nobility and increase the Sultan's control over the nobles and provinces. He divided the kingdom into <span class="chip chip-rose">eight provinces (tarafs)</span>, each governed by a <span class="chip chip-blue">tarafdar</span>. To control the military power of the tarafdar, it was ordered by Gawan that only <span class="chip chip-cyan">one fort of each province</span> was to be under the direct control of the provincial tarafdar.</p>
+        <p><i class="fa-solid fa-map-location-dot mr-2 text-purple-400"></i> He conquered the Vijayanagar territories up to <span class="chip chip-green">Kanchi</span>. On the western coast, <span class="chip chip-purple">Goa and Dabhol</span> were conquered. After gaining control over Goa and Dabhol, Bahmani strengthened its trading relations with <span class="chip chip-blue">Iran and Iraq</span>.</p>
+        <p><i class="fa-solid fa-bolt mr-2 text-purple-400"></i> He introduced the usage of <span class="chip chip-yellow">gunpowder</span> in the war against the Vijayanagar kings in Belgaum and invited <span class="chip chip-purple">Persian chemists</span> to teach his soldiers the preparation and use of gunpowder. He defeated <span class="chip chip-rose">Mahmud Khalji of Malwa</span> over the control of Berar with the help of the ruler of Gujarat. Thus, he expanded the Bahmani Empire through his conquests and diplomacy skills.</p>
+        <p><i class="fa-solid fa-skull mr-2 text-red-400"></i> Unfortunately, the petty strife could not be stopped, and the <span class="chip chip-rose">Deccani nobles plotted against Gawan</span> and induced the young Sultan to penalise him with a death sentence and had him <span class="chip chip-rose">executed in 1482</span>. Later, the Sultan regretted his hasty decision and buried his Prime Minister with honours.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="deccan-sultanates">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-cyan mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-cyan"><i class="fa-solid fa-building-columns"></i></div>
+        <h2 class="text-2xl font-bold text-white">Deccan Sultanates <span class="text-white/40 text-base font-normal">(Successor States)</span></h2>
+      </div>
+      <div class="space-y-4 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-solid fa-info-circle mr-2 text-cyan-400"></i> After Gawan's execution, the Bahmani kingdom disintegrated, and the provincial governors declared their independence. The Vijayanagar king <span class="chip chip-yellow">Krishna Deva Raya</span> defeated the last remnant of the Bahmani Sultanate's power, after which the Bahmani Sultanate collapsed. After <span class="chip chip-rose">1518</span>, the Sultanate broke up into five states: the <span class="chip chip-blue">Nizam Shahis of Ahmadnagar</span>, the <span class="chip chip-blue">Adil Shahis of Bijapur</span>, the <span class="chip chip-blue">Qutb Shahis of Golconda</span>, the <span class="chip chip-blue">Imad Shahis of Berar</span> and the <span class="chip chip-blue">Barid Shahis of Bidar</span>, collectively known as the <span class="chip chip-yellow">"Deccan Sultanates"</span>.</p>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div class="bg-white/[0.03] rounded-xl p-5 border border-white/5">
+            <h3 class="font-semibold text-white mb-3"><i class="fa-solid fa-flag mr-2 text-rose-400"></i>Nizam Shahis of Ahmednagar <span class="chip chip-rose">1490–1633</span></h3>
+            <p class="text-sm text-white/70">Founded by <span class="chip chip-purple">Malik Ahmed Bahri</span>. Conquered by <span class="chip chip-blue">Shah Jahan (1633)</span>. On <span class="chip chip-rose">May 28, 1490</span>, after defeating the Bahmani army led by General Jahangir Khan, Malik Ahmed Shah Bahri declared independence. Territory in the northwestern Deccan, between Gujarat and Bijapur. <span class="chip chip-cyan">Junnar</span> served as initial capital. Bahri, in <span class="chip chip-rose">1494</span>, laid the foundation for the new capital <span class="chip chip-purple">Ahmadnagar</span>. The great fortress of <span class="chip chip-green">Daulatabad</span> was secured by Malik Ahmed Shah in 1499. <span class="chip chip-yellow">Berar</span> was annexed in <span class="chip chip-rose">1574</span> by Murtaza Shah. <span class="chip chip-blue">Aurangzeb</span>, then Mughal viceroy of Deccan, in <span class="chip chip-rose">1636</span>, finally annexed the Sultanate to the Mughal empire.</p>
+          </div>
+
+          <div class="bg-white/[0.03] rounded-xl p-5 border border-white/5">
+            <h3 class="font-semibold text-white mb-3"><i class="fa-solid fa-flag mr-2 text-blue-400"></i>Adil Shahis of Bijapur <span class="chip chip-rose">1490–1686</span></h3>
+            <p class="text-sm text-white/70">Founded by <span class="chip chip-purple">Yusuf Adil Shah</span>. <span class="chip chip-blue">Muhammad Adil Shah</span> built the tomb with the <span class="chip chip-yellow">world's second-largest dome</span>, the <span class="chip chip-green">Gol Gumbaj</span>, also famous for its whispering gallery. <span class="chip chip-blue">Ibrahim Adil Shah II</span> wrote a book of songs called <span class="chip chip-purple">Kitab-i-Niwas</span> in Dakhani Urdu; several songs have different ragas. They fought the Vijayanagar empire along with the other sultanates. The sultanates combined forces to deliver a decisive defeat to Vijayanagar in <span class="chip chip-rose">1565</span>. In <span class="chip chip-rose">1619</span>, the Adil Shahis conquered the neighbouring Sultanate of Bidar, incorporating it. The <span class="chip chip-green">Marathas</span> revolted successfully in the 17th century under <span class="chip chip-cyan">Shivaji's</span> leadership and captured major parts of the Sultanate except for Bijapur. <span class="chip chip-blue">Aurangzeb</span> conquered the weakened Sultanate in <span class="chip chip-rose">1686</span> with the fall of Bijapur.</p>
+          </div>
+
+          <div class="bg-white/[0.03] rounded-xl p-5 border border-white/5">
+            <h3 class="font-semibold text-white mb-3"><i class="fa-solid fa-flag mr-2 text-green-400"></i>Imad Shahis of Berar <span class="chip chip-rose">1490–1574</span></h3>
+            <p class="text-sm text-white/70">Founded by <span class="chip chip-purple">Fatullah Khan Imad-ul-Mulk</span>, Governor of Berar, who declared independence in <span class="chip chip-rose">1490</span>. Capital at <span class="chip chip-cyan">Achalpur (Ellichpur)</span>. He fortified <span class="chip chip-purple">Gavilgad and Narnala</span>. With help from <span class="chip chip-blue">Bahadur Shah</span>, Sultan of Gujarat, <span class="chip chip-rose">Ala-ud-din</span> (successor) resisted Ahmadnagar. Next ruler <span class="chip chip-rose">Darya</span> tried to align with Bijapur but failed. <span class="chip chip-rose">Tufal Khan</span> usurped <span class="chip chip-rose">Burhan Imad Shah</span> (last ruler) in <span class="chip chip-rose">1574</span>, and in the same year, it was annexed to the Sultanate of <span class="chip chip-purple">Murtaza I</span>, Sultan of Ahmadnagar.</p>
+          </div>
+
+          <div class="bg-white/[0.03] rounded-xl p-5 border border-white/5">
+            <h3 class="font-semibold text-white mb-3"><i class="fa-solid fa-flag mr-2 text-purple-400"></i>Qutb Shahis of Golconda <span class="chip chip-rose">1518–1687</span></h3>
+            <p class="text-sm text-white/70">Founded by <span class="chip chip-purple">Quli Qutub Shah</span>, who made <span class="chip chip-green">Golconda</span> his capital after building the famous Golconda fort. <span class="chip chip-yellow">Muhammad Quli Qutub Shah</span> was the greatest of all; he founded the city of <span class="chip chip-cyan">Hyderabad</span> and built the <span class="chip chip-purple">Charminar</span> in it. The dynasty ruled for <span class="chip chip-rose">171 years</span> until Aurangzeb's army conquered Golconda in <span class="chip chip-rose">1687</span>. Muhammad Quli Qutb Shah wrote the <span class="chip chip-blue">Kulliyat-i-Muhammad Quli Qutb Shah</span> in Dakhani Urdu. The Qutb Shahi dynasty were <span class="chip chip-rose">Shia Muslims</span> belonging to a <span class="chip chip-purple">Turkmen tribe</span> from the Turkmenistan-Armenia region.</p>
+          </div>
+
+          <div class="bg-white/[0.03] rounded-xl p-5 border border-white/5 md:col-span-2">
+            <h3 class="font-semibold text-white mb-3"><i class="fa-solid fa-flag mr-2 text-yellow-400"></i>Barid Shahis of Bidar <span class="chip chip-rose">1528–1619</span></h3>
+            <p class="text-sm text-white/70">Founded by <span class="chip chip-purple">Ali Barid</span>. The founder of the Barid Shahi dynasty, <span class="chip chip-cyan">Qasim Barid</span>, joined the service of Bahmani ruler <span class="chip chip-blue">Mahmud Shah</span> as a <span class="chip chip-purple">Sar-Naubat</span>. He later became the <span class="chip chip-purple">mir-jumla</span> of the Bahmani sultanate. In <span class="chip chip-rose">1492</span>, he declared independence and carved out the <span class="chip chip-green">Bidar sultanate</span>, the smallest of the five Deccan sultanates. <span class="chip chip-rose">Amir Barid Shah III</span>, the last ruler of the Bidar Sultanate, fell in <span class="chip chip-rose">1619</span>, and the <span class="chip chip-blue">Bijapur Sultanate</span> annexed the Sultanate.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="bahmani-admin">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-yellow mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-yellow"><i class="fa-solid fa-building-columns"></i></div>
+        <h2 class="text-2xl font-bold text-white">Bahmani Administration</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-solid fa-sitemap mr-2 text-yellow-400"></i> The Bahmani administrative system was well-organised. The Sultanate was divided into <span class="chip chip-rose">four</span> (before Gawan; Gawan divided the Sultanate into <span class="chip chip-rose">eight</span> units) administrative units called <span class="chip chip-purple">'taraf'</span> or provinces. These provinces were <span class="chip chip-blue">Daulatabad, Bidar, Berar, and Gulbarga</span>.</p>
+        <p><i class="fa-solid fa-coins mr-2 text-yellow-400"></i> The salaries and obligations of every noble were fixed. If they were short of the stipulated troops, the tarafdar had to reimburse the amount to the central government. Nobles were given their salary either in cash or in the form of a grant of land or <span class="chip chip-cyan">'jagir'</span>.</p>
+        <p><i class="fa-solid fa-gun mr-2 text-yellow-400"></i> The Bahamani was familiar with the use of <span class="chip chip-rose">firearms</span>, and they employed <span class="chip chip-purple">Turkish and Portuguese experts</span> to train the soldiers in the latest weaponry of warfare. Bahmani rulers depended on military support for their amirs.</p>
+
+        <div class="faq-section mt-4">
+          <input type="checkbox" id="faq-bahmani-officials" class="faq-checkbox">
+          <label for="faq-bahmani-officials" class="faq-toggle flex items-center gap-3 bg-white/[0.03] rounded-xl p-4 border border-white/5 cursor-pointer">
+            <i class="fa-solid fa-table text-yellow-400"></i>
+            <span class="text-white font-medium flex-1">Bahmani Officials</span>
+            <i class="fa-solid fa-chevron-down text-white/30 transition-transform duration-300"></i>
+          </label>
+          <div class="faq-content mt-3">
+            <div class="overflow-x-auto">
+              <table class="w-full text-sm text-white/70">
+                <thead>
+                  <tr class="border-b border-white/10">
+                    <th class="text-left py-2 px-3 text-white/50 font-medium">Officer</th>
+                    <th class="text-left py-2 px-3 text-white/50 font-medium">Role</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr class="border-b border-white/5"><td class="py-2 px-3"><span class="chip chip-rose">Vakil-us-Sultana</span></td><td class="py-2 px-3">Equivalent to Naib Sultan of Delhi Sultanate</td></tr>
+                  <tr class="border-b border-white/5"><td class="py-2 px-3"><span class="chip chip-purple">Peshwa</span></td><td class="py-2 px-3">Attached to the Vakil</td></tr>
+                  <tr class="border-b border-white/5"><td class="py-2 px-3"><span class="chip chip-yellow">Wazir-i-Kul</span></td><td class="py-2 px-3">Prime Minister; Supervised all other ministries</td></tr>
+                  <tr class="border-b border-white/5"><td class="py-2 px-3"><span class="chip chip-blue">Amir-i-Jumla</span></td><td class="py-2 px-3">Head of the Finance Department</td></tr>
+                  <tr class="border-b border-white/5"><td class="py-2 px-3"><span class="chip chip-green">Wazir</span></td><td class="py-2 px-3">Deputy Chief of the Finance Department</td></tr>
+                  <tr class="border-b border-white/5"><td class="py-2 px-3"><span class="chip chip-cyan">Wazir Ashraf</span></td><td class="py-2 px-3">Head of the Foreign affairs and Royal Court</td></tr>
+                  <tr class="border-b border-white/5"><td class="py-2 px-3"><span class="chip chip-purple">Sadr-i-Jahan</span></td><td class="py-2 px-3">Head of the Judicial and Charities department</td></tr>
+                  <tr class="border-b border-white/5"><td class="py-2 px-3"><span class="chip chip-rose">Kotwal</span></td><td class="py-2 px-3">Head of the Police Department</td></tr>
+                  <tr class="border-b border-white/5"><td class="py-2 px-3"><span class="chip chip-orange">Tarafdar</span></td><td class="py-2 px-3">Provincial Governor</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="bahmani-art">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-rose mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-rose"><i class="fa-solid fa-landmark"></i></div>
+        <h2 class="text-2xl font-bold text-white">Bahmani Art &amp; Architecture</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-solid fa-book mr-2 text-rose-400"></i> <span class="chip chip-green">Arabic, Persian and Urdu</span> literature flourished during this period. <span class="chip chip-purple">Mohammad Gawan</span> wrote poems in the Persian language. His works include <span class="chip chip-cyan">Riyaz-ul-Insha</span>, <span class="chip chip-cyan">Manazir-ul-Insha</span>. <span class="chip chip-yellow">"Dakini Urdu"</span>, a new dialect, gained popularity during this time. <span class="chip chip-blue">Khwaja Bande Nawaz Gesu Daraj</span>, a famous Sufi saint of Gulbarga, wrote in this language.</p>
+        <p><i class="fa-solid fa-draw-polygon mr-2 text-rose-400"></i> <span class="chip chip-purple">Indo-Islamic style</span> of architecture was followed with some improvisation. There was a use of local materials to construct the buildings. The architecture was heavily influenced by <span class="chip chip-blue">Persian architecture</span>.</p>
+        <p><i class="fa-solid fa-location-dot mr-2 text-rose-400"></i> <span class="chip chip-yellow">Gulbarga monuments</span>: Shah bazaar mosque, Hafta Gumbaz, Jama Masjid.</p>
+        <p><i class="fa-solid fa-location-dot mr-2 text-rose-400"></i> <span class="chip chip-yellow">Bidar monuments</span>: Mohammad Gawan's madarasa, solah khamba mosque, Rangeen mahal, Janata mahal.</p>
+        <p><i class="fa-solid fa-location-dot mr-2 text-rose-400"></i> <span class="chip chip-yellow">Bijapur monuments</span>: <span class="chip chip-green">Gol Gumbaz</span> (built by Mohammad Adil Shah in <span class="chip chip-rose">1656</span>), Ibrahim roza, Bara Kaman, Anand mahal, Chand Bawdi.</p>
+        <p><i class="fa-regular fa-gem mr-2 text-rose-400"></i> Features of this style included <span class="chip chip-purple">strong arches, tall minarets, huge domes, spacious Hazaras</span> and the <span class="chip chip-cyan">crescent moon</span> at the top of the building.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="bahmani-conclusion">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-orange mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-orange"><i class="fa-solid fa-flag-checkered"></i></div>
+        <h2 class="text-2xl font-bold text-white">Bahmani Kingdom — Conclusion</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-clock mr-2 text-orange-400"></i> The Bahamani Kingdom lasted for about <span class="chip chip-rose">180 years</span>.</p>
+        <p><i class="fa-solid fa-users mr-2 text-orange-400"></i> The five disintegrated Muslim states of South India fought against each other, but their primary enemy remained the Hindu Kingdom of Vijayanagar.</p>
+        <p><i class="fa-solid fa-crossed-swords mr-2 text-orange-400"></i> In <span class="chip chip-rose">1565</span>, the four states barring Berar formed a confederacy and fought against Vijayanagar in the <span class="chip chip-yellow">Battle of Talikota</span> and gave a crushing defeat to it.</p>
+        <p><i class="fa-solid fa-arrow-right mr-2 text-orange-400"></i> After that, <span class="chip chip-blue">Ahmednagar conquered Berar in 1574</span>, and <span class="chip chip-blue">Bijapur annexed Bidar in 1618–1619</span>.</p>
+        <p><i class="fa-regular fa-crown mr-2 text-orange-400"></i> The Mughal emperor <span class="chip chip-green">Akbar</span> occupied a part of Ahmednagar, and <span class="chip chip-green">Shah Jahan</span> occupied the rest. <span class="chip chip-purple">Aurangzeb</span> finally annexed the states of Bijapur and Golconda.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="gujarat">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-pink mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-pink"><i class="fa-solid fa-map"></i></div>
+        <h2 class="text-2xl font-bold text-white">Gujarat Sultanate</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-clock mr-2 text-pink-400"></i> Defeated by the forces of <span class="chip chip-rose">Alauddin Khilji</span>, Gujarat was annexed to the Delhi Sultanate in <span class="chip chip-rose">1297</span>. It then remained a province of the Delhi Sultanate until <span class="chip chip-rose">1401</span> when <span class="chip chip-blue">Zafar Khan</span>, the governor of Gujarat, declared himself an autonomous Sultan.</p>
+        <p><i class="fa-regular fa-star mr-2 text-pink-400"></i> In <span class="chip chip-rose">1407</span>, he assumed the title of <span class="chip chip-cyan">Muzaffar Shah</span> and defeated Sultan Hushang of Malwa to occupy <span class="chip chip-purple">Dhar</span>. He was succeeded by his grandson <span class="chip chip-blue">Ahmad Shah</span> who ruled for <span class="chip chip-rose">32 years</span> and built up a new city <span class="chip chip-green">Ahmadabad</span> and made it his capital.</p>
+        <p><i class="fa-regular fa-user mr-2 text-pink-400"></i> He was succeeded by his eldest son <span class="chip chip-purple">Muhammad Shah II</span> followed by <span class="chip chip-purple">Qutb-ud-din Ahmad Shah</span>, <span class="chip chip-purple">Daud Khan</span>, and <span class="chip chip-purple">Muhammad Shah II</span>. The nobles dethroned Daud Khan in <span class="chip chip-rose">1458</span> and chose <span class="chip chip-blue">Fath Khan</span>, son of Muhammad II, to be the ruler.</p>
+        <p><i class="fa-solid fa-crown mr-2 text-yellow-400"></i> Fath Khan, famous in history as <span class="chip chip-yellow">Mahmud Begarha</span>, assumed the title of <span class="chip chip-purple">Abu-i-Fath Mahmud</span>. Regarded as the <span class="chip chip-yellow">greatest Sultan of his dynasty</span>, Mahmud Begarha ruled between <span class="chip chip-rose">1458–1511</span>. He fought many battles and suppressed those nobles who desired to place his brother, <span class="chip chip-rose">Hasan Khan</span>, on the throne and defeated Hindu Chiefs who challenged his authority. He fought against the Portuguese and was backed by the <span class="chip chip-blue">Egyptian fleet</span>.</p>
+        <p><i class="fa-regular fa-user mr-2 text-pink-400"></i> His son, <span class="chip chip-purple">Khalil Khan</span>, who took the title of <span class="chip chip-cyan">Muzaffar Shah II</span>, succeeded him. Muzaffar was succeeded by <span class="chip chip-purple">Sikandar</span> and <span class="chip chip-purple">Mahmud II</span>.</p>
+        <p><i class="fa-solid fa-crown mr-2 text-yellow-400"></i> In July <span class="chip chip-rose">1526</span>, <span class="chip chip-yellow">Bahadur Shah</span> ascended the throne, and his period of reign showed the <span class="chip chip-yellow">zenith of the power</span> of the state of Gujarat. Bahadur Shah conquered <span class="chip chip-purple">Malwa in 1531</span> and plundered <span class="chip chip-purple">Chittor</span>, the Capital of Mewar. Portuguese murdered Bahadur Shah in <span class="chip chip-rose">1537</span>, after which no capable man ruled over Gujarat, and hence, it was finally conquered by the Mughal ruler <span class="chip chip-green">Akbar in 1572</span>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="malwa">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-indigo mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-indigo"><i class="fa-solid fa-map"></i></div>
+        <h2 class="text-2xl font-bold text-white">Malwa Sultanate</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-clock mr-2 text-indigo-400"></i> Malwa was first annexed by <span class="chip chip-rose">Alauddin Khalji</span> to the Delhi Sultanate and remained a part of it until later Tughluqs. Though not assuming the title of Sultan, <span class="chip chip-blue">Dilawar Khan</span>, appointed governor of Malwa by <span class="chip chip-purple">Firuz Tughluq</span> in <span class="chip chip-rose">1390</span>, made himself an independent ruler in <span class="chip chip-rose">1401</span>. He died in <span class="chip chip-rose">1405</span>.</p>
+        <p><i class="fa-regular fa-user mr-2 text-indigo-400"></i> His son and successor <span class="chip chip-blue">Alp Khan</span>, assumed the title of <span class="chip chip-purple">Husang Shah</span>. He was once defeated and imprisoned by Muzaffar Shah, ruler of Gujarat, but later on he made himself an independent ruler of Malwa. He built <span class="chip chip-green">Mandu</span> and made it his capital. He died in <span class="chip chip-rose">1435</span> and was succeeded by his son <span class="chip chip-purple">Ghazni Khan</span> under the title of <span class="chip chip-cyan">Muhammad Shah</span>.</p>
+        <p><i class="fa-regular fa-user mr-2 text-indigo-400"></i> He proved himself incompetent with his wazir, <span class="chip chip-rose">Mahmud Khan</span>, succeeding in dethroning him after a year. Assuming the title of <span class="chip chip-yellow">Mahmud Shah</span>, Mahmud Khan (<span class="chip chip-rose">1436–1469</span>) laid down the rule of the <span class="chip chip-purple">Khalji dynasty</span> in Malwa. He expanded the territory of his kingdom and received the approval of his title of Sultan from the <span class="chip chip-blue">Khalifa of Egypt</span>.</p>
+        <p><i class="fa-regular fa-user mr-2 text-indigo-400"></i> Mahmud Khan was succeeded by <span class="chip chip-purple">Ghiyas-ud-din</span>, who pursued a policy of peace with his neighbours and was known to enjoy the pleasures of life. Probably, he was poisoned by his son <span class="chip chip-rose">Nasir-ud-din</span>, who then took the throne.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider-grad my-8"></div>
+  <div class="text-center text-white/20 text-xs py-6">
+    <i class="fa-regular fa-copyright mr-1"></i> BPSC Medieval Indian History — <a href="med_ch3_part2.html" class="text-white/30 hover:text-white/60 transition">← Chapter 3 Part 2</a> &middot; <a href="med_ch4_part2.html" class="text-white/30 hover:text-white/60 transition">Continue to Part 2 →</a>
+  </div>
+</div>
+
+<a id="scrollTopBtn" class="scroll-top" href="#" onclick="window.scrollTo({top:0,behavior:'smooth'});return false">
+  <i class="fa-solid fa-arrow-up"></i>
+</a>
+
+<script>
+window.addEventListener('scroll',function(){
+  var h = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+  var p = (window.scrollY / h) * 100;
+  document.getElementById('progress-bar').style.width = p + '%';
+  document.getElementById('scrollTopBtn').classList.toggle('visible', window.scrollY > 400);
+});
+</script>
+</body>
+</html>

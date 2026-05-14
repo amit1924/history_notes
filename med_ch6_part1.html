@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mughal Empire — Part 1 | BPSC Medieval History</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+*{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;background:#0a0a0f;background-image:radial-gradient(ellipse at 20% 50%,rgba(72,0,255,0.05) 0%,transparent 50%),radial-gradient(ellipse at 80% 50%,rgba(255,0,128,0.05) 0%,transparent 50%);min-height:100vh}
+.gradient-text{background:linear-gradient(135deg,#f093fb,#f5576c,#4facfe,#00f2fe,#43e97b);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;background-size:300% 300%;animation:gradientShift 4s ease infinite}
+@keyframes gradientShift{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+.glow-card{background:linear-gradient(145deg,rgba(255,255,255,0.05),rgba(255,255,255,0.02));backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,0.06);transition:all .4s cubic-bezier(.175,.885,.32,1.275)}
+.glow-card:hover{transform:translateY(-4px);border-color:rgba(255,255,255,0.15);box-shadow:0 20px 60px -12px rgba(0,0,0,0.5)}
+.accent-pink{border-left:3px solid #f5576c}.accent-blue{border-left:3px solid #4facfe}.accent-green{border-left:3px solid #43e97b}.accent-purple{border-left:3px solid #a855f7}.accent-orange{border-left:3px solid #fb923c}.accent-cyan{border-left:3px solid #22d3ee}.accent-yellow{border-left:3px solid #fbbf24}.accent-rose{border-left:3px solid #f43f5e}.accent-indigo{border-left:3px solid #6366f1}.accent-emerald{border-left:3px solid #34d399}
+.bud-icon{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:10px;font-size:16px}
+.bud-icon-pink{background:rgba(245,87,108,0.15);color:#f5576c}.bud-icon-blue{background:rgba(79,172,254,0.15);color:#4facfe}.bud-icon-green{background:rgba(67,233,123,0.15);color:#43e97b}.bud-icon-purple{background:rgba(168,85,247,0.15);color:#a855f7}.bud-icon-orange{background:rgba(251,146,60,0.15);color:#fb923c}.bud-icon-cyan{background:rgba(34,211,238,0.15);color:#22d3ee}.bud-icon-yellow{background:rgba(251,191,36,0.15);color:#fbbf24}.bud-icon-rose{background:rgba(244,63,94,0.15);color:#f43f5e}.bud-icon-indigo{background:rgba(99,102,241,0.15);color:#6366f1}.bud-icon-emerald{background:rgba(52,211,153,0.15);color:#34d399}
+.faq-checkbox{display:none}
+.faq-content{max-height:0;overflow:hidden;transition:max-height .5s ease,opacity .4s ease;opacity:0}
+.faq-checkbox:checked~.faq-content{max-height:5000px;opacity:1}
+.faq-checkbox:checked~.faq-toggle .fa-chevron-down{transform:rotate(180deg)}
+.faq-toggle{cursor:pointer;user-select:none}
+.faq-toggle .fa-chevron-down{transition:transform .4s ease}
+.chip{display:inline-block;padding:.2rem .7rem;border-radius:999px;font-size:.7rem;font-weight:600;letter-spacing:.02em}
+.chip-pink{background:rgba(245,87,108,0.15);color:#f5576c;border:1px solid rgba(245,87,108,0.25)}
+.chip-blue{background:rgba(79,172,254,0.15);color:#4facfe;border:1px solid rgba(79,172,254,0.25)}
+.chip-green{background:rgba(67,233,123,0.15);color:#43e97b;border:1px solid rgba(67,233,123,0.25)}
+.chip-purple{background:rgba(168,85,247,0.15);color:#a855f7;border:1px solid rgba(168,85,247,0.25)}
+.chip-orange{background:rgba(251,146,60,0.15);color:#fb923c;border:1px solid rgba(251,146,60,0.25)}
+.chip-cyan{background:rgba(34,211,238,0.15);color:#22d3ee;border:1px solid rgba(34,211,238,0.25)}
+.chip-yellow{background:rgba(251,191,36,0.15);color:#fbbf24;border:1px solid rgba(251,191,36,0.25)}
+.chip-rose{background:rgba(244,63,94,0.15);color:#f43f5e;border:1px solid rgba(244,63,94,0.25)}
+.chip-emerald{background:rgba(52,211,153,0.15);color:#34d399;border:1px solid rgba(52,211,153,0.25)}
+.chip-indigo{background:rgba(99,102,241,0.15);color:#6366f1;border:1px solid rgba(99,102,241,0.25)}
+.divider-grad{height:2px;background:linear-gradient(90deg,transparent,rgba(255,255,255,0.1),transparent)}
+.prog-bar{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,#f5576c,#4facfe,#43e97b,#a855f7,#fbbf24);background-size:200% 100%;animation:shimmer 2s linear infinite;z-index:9999;transition:width .3s ease}
+@keyframes shimmer{0%{background-position:0% 0%}100%{background-position:200% 0%}}
+.toc-link{color:rgba(255,255,255,0.6);transition:all .3s ease;font-size:.85rem;padding:.3rem .75rem;border-radius:6px;display:block}
+.toc-link:hover{color:#fff;background:rgba(255,255,255,0.05);text-decoration:none}
+.scroll-top{position:fixed;bottom:2rem;right:2rem;width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,#f5576c,#4facfe);color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.2rem;box-shadow:0 8px 32px rgba(245,87,108,0.3);transition:all .4s ease;opacity:0;transform:translateY(20px);pointer-events:none;z-index:9999}
+.scroll-top.visible{opacity:1;transform:translateY(0);pointer-events:auto}
+.scroll-top:hover{transform:translateY(-4px);box-shadow:0 12px 40px rgba(245,87,108,0.5)}
+</style>
+</head>
+<body>
+
+<div id="progress-bar" class="prog-bar" style="width:0%"></div>
+
+<div class="max-w-5xl mx-auto px-4 py-8">
+  <div class="text-center mb-12">
+    <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10 text-xs text-white/50 mb-4">
+      <i class="fa-regular fa-bookmark text-orange-400"></i> Medieval Indian History — Chapter 6
+    </div>
+    <h1 class="text-4xl md:text-5xl font-black gradient-text leading-tight mb-3">
+      <i class="fa-solid fa-chess-king mr-3" style="-webkit-text-fill-color:initial;background:linear-gradient(135deg,#f093fb,#f5576c);-webkit-background-clip:text;background-clip:text"></i>
+      Mughal Empire &mdash; Part 1
+    </h1>
+    <p class="text-white/40 text-sm md:text-base max-w-xl mx-auto">
+      <i class="fa-regular fa-circle-info mr-1"></i> Babur &middot; Humayun &middot; Sher Shah &middot; Akbar &middot; Part 1
+    </p>
+  </div>
+
+  <div class="divider-grad my-8"></div>
+
+  <details class="bg-white/[0.03] rounded-2xl border border-white/10 mb-4 overflow-hidden group">
+    <summary class="flex items-center gap-3 p-5 cursor-pointer hover:bg-white/[0.02] transition-colors list-none marker:hidden">
+      <div class="bud-icon bud-icon-orange"><i class="fa-solid fa-list"></i></div>
+      <div class="flex-1"><span class="text-white font-semibold text-lg">Contents</span></div>
+      <i class="fa-solid fa-chevron-down text-white/30 group-open:rotate-180 transition-transform duration-300"></i>
+    </summary>
+    <div class="px-5 pb-5 grid grid-cols-1 md:grid-cols-2 gap-1">
+      <a href="#babur-background" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-pink-400"></i>Babur — Background &amp; Early Life</a>
+      <a href="#babur-panipat" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-pink-400"></i>First Battle of Panipat (1526)</a>
+      <a href="#babur-khanwa" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-pink-400"></i>Battle of Khanwa (1527) &amp; Later Campaigns</a>
+      <a href="#babur-legacy" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-pink-400"></i>Babur — Legacy &amp; Baburnama</a>
+      <a href="#humayun" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-blue-400"></i>Humayun (1530–1540)</a>
+      <a href="#humayun-exile" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-blue-400"></i>Humayun — Exile &amp; Return</a>
+      <a href="#sher-shah" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-green-400"></i>Sher Shah Suri (1540–1545)</a>
+      <a href="#sher-admin" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-green-400"></i>Sher Shah — Administration</a>
+      <a href="#sher-revenue" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-green-400"></i>Revenue, Currency &amp; Roads</a>
+      <a href="#sher-contributions" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-green-400"></i>Contributions of Sher Shah</a>
+      <a href="#akbar-early" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-purple-400"></i>Akbar — Early Life &amp; Bairam Khan</a>
+      <a href="#akbar-expansion" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-purple-400"></i>Military Expansion &amp; Three Periods</a>
+      <a href="#akbar-rajput" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-purple-400"></i>Rajput Policy</a>
+      <a href="#akbar-religious" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-purple-400"></i>Religious Policy &amp; Din-i-Ilahi</a>
+      <a href="#akbar-mansabdari" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-purple-400"></i>Mansabdari &amp; Land Revenue</a>
+      <a href="#akbar-culture" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-purple-400"></i>Art, Culture &amp; Navratnas</a>
+    </div>
+  </details>
+
+  <section id="babur-background">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-pink mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-pink"><i class="fa-solid fa-person"></i></div>
+        <h2 class="text-2xl font-bold text-white">Babur — Background &amp; Early Life</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-calendar mr-2 text-pink-400"></i> The Mughals were considered descendants of two great lineages. From the father's side, they were the descendants of <span class="chip chip-rose">Timur (died 1404)</span>, the ruler of Iran, Iraq and modern-day Turkey. From their mother's side, they were successors of <span class="chip chip-cyan">Genghis Khan (died 1227)</span>, ruler of the Mongol tribes, China and Central Asia. However, the Mughals did not like to be called Mongol.</p>
+        <p><i class="fa-solid fa-crown mr-2 text-pink-400"></i> Babur's original name was <span class="chip chip-rose">Zahiruddin Muhammad</span>. He was born on <span class="chip chip-blue">14 February 1483</span>. His father was Umer Sheikh Mirza, who was given the throne of Farghana by Babur's maternal grandmother. Babur succeeded to <span class="chip chip-green">Farghana</span>, a small state in <span class="chip chip-purple">Trans-Oxiana</span>, at the young age of <span class="chip chip-rose">twelve</span> in 1494.</p>
+        <p><i class="fa-solid fa-person-walking mr-2 text-pink-400"></i> Similar to countless earlier invaders from Central Asia, Babur was drawn to India by the lure of its fabulous wealth. Babur writes in his autobiography (<span class="chip chip-cyan">Baburnama</span>) that he had an attachment to Indian culture and environment since his childhood.</p>
+        <p><i class="fa-solid fa-people-arrows mr-2 text-pink-400"></i> At this time, Central Asian politics was divided into three empires: <span class="chip chip-rose">Uzbek, Turks, and Safavid</span>. Babur's father was killed by the Samarqand ruler <span class="chip chip-orange">Shaivani Khan</span>. With the help of Wazir Khan, Baisangar Mirza and Abu Bakra, Babur succeeded in capturing the fort of <span class="chip chip-green">Samarqand</span>. Later Shaivani Khan surrounded the fort and stopped the food supply. Babur agreed to surrender and later got his sister married to Shaivani Khan. For a few years, Babur had been a wandering ruler with neither control of Farghana nor Samarqand.</p>
+        <p><i class="fa-solid fa-handshake mr-2 text-pink-400"></i> Baisangar Mirza made an alliance with <span class="chip chip-purple">Shah Ismail I of Iran</span>, attacked Samarqand and defeated Shaivani Khan. When Babur was supposed to take the throne, he came to know that he would be ruling under the suzerainty of the Shah as per the agreement made by Baisangar Mirza. He came to know that the Kabul ruler (one of his uncles) died without an heir, so he went for a marriage alliance with Gulrukh after which he got the throne of <span class="chip chip-blue">Kabul (1504)</span>, from where he captured Bhira and Sialkot (1520) and Lahore.</p>
+        <p><i class="fa-solid fa-building-columns mr-2 text-pink-400"></i> The political situation in north-west India was suitable for Babur's entry into India. <span class="chip chip-rose">Sikandar Lodi died in 1517</span>, and was succeeded by his son <span class="chip chip-purple">Ibrahim Lodi</span>. Ibrahim's efforts to create a strong, centralised empire alarmed the Afghan chiefs and the Rajputs. One of the most powerful Afghan chiefs was <span class="chip chip-cyan">Daulat Khan Lodi</span>, the governor of Punjab, almost an independent ruler.</p>
+        <p><i class="fa-solid fa-envelope mr-2 text-pink-400"></i> In <span class="chip chip-green">1518–19</span>, Babur conquered the great fort of <span class="chip chip-blue">Bhira</span>. He then sent letters and verbal messages to Daulat Khan and Ibrahim Lodi, demanding the cession of areas which had earlier belonged to the Turks. However, Daulat Khan detained Babur's envoy at Lahore, neither granting him an audience nor letting him go to Ibrahim Lodi.</p>
+        <p><i class="fa-solid fa-people-group mr-2 text-pink-400"></i> It is also said that Daulat Khan Lodhi invited Babur to invade India when he was insulted by his nephew Ibrahim Lodhi in the court. He thought that Babur would come to India as other invaders came and got back after plundering. However, <span class="chip chip-rose">Babur's intention was to settle</span> in the Indian land. When Babur returned to Kabul, Daulat Khan occupied Bhira and expelled Babur's agents posted there. In <span class="chip chip-blue">1520–21</span>, Babur once again crossed the Indus and easily captured Bhira and Sialkot — the twin gateways to Hindustan. Lahore also capitulated to him.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="babur-panipat">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-pink mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-pink"><i class="fa-solid fa-crossed-swords"></i></div>
+        <h2 class="text-2xl font-bold text-white">First Battle of Panipat (1526)</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-solid fa-crossed-swords mr-2 text-pink-400"></i> In <span class="chip chip-blue">1526</span>, Babur founded the Mughal dynasty by defeating the Sultan of Delhi, <span class="chip chip-rose">Ibrahim Lodhi</span>, in the <span class="chip chip-purple">First Battle of Panipat</span>.</p>
+        <p><i class="fa-solid fa-shield-halved mr-2 text-pink-400"></i> Babur defeated the numerically superior forces of the last Delhi Sultan Ibrahim Lodi. Babur used the <span class="chip chip-cyan">Ottoman (Rumi) method of warfare</span>, wherein he used gunpowder and artillery and encircled Lodhi's army from both flanks. From the centre, his cavalry mounted an attack with arrows and gunners under expert Ottoman gunners — <span class="chip chip-green">Ustad Ali and Mustafa</span>, whereas the trenches and barricades provided ample defence against the march of the enemy.</p>
+        <p><i class="fa-solid fa-star mr-2 text-yellow-400"></i> The battle of Panipat was indeed one of the decisive battles of Indian history. It broke the power of the Lodis and opened up the entire territory up to <span class="chip chip-cyan">Jaunpur</span> to Babur's control. The rich treasures stored by the Lodi Sultans at <span class="chip chip-orange">Agra</span> relieved Babur of his financial difficulties. However, Babur had to wage two hard-fought battles before he could consolidate his position — one against <span class="chip chip-rose">Rana Sanga of Mewar</span> and the other against the eastern Afghans. Thus, politically the battle of Panipat was not as decisive as it was militarily. However, it marks a new phase in the struggle to establish a hegemonic political power in north India.</p>
+      </div>
+
+      <details class="mt-4 bg-white/[0.03] rounded-xl border border-white/5 overflow-hidden">
+        <summary class="flex items-center gap-3 p-4 cursor-pointer hover:bg-white/[0.02] transition-colors list-none marker:hidden">
+          <i class="fa-regular fa-circle-question text-pink-400"></i>
+          <span class="text-white/80 text-sm font-medium">Why is Panipat significant in Indian history?</span>
+          <i class="fa-solid fa-chevron-down text-white/30 ml-auto transition-transform duration-300"></i>
+        </summary>
+        <div class="px-4 pb-4 text-white/60 text-sm space-y-2">
+          <p>The First Battle of Panipat (1526) marked the beginning of the Mughal Empire in India. It introduced gunpowder and artillery warfare on a large scale in northern India. It broke the power of the Lodi dynasty and opened Delhi and Agra's treasures to Babur, solving his financial difficulties. However, it was not a complete political victory — Babur still had to defeat Rana Sanga (Rajputs) and the eastern Afghans to consolidate his position.</p>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <section id="babur-khanwa">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-pink mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-pink"><i class="fa-solid fa-map-location-dot"></i></div>
+        <h2 class="text-2xl font-bold text-white">Battle of Khanwa (1527) &amp; Later Campaigns</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-solid fa-crossed-swords mr-2 text-pink-400"></i> Babur fought against <span class="chip chip-rose">Rana Sanga of Mewar</span> in the <span class="chip chip-blue">Battle of Khanwa on 17 March 1527</span> and won this battle. This battle consolidated Mughal power in northern India against the Rajput confederacy led by Rana Sanga.</p>
+        <p><i class="fa-solid fa-crossed-swords mr-2 text-pink-400"></i> In the <span class="chip chip-blue">Battle of Chanderi on 21 January 1528</span>, Babur fought against <span class="chip chip-rose">Medini Rai</span>, the Rajput chief of Chanderi. Babur won this battle and captured Chanderi from the Rajput ruler.</p>
+        <p><i class="fa-solid fa-crossed-swords mr-2 text-pink-400"></i> The last victory was marked against <span class="chip chip-rose">Mahmud Lodi</span> (younger brother of Ibrahim Lodi) in the <span class="chip chip-blue">Battle of Ghagra in 1529</span>. Mahmud Lodi escaped to Burma. A friendly treaty was signed with <span class="chip chip-cyan">Nusrat Shah of Bengal</span>.</p>
+        <p><i class="fa-solid fa-flag-checkered mr-2 text-green-400"></i> Babur ruled over India for four years <span class="chip chip-green">(1526–30)</span>. On his death in <span class="chip chip-rose">1530</span>, he left behind a new Empire which encompassed all of northern India from the <span class="chip chip-blue">Indus River</span> on the West to <span class="chip chip-blue">Bihar</span> on the East and from the <span class="chip chip-cyan">Himalayas</span> in the North to <span class="chip chip-cyan">Gwalior</span> in the South.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="babur-legacy">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-pink mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-pink"><i class="fa-solid fa-book"></i></div>
+        <h2 class="text-2xl font-bold text-white">Babur — Legacy &amp; Baburnama</h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-white/80 text-sm">
+        <div class="bg-white/[0.03] rounded-xl p-5 border border-white/5">
+          <div class="flex items-center gap-2 mb-3"><i class="fa-solid fa-feather text-pink-400"></i><h3 class="font-semibold text-white">Baburnama</h3></div>
+          <p class="text-white/70 leading-relaxed">Babur wrote his autobiography, the <span class="chip chip-rose">Baburnama</span> (also called Tuzuk-i-Baburi), in the <span class="chip chip-blue">Chaghtai Turkic</span> language. It is considered one of the finest pieces of autobiographical literature in world history and provides a vivid account of his life, battles, and the flora and fauna of India.</p>
+        </div>
+        <div class="bg-white/[0.03] rounded-xl p-5 border border-white/5">
+          <div class="flex items-center gap-2 mb-3"><i class="fa-solid fa-trowel-bricks text-pink-400"></i><h3 class="font-semibold text-white">Architecture</h3></div>
+          <p class="text-white/70 leading-relaxed">Babur introduced <span class="chip chip-cyan">Persian-style gardens</span> (charbagh) in India. He built several gardens including the <span class="chip chip-green">Aram Bagh</span> in Agra. He also constructed mosques at Panipat, Sambhal, and Ayodhya.</p>
+        </div>
+        <div class="bg-white/[0.03] rounded-xl p-5 border border-white/5">
+          <div class="flex items-center gap-2 mb-3"><i class="fa-solid fa-scale-balanced text-pink-400"></i><h3 class="font-semibold text-white">Military Innovations</h3></div>
+          <p class="text-white/70 leading-relaxed">Babur introduced the use of <span class="chip chip-orange">gunpowder and artillery</span> in Indian warfare. His use of the Ottoman (Rumi) method — encircling the enemy with cannons and protected by trench-and-barricade defences — was a landmark in Indian military history.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="humayun">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-blue mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-blue"><i class="fa-solid fa-crown"></i></div>
+        <h2 class="text-2xl font-bold text-white">Humayun (1530–1540)</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-calendar mr-2 text-blue-400"></i> Humayun means <span class="chip chip-rose">"fortune"</span>, but he was the most unfortunate ruler of the Mughal Empire. He was the eldest son of Babur. Babur had four sons: <span class="chip chip-purple">Humayun, Kamran, Askari and Hindal</span>.</p>
+        <p><i class="fa-solid fa-hand-scissors mr-2 text-blue-400"></i> Humayun divided the Indian empire among his brothers. However, this proved to be a huge blunder on his part. <span class="chip chip-cyan">Kamran</span> was granted <span class="chip chip-green">Kabul and Kandahar</span>. <span class="chip chip-cyan">Askari and Hindal</span> got <span class="chip chip-green">Sambhal and Alwar</span> respectively.</p>
+        <p><i class="fa-solid fa-person-walking mr-2 text-blue-400"></i> When Humayun was busy fighting the Afghans in the east, he came to know that <span class="chip chip-rose">Bahadur Shah of Gujarat</span> was advancing towards Delhi. Therefore, he impulsively concluded a treaty with the Afghan leader <span class="chip chip-purple">Sher Khan (later Sher Shah Suri)</span> and proceeded towards Gujarat.</p>
+        <p><i class="fa-solid fa-flag mr-2 text-blue-400"></i> Humayun conquered Gujarat from Bahadur Shah and appointed Askari as its governor. However, soon Bahadur Shah retrieved Gujarat from Askari, who fled from there.</p>
+        <p><i class="fa-solid fa-crossed-swords mr-2 text-red-400"></i> In the meantime, Sher Khan became very powerful in the east. Humayun was thoroughly defeated by <span class="chip chip-rose">Sher Khan (Sher Shah Suri)</span> in the <span class="chip chip-blue">Battle of Chausa in 1539</span> and the <span class="chip chip-blue">Battle of Kannauj (Battle of Bilgram) in 1540</span>.</p>
+        <p><i class="fa-regular fa-clock mr-2 text-blue-400"></i> Sher Khan annihilated the Mughal army, and Humayun escaped from there. <span class="chip chip-rose">Humayun went into exile for the next fifteen years</span>.</p>
+      </div>
+
+      <details class="mt-4 bg-white/[0.03] rounded-xl border border-white/5 overflow-hidden">
+        <summary class="flex items-center gap-3 p-4 cursor-pointer hover:bg-white/[0.02] transition-colors list-none marker:hidden">
+          <i class="fa-regular fa-circle-question text-blue-400"></i>
+          <span class="text-white/80 text-sm font-medium">Why did Humayun's division of empire prove to be a blunder?</span>
+          <i class="fa-solid fa-chevron-down text-white/30 ml-auto transition-transform duration-300"></i>
+        </summary>
+        <div class="px-4 pb-4 text-white/60 text-sm space-y-2">
+          <p>Humayun divided the Mughal empire among his brothers — Kamran got Kabul and Kandahar, Askari got Sambhal, and Hindal got Alwar. This created multiple power centres and weakened Mughal unity. Kamran, in particular, remained semi-independent and often acted against Humayun's interests. This division made it difficult for Humayun to concentrate resources against his main enemies — the Afghans under Sher Shah Suri and the Gujarat Sultanate under Bahadur Shah.</p>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <section id="humayun-exile">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-blue mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-blue"><i class="fa-solid fa-rotate-left"></i></div>
+        <h2 class="text-2xl font-bold text-white">Humayun — Exile &amp; Return</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-solid fa-person-walking mr-2 text-blue-400"></i> Humayun got the opportunity to return in <span class="chip chip-green">1545</span> when <span class="chip chip-rose">Sher Shah died</span>. The successors of Sher Shah were not strong enough to hold the empire together.</p>
+        <p><i class="fa-solid fa-flag mr-2 text-blue-400"></i> Humayun marched from <span class="chip chip-purple">Kabul to Delhi in 1555</span> and defeated <span class="chip chip-cyan">Sikandar Sur</span> in Punjab. Then he marched to Delhi and Agra and took easy possession of Delhi and Agra.</p>
+        <p><i class="fa-regular fa-clock mr-2 text-blue-400"></i> However, he could rule only for <span class="chip chip-rose">six months</span>. He died in <span class="chip chip-rose">1556</span> due to his fall from the staircase of his library (some accounts say he slipped down the stairs of his palace).</p>
+      </div>
+
+      <details class="mt-4 bg-white/[0.03] rounded-xl border border-white/5">
+        <summary class="flex items-center gap-3 p-4 cursor-pointer hover:bg-white/[0.02] transition-colors list-none marker:hidden">
+          <i class="fa-regular fa-circle-question text-blue-400"></i>
+          <span class="text-white/80 text-sm font-medium">Humayun's exile — where did he go?</span>
+          <i class="fa-solid fa-chevron-down text-white/30 ml-auto transition-transform duration-300"></i>
+        </summary>
+        <div class="px-4 pb-4 text-white/60 text-sm space-y-2">
+          <p>After his defeat at Kannauj (1540), Humayun fled to Sindh, then to Marwar, and finally took refuge at the court of the Safavid ruler Shah Tahmasp in Iran. During this exile, his son Akbar was born at Amarkot in 1542. With Persian military support, Humayun recaptured Kandahar and Kabul in 1545, and eventually marched to India in 1555 after the Sur dynasty weakened.</p>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <section id="sher-shah">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-green mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-green"><i class="fa-solid fa-crown"></i></div>
+        <h2 class="text-2xl font-bold text-white">Sher Shah Suri (1540–1545)</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-calendar mr-2 text-green-400"></i> <span class="chip chip-rose">Sher Shah (1540–1545)</span> defeated Humayun badly in the Battle of Chausa and Kannauj (1540). Sher Shah Suri is one of those great men in history who rose to greatness from a humble position and established the <span class="chip chip-purple">Second Afghan Empire</span> ruling from its capital <span class="chip chip-green">Sasaram</span>.</p>
+        <p><i class="fa-solid fa-person mr-2 text-green-400"></i> He was the son of <span class="chip chip-cyan">Hasan Khan</span>, who was a jagirdar of Sasaram in Bihar. His original name was <span class="chip chip-rose">Farid</span>. He served under the Afghan ruler of Bihar <span class="chip chip-purple">Bahar Khan Lohani</span>, who gave him the title <span class="chip chip-rose">Sher Khan</span> for his bravery.</p>
+        <p><i class="fa-solid fa-mosque mr-2 text-green-400"></i> Sher Shah was a pious Muslim and generally tolerant towards other religions. He employed <span class="chip chip-blue">Hindus in important offices</span>.</p>
+        <p><i class="fa-solid fa-map mr-2 text-green-400"></i> Except for <span class="chip chip-cyan">Kashmir</span>, his empire extended almost all parts of North India from <span class="chip chip-orange">Bengal to the Indus</span>. In the west, he conquered Malwa and almost the entire Rajasthan. He invaded the Bengal army and defeated them in the <span class="chip chip-blue">Battle of Surajgarh</span>.</p>
+        <p><i class="fa-solid fa-crossed-swords mr-2 text-green-400"></i> His last expedition was against <span class="chip chip-rose">Kalinjar</span> where a strong fort made it a challenging task for conquering Bundelkhand. During the siege, a gun burst and relentlessly injured Sher Shah. <span class="chip chip-rose">Sher Shah died in 1545</span> after he heard that the fort had been captured.</p>
+        <p><i class="fa-solid fa-coins mr-2 text-yellow-400"></i> He introduced the currency of the <span class="chip chip-rose">rupee</span>. Sher Shah also constructed a new city on the bank of the Yamuna near Delhi — the <span class="chip chip-green">Old Fort (Purana Qila)</span> and a fine mosque. Sher Shah also built his own <span class="chip chip-purple">Mausoleum at Sasaram</span>, which is considered one of the masterpieces of Indian architecture.</p>
+        <p><i class="fa-solid fa-book mr-2 text-green-400"></i> He patronized <span class="chip chip-cyan">Malik Muhammad Jayasi</span>, credited for writing the famous Hindi work <span class="chip chip-rose">Padmavat</span> during his reign. The book depicts the love story of Raja Ratan Singh of Chittor and his queen Padmavati. The same book also depicts the conflict between <span class="chip chip-purple">Alauddin Khilji and Ratan Sen</span>.</p>
+        <p><i class="fa-solid fa-people-arrows mr-2 text-green-400"></i> He was succeeded by <span class="chip chip-blue">Islam Shah</span> (his younger son) who ruled till 1553. Although Adil Khan, Sher Shah's eldest son, was nominated by him, the nobles regarded Islam Shah as more capable and efficient. Islam Shah was succeeded by <span class="chip chip-cyan">Firoz Shah Suri and Muhammad Adil Shah</span>.</p>
+        <p><i class="fa-regular fa-clock mr-2 text-green-400"></i> In <span class="chip chip-rose">1555</span>, the state of affairs in India was most deplorable. Muhammad Adil Shah, the last king of the Sur dynasty, was quite unfit to rule. Humayun, who was invited by some of his friends in India, accepted their invitation. He came and defeated <span class="chip chip-purple">Sikandar Sur at Sirhind in 1555</span>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="sher-admin">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-green mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-green"><i class="fa-solid fa-building-columns"></i></div>
+        <h2 class="text-2xl font-bold text-white">Sher Shah — Administration</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-white/80 text-sm">
+        <div class="bg-white/[0.03] rounded-xl p-5 border border-white/5">
+          <div class="flex items-center gap-2 mb-3"><i class="fa-solid fa-sitemap text-green-400"></i><h3 class="font-semibold text-white">Administrative Divisions</h3></div>
+          <ul class="space-y-2 text-white/70 list-none pl-0">
+            <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i><span class="chip chip-rose">Village</span> — smallest unit, headed by <span class="chip chip-blue">muqaddam</span> (village headman), sole link between government and village, responsible for law and order</li>
+            <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i><span class="chip chip-cyan">Pargana</span> — several villages, headed by <span class="chip chip-purple">shiqdar (shiqqdar-i shiqqdaran)</span> who collected revenue, regularly transferred; assisted by two <span class="chip chip-orange">karkuns</span> (clerks) who kept records in Hindi and Persian</li>
+            <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i><span class="chip chip-rose">Shiqq (Sarkar)</span> — several parganas, equal to Mughal sarkar; total of <span class="chip chip-green">66 sarkars</span> in Sher Shah's Empire</li>
+            <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i><span class="chip chip-cyan">Patwari</span> — village record keeper, not a state employee but from the village community</li>
+            <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i><span class="chip chip-purple">Munsif</span> — responsible for measuring land; <span class="chip chip-blue">munsif-i munsifan</span> performed amin's responsibilities at sarkar level</li>
+            <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i><span class="chip chip-rose">Qanungo</span> — managed records at pargana level, a hereditary semi-official</li>
+            <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i><span class="chip chip-orange">Fotadar</span> — assigned with the treasury of the pargana</li>
+          </ul>
+        </div>
+        <div class="bg-white/[0.03] rounded-xl p-5 border border-white/5">
+          <div class="flex items-center gap-2 mb-3"><i class="fa-solid fa-users-gear text-green-400"></i><h3 class="font-semibold text-white">Central Ministers</h3></div>
+          <p class="text-white/70 mb-2">The ruler was assisted by four important ministers:</p>
+          <ul class="space-y-1 text-white/70 list-none pl-0">
+            <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i><span class="chip chip-rose">Diwan-i-Arz</span> — Military department</li>
+            <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i><span class="chip chip-blue">Diwan-i-Wizarat</span> — Finance department</li>
+            <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i><span class="chip chip-purple">Diwan-i-Insha</span> — Royal correspondence</li>
+            <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i><span class="chip chip-cyan">Diwan-i-Risalat</span> — Religious affairs &amp; appeals</li>
+          </ul>
+          <p class="text-white/70 mt-3">Accounts were managed both in Persian and local languages (Hindavi). Both shiqdar and munsif were directly appointed by the government.</p>
+        </div>
+      </div>
+
+      <details class="mt-4 bg-white/[0.03] rounded-xl border border-white/5">
+        <summary class="flex items-center gap-3 p-4 cursor-pointer hover:bg-white/[0.02] transition-colors list-none marker:hidden">
+          <i class="fa-regular fa-circle-question text-green-400"></i>
+          <span class="text-white/80 text-sm font-medium">What made Sher Shah's administrative system unique?</span>
+          <i class="fa-solid fa-chevron-down text-white/30 ml-auto transition-transform duration-300"></i>
+        </summary>
+        <div class="px-4 pb-4 text-white/60 text-sm space-y-2">
+          <p>Sher Shah's administration was a well-organized system that later became the model for Akbar's administration. The key features were: (1) clear hierarchy from village (muqaddam) to pargana (shiqdar) to sarkar (shiqq); (2) regular transfers of officials to prevent corruption; (3) bilingual record-keeping (Persian + Hindavi); (4) direct government appointment of key officials; (5) separation of revenue collection (shiqdar) from record-keeping (qanungo) and treasury (fotadar); (6) hereditary patwari system at village level.</p>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <section id="sher-revenue">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-green mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-green"><i class="fa-solid fa-coins"></i></div>
+        <h2 class="text-2xl font-bold text-white">Revenue, Currency &amp; Roads</h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-white/80 text-sm">
+        <div class="bg-white/[0.03] rounded-xl p-5 border border-white/5">
+          <div class="flex items-center gap-2 mb-3"><i class="fa-solid fa-chart-simple text-green-400"></i><h3 class="font-semibold text-white">Land Revenue System</h3></div>
+          <ul class="space-y-1 text-white/70 list-none pl-0">
+            <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i>Land was surveyed carefully</li>
+            <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i>Three classes of cultivable land: <span class="chip chip-rose">good, middle, bad</span></li>
+            <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i>System of <span class="chip chip-purple">Patta and Qabuliat</span> — amount payable written on patta and notified to each peasant</li>
+            <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i>Cess of <span class="chip chip-cyan">2.5 seers per bigha</span> for famine/natural calamity protection</li>
+            <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i>State took <span class="chip chip-rose">one-third</span> of average produce</li>
+            <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i>Payment allowed in <span class="chip chip-orange">cash or crop</span></li>
+          </ul>
+        </div>
+        <div class="bg-white/[0.03] rounded-xl p-5 border border-white/5">
+          <div class="flex items-center gap-2 mb-3"><i class="fa-solid fa-coins text-yellow-400"></i><h3 class="font-semibold text-white">Currency</h3></div>
+          <ul class="space-y-1 text-white/70 list-none pl-0">
+            <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i>Introduced new silver coins called <span class="chip chip-rose">"Dam"</span></li>
+            <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i>These coins remained in circulation until <span class="chip chip-blue">1835</span></li>
+            <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i>Introduced the <span class="chip chip-purple">rupee</span> currency</li>
+          </ul>
+        </div>
+        <div class="bg-white/[0.03] rounded-xl p-5 border border-white/5">
+          <div class="flex items-center gap-2 mb-3"><i class="fa-solid fa-road text-green-400"></i><h3 class="font-semibold text-white">Roads &amp; Communications</h3></div>
+          <ul class="space-y-1 text-white/70 list-none pl-0">
+            <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i>Extended the <span class="chip chip-rose">Grand Trunk Road</span> from <span class="chip chip-blue">Chittagong (Bengal)</span> to <span class="chip chip-blue">Kabul (Afghanistan)</span></li>
+            <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i>Rebuilt old imperial road (Grand Highway) from <span class="chip chip-purple">Indus to Sonargaon</span></li>
+            <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i>Road from <span class="chip chip-cyan">Agra to Jodhpur and Chittor</span>, linking to Gujarat seaports</li>
+            <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i>Road from <span class="chip chip-orange">Lahore to Multan</span> — Multan was staging point for caravans to West and Central Asia</li>
+            <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i>Constructed <span class="chip chip-rose">Sarai</span> every <span class="chip chip-blue">2 kos (≈8 km)</span> on these roads</li>
+            <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i>Built <span class="chip chip-purple">1,700 Sarais</span> — fortified hotels with separate accommodation for Hindus and Muslims</li>
+            <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i>Brahmans appointed to provide beds and food to Hindu travellers</li>
+            <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i>Each Sarai under a <span class="chip chip-cyan">Shahna (custodian)</span> with watchmen</li>
+            <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i>Roads and Sarais known as <span class="chip chip-rose">'the arteries of the empire'</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="sher-contributions">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-green mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-green"><i class="fa-solid fa-scale-balanced"></i></div>
+        <h2 class="text-2xl font-bold text-white">Contributions of Sher Shah</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-solid fa-gavel mr-2 text-green-400"></i> His most important contribution was the <span class="chip chip-rose">re-establishment of law and order</span> across the length and breadth of his empire. He firmly dealt with robbers and dacoits and with zamindars who refused to pay land revenue or disobeyed the orders of the government.</p>
+        <p><i class="fa-solid fa-scale-balanced mr-2 text-green-400"></i> If there was any theft or crime in the villages, then the <span class="chip chip-blue">muqaddam and zamindars</span> of those areas were punished instead of the person who did the crime, so that these officials may work for law and order.</p>
+        <p><i class="fa-solid fa-shield mr-2 text-green-400"></i> It is said that if an old woman with a basket full of gold on her head would cross through woods, no thief or robber would come near her. The reason behind it was the fear of punishment which Sher Shah inflicted. It was due to the strict law and order system of Sher Shah.</p>
+        <p><i class="fa-regular fa-star mr-2 text-green-400"></i> Sher Shah emphasized justice. According to him, <span class="chip chip-cyan">"Justice is the most excellent of religious rites, and it is approved alike by the king of infidels and of the faithful"</span>. To ensure justice, Qazis were appointed in separate places. His son, Islam Shah, codified the laws.</p>
+        <p><i class="fa-solid fa-people-group mr-2 text-green-400"></i> Sher Shah was not a religious bigot. He did not initiate any liberal policy either. <span class="chip chip-purple">Jizya</span> continued to be collected from Hindus. His administrative officers were Afghan.</p>
+        <p><i class="fa-solid fa-shield-halved mr-2 text-green-400"></i> Police were efficiently reorganized, and as a result, crime was effectively dealt with. The military was also efficiently reorganized, and Sher Shah borrowed many ideas like <span class="chip chip-purple">the branding of horses from Alauddin Khilji</span>. He created a network of <span class="chip chip-rose">Sarai</span> (halting-place) for efficient communication systems. Around the Sarai, markets also grew.</p>
+        <p><i class="fa-regular fa-message mr-2 text-green-400"></i> <span class="chip chip-blue">Humayun referred to him as "Ustad-I-Badshahan"</span>, a teacher of kings.</p>
+        <p><i class="fa-solid fa-book mr-2 text-green-400"></i> Apart from being farsighted, Sher Shah Suri was an active seeker of knowledge. He was a disciplined and dutiful person. He was industrious and a progressive thinker. Apart from learning Arabic and Persian language, he took an interest in studying history and literature. <span class="chip chip-rose">Sher Shah is often considered a forerunner of Akbar</span>, although he was not as great as Akbar.</p>
+      </div>
+
+      <details class="mt-4 bg-white/[0.03] rounded-xl border border-white/5">
+        <summary class="flex items-center gap-3 p-4 cursor-pointer hover:bg-white/[0.02] transition-colors list-none marker:hidden">
+          <i class="fa-regular fa-circle-question text-green-400"></i>
+          <span class="text-white/80 text-sm font-medium">Why is Sher Shah called the forerunner of Akbar?</span>
+          <i class="fa-solid fa-chevron-down text-white/30 ml-auto transition-transform duration-300"></i>
+        </summary>
+        <div class="px-4 pb-4 text-white/60 text-sm space-y-2">
+          <p>Sher Shah's administrative reforms — land revenue system (Patta-Qabuliat, land measurement, revenue classification), currency reform (rupee, dam), road network (Grand Trunk Road, Sarais), and military organization (branding of horses) — were all adopted and refined by Akbar. Akbar's mansabdari system, zabti system, and administrative divisions were built upon the foundations laid by Sher Shah. His emphasis on justice and efficient governance set a model that the Mughals followed.</p>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <section id="akbar-early">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-purple mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-purple"><i class="fa-solid fa-crown"></i></div>
+        <h2 class="text-2xl font-bold text-white">Akbar — Early Life &amp; Bairam Khan</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-calendar mr-2 text-purple-400"></i> Akbar (<span class="chip chip-rose">1556–1605</span>) succeeded to the throne after his father Humayun's death. One of the greatest monarchs of the Mughal dynasty, he was the son of <span class="chip chip-blue">Humayun and Hamida Banu Begam</span>, born at <span class="chip chip-green">Amarkot</span>.</p>
+        <p><i class="fa-solid fa-person-walking mr-2 text-purple-400"></i> When Humayun fled to Iran, young Akbar was captured by his uncle <span class="chip chip-cyan">Kamran</span>, but he treated him well. Akbar was reunited with his parents after the capture of <span class="chip chip-purple">Qandahar</span>.</p>
+        <p><i class="fa-solid fa-flag mr-2 text-purple-400"></i> When Humayun died, Akbar was at <span class="chip chip-orange">Kalanaur in Punjab</span>, commanding operations against the Afghan rebels there. He was thus crowned at <span class="chip chip-cyan">Kalanaur (Punjab) in 1556</span>, at the age of <span class="chip chip-rose">13 years</span> by <span class="chip chip-purple">Bairam Khan</span>.</p>
+      </div>
+
+      <details class="mt-4 bg-white/[0.03] rounded-xl border border-white/5 overflow-hidden">
+        <summary class="flex items-center gap-3 p-4 cursor-pointer hover:bg-white/[0.02] transition-colors list-none marker:hidden">
+          <i class="fa-regular fa-circle-question text-purple-400"></i>
+          <span class="text-white/80 text-sm font-medium">Bairam Khan — The Regency Period (1556–60)</span>
+          <i class="fa-solid fa-chevron-down text-white/30 ml-auto transition-transform duration-300"></i>
+        </summary>
+        <div class="px-4 pb-4 text-white/60 text-sm space-y-2">
+          <p><span class="chip chip-rose">Bairam Khan</span> was Humayun's favourite officer and confidante, who served as Akbar's tutor as well as regent (wazir) of the kingdom with the title of <span class="chip chip-purple">Khan-i-Khanan</span>, remaining at the helm of affairs of the Mughal Empire. This period is known as the <span class="chip chip-blue">Regency period of Bairam Khan (1556–60)</span>.</p>
+          <p>Bairam Khan represented Akbar in the <span class="chip chip-rose">Second Battle of Panipat (1556)</span> with <span class="chip chip-cyan">Hemu Vikramaditya</span> (Wazir of Mohd. Shah Adil of Bengal) who led the Afghan forces who were posing a serious threat to the Mughal Empire. Under the guidance of Bairam Khan, the Mughals won a series of battles in quick succession and warded off other Afghan contenders like <span class="chip chip-orange">Sikander Sur</span>.</p>
+          <p>Bairam Khan emerged as the most powerful noble and started appointing his own supporters to important positions, neglecting the old nobles. This caused resentment among other nobles who managed to influence Akbar as well. The problem was further aggravated by the growing arrogance of Bairam Khan.</p>
+          <p>By now, weary of Bairam Khan's tutelage, Akbar also wanted to assume full control. He thus removed Bairam Khan, who revolted but was forced to submit. Akbar received him cordially and gave him the option of serving at the court or anywhere outside it or retiring to Mecca. He decided to go to Mecca but was <span class="chip chip-rose">assassinated at Patan near Ahmedabad</span> by an Afghan who bore him a personal grudge.</p>
+          <p>Bairam's wife and his son were brought to Agra. Akbar married his widow and took his infant son under his protection. His son later on became famous as the noted Hindi poet <span class="chip chip-purple">Abdur Rahim Khan-i-Khana</span>, an influential noble under Akbar.</p>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <section id="akbar-expansion">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-purple mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-purple"><i class="fa-solid fa-map-location-dot"></i></div>
+        <h2 class="text-2xl font-bold text-white">Military Expansion &amp; Three Periods</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-solid fa-flag mr-2 text-purple-400"></i> Akbar's military conquests were massive. He conquered northern India from Agra to Gujarat and then from Agra to Bengal. In his imperial expansion, Akbar chose <span class="chip chip-cyan">Malwa</span>, a state of strategic and economic importance commanding the route through the Vindhyan Range to the Deccan plateau region and containing rich agricultural land; it fell to him in <span class="chip chip-green">1561</span>. Then he targeted the Rajputana region, and all Rajput rulers except <span class="chip chip-rose">Mewar</span> accepted Akbar's sovereignty. In <span class="chip chip-blue">1573</span> Akbar annexed <span class="chip chip-purple">Gujarat</span>, an area with many ports that dominated India's trade with western Asia, and then turned east toward Bengal. Toward the end of his rule, Akbar embarked on a fresh round of conquests. The <span class="chip chip-cyan">Kashmir region</span> was subjugated in 1586, <span class="chip chip-cyan">Sindh</span> in 1591, and <span class="chip chip-cyan">Kandhar (Afghanistan)</span> in 1595. By 1601 <span class="chip chip-orange">Khandesh, Berar, and part of Ahmadnagar</span> had been added to Akbar's Empire.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-4 text-white/80 text-sm">
+        <div class="bg-white/[0.03] rounded-xl p-5 border border-white/5">
+          <div class="flex items-center gap-2 mb-3"><span class="chip chip-rose">1556–1570</span></div>
+          <ul class="space-y-1 text-white/70 list-none pl-0">
+            <li><i class="fa-solid fa-circle mr-2 text-purple-400" style="font-size:8px"></i>Akbar became autonomous of his regent Bairam Khan and other members of his domestic staff</li>
+            <li><i class="fa-solid fa-circle mr-2 text-purple-400" style="font-size:8px"></i>Launched military campaigns against Malwa and Gondwana</li>
+            <li><i class="fa-solid fa-circle mr-2 text-purple-400" style="font-size:8px"></i>Campaign to suppress revolt of half-brother <span class="chip chip-cyan">Mirza Hakim</span> and the Uzbeks</li>
+            <li><i class="fa-solid fa-circle mr-2 text-purple-400" style="font-size:8px"></i>In <span class="chip chip-blue">1568</span> the Sisodiya capital of <span class="chip chip-rose">Chittor</span> was captured</li>
+            <li><i class="fa-solid fa-circle mr-2 text-purple-400" style="font-size:8px"></i>In <span class="chip chip-blue">1569</span> <span class="chip chip-rose">Ranthambhor</span> was captured</li>
+          </ul>
+        </div>
+        <div class="bg-white/[0.03] rounded-xl p-5 border border-white/5">
+          <div class="flex items-center gap-2 mb-3"><span class="chip chip-blue">1570–1585</span></div>
+          <ul class="space-y-1 text-white/70 list-none pl-0">
+            <li><i class="fa-solid fa-circle mr-2 text-purple-400" style="font-size:8px"></i>Military campaigns in Gujarat</li>
+            <li><i class="fa-solid fa-circle mr-2 text-purple-400" style="font-size:8px"></i>Campaigns in the east: <span class="chip chip-rose">Bihar, Bengal and Orissa</span></li>
+            <li><i class="fa-solid fa-circle mr-2 text-purple-400" style="font-size:8px"></i>These campaigns were problematic by the <span class="chip chip-cyan">1579–1580 revolt</span> in support of Mirza Hakim</li>
+          </ul>
+        </div>
+        <div class="bg-white/[0.03] rounded-xl p-5 border border-white/5">
+          <div class="flex items-center gap-2 mb-3"><span class="chip chip-green">1585–1605</span></div>
+          <ul class="space-y-1 text-white/70 list-none pl-0">
+            <li><i class="fa-solid fa-circle mr-2 text-purple-400" style="font-size:8px"></i>Expansion mainly in the north-west</li>
+            <li><i class="fa-solid fa-circle mr-2 text-purple-400" style="font-size:8px"></i><span class="chip chip-orange">Qandahar</span> confiscated from the Safavids</li>
+            <li><i class="fa-solid fa-circle mr-2 text-purple-400" style="font-size:8px"></i><span class="chip chip-rose">Kashmir</span> invaded, as well as Kabul after Mirza Hakim's death</li>
+            <li><i class="fa-solid fa-circle mr-2 text-purple-400" style="font-size:8px"></i>Deccan campaigns: <span class="chip chip-purple">Berar, Khandesh and parts of Ahmadnagar</span> occupied</li>
+            <li><i class="fa-solid fa-circle mr-2 text-purple-400" style="font-size:8px"></i>Last years disturbed by rebellion of Prince <span class="chip chip-rose">Salim</span> (future Jahangir)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="akbar-rajput">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-purple mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-purple"><i class="fa-solid fa-handshake"></i></div>
+        <h2 class="text-2xl font-bold text-white">Rajput Policy</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-solid fa-star mr-2 text-yellow-400"></i> The Rajput policy of Akbar was notable, which was a turning point in the history of the Mughals. On the one hand, many of the Muslim rulers of Medieval history followed a <span class="chip chip-rose">Policy of Struggle</span> with the Rajputs; on the other hand, Akbar followed a <span class="chip chip-green">Policy of Cooperation</span> with the Rajputs. Some historians are of the opinion that <span class="chip chip-purple">"Akbar built the Mughal empire by enlisting the support of Rajputs and Aurangzeb destroyed it by alienating Rajputs."</span></p>
+        <p><i class="fa-solid fa-heart mr-2 text-purple-400"></i> Akbar married the Rajput princess, who was the daughter of <span class="chip chip-cyan">Raja Bharamal</span>. He gave complete religious freedom to his wives; he also gave an honoured place to their parents and relatives in the Mughal nobility. Akbar constructed a temple for <span class="chip chip-rose">Harkha Bai</span> in his palace, even though there was a lot of opposition.</p>
+        <p><i class="fa-regular fa-star mr-2 text-purple-400"></i> Akbar's Rajput Policy was based on a pragmatic understanding of geopolitical conditions in India. He maintained close relations with Rajputs, which were essential to strengthen the foundation of the Mughal empire in India. Akbar considered Rajputs with a sense of equality and accorded them high posts. Akbar's Rajput policy was <span class="chip chip-purple">secular in outlook</span>. The desire was to enhance the power and prestige of the Mughal crown and to carry out the territorial expansion.</p>
+        <p><i class="fa-solid fa-handcuffs mr-2 text-purple-400"></i> Many Rajput states were subjugated through a military campaign. He allowed many rulers to rule independently without much interference. Akbar formed many religious marriage alliances to send a message of unity and togetherness. Abolished <span class="chip chip-cyan">pilgrim tax</span> and later the <span class="chip chip-cyan">jizya</span>.</p>
+      </div>
+
+      <details class="mt-4 bg-white/[0.03] rounded-xl border border-white/5">
+        <summary class="flex items-center gap-3 p-4 cursor-pointer hover:bg-white/[0.02] transition-colors list-none marker:hidden">
+          <i class="fa-regular fa-circle-question text-purple-400"></i>
+          <span class="text-white/80 text-sm font-medium">Evolution of Akbar's Rajput Policy</span>
+          <i class="fa-solid fa-chevron-down text-white/30 ml-auto transition-transform duration-300"></i>
+        </summary>
+        <div class="px-4 pb-4 text-white/60 text-sm space-y-2">
+          <p><span class="chip chip-rose">Phase I (1556–72):</span> Rajputs were treated as loyal allies. In case of lack of trust, they were not given important responsibilities and were asked to serve the Mughal Empire in and around their principles.</p>
+          <p><span class="chip chip-blue">Phase II (1572–78):</span> Sword arm of the Mughal empire. Raja Bharmal and his Rajput soldiers saved the life of Akbar during the Gujarat campaign by risking their own lives. In <span class="chip chip-orange">1576, Raja Mansingh</span> was appointed as joint commander of the Mughal force at the <span class="chip chip-purple">Battle of Haldighat</span>.</p>
+          <p><span class="chip chip-green">Phase III (1578–1605):</span> Rajputs were used as 'make weight' to counterbalance Irani and Turani nobles. The Ibadatkhana discussion held during 1575–78 adversely affected the relationship between Akbar and Ulemas. He no longer trusted the orthodox Irani and Turani nobles, so dependency increased on Rajputs. Mansingh was appointed as in-charge of the Indus region, and Bhagwan Das was appointed as joint subedar of Lahore. During 1585–86 Rajputs were given joint subedar of Kabul, Agra and Ajmer.</p>
+          <p>Thus, the Rajput policy effectively ended the centuries-old animosity between the Mughals and the Rajputs. Also, since the latter were assimilated into the administrative structure of the empire, it affected the public policies of Akbar and helped develop a composite culture. The Rajput policy of Akbar proved beneficial to the Mughals as well as to the Rajputs.</p>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <section id="akbar-religious">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-purple mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-purple"><i class="fa-solid fa-hands-praying"></i></div>
+        <h2 class="text-2xl font-bold text-white">Religious Policy &amp; Din-i-Ilahi</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-solid fa-mosque mr-2 text-purple-400"></i> Akbar was not an extreme or orthodox Muslim; rather, he was known for his tolerance towards all religions. Various factors can be regarded for his religious ideas: the teachings of his tutor <span class="chip chip-rose">Abdul Latif</span>, his contacts with the Sufi saints, his association with intellectual personalities like <span class="chip chip-blue">Shaikh Mubarak</span> and his two illustrious sons <span class="chip chip-purple">Abul Faizi and Abul Fazl</span>, his marriage with Rajput women, and his ambition to establish an empire in Hindustan.</p>
+        <p><i class="fa-solid fa-handshake mr-2 text-purple-400"></i> <span class="chip chip-cyan">Sulh-i-Kul</span> means universal peace. Akbar proclaimed that under his rule, people of all faiths should live peacefully. He banned <span class="chip chip-rose">Sati</span> and allowed widow remarriage. Jahangir and Shah Jahan followed this as well.</p>
+        <p><i class="fa-regular fa-comments mr-2 text-purple-400"></i> To develop a better understanding of religion, he organised debates in <span class="chip chip-purple">Ibadat Khana</span>. Only Muslim scholars were allowed to participate initially, but later, scholars of all religions were allowed. Akbar invited the father, <span class="chip chip-orange">Monserrat</span>, also. These debates gave clarity to Akbar that the core teachings of all religions are the same.</p>
+      </div>
+
+      <details class="mt-4 bg-white/[0.03] rounded-xl border border-white/5">
+        <summary class="flex items-center gap-3 p-4 cursor-pointer hover:bg-white/[0.02] transition-colors list-none marker:hidden">
+          <i class="fa-regular fa-circle-question text-purple-400"></i>
+          <span class="text-white/80 text-sm font-medium">Evolution of Akbar's Religious Policy</span>
+          <i class="fa-solid fa-chevron-down text-white/30 ml-auto transition-transform duration-300"></i>
+        </summary>
+        <div class="px-4 pb-4 text-white/60 text-sm space-y-2">
+          <p><span class="chip chip-rose">Phase 1 (1556–75):</span> He was a firm believer in the tenets of Islam who followed Islamic practices. But his outlook was liberal and progressive. He used to listen to the interpretation of ulemas and other scholars.</p>
+          <p><span class="chip chip-blue">Phase 2 (1575–78):</span> He had curiosity in his mind and started asking questions on religious matters. <span class="chip chip-purple">Ibadat Khana discussion (1575–78)</span> was started during this phase. During this period, he held discussions with men of religion and learning — initially with Islamic scholars and later with scholars from other faiths. He realised that truth was not limited to any particular religion and was present among all faiths, and understood that religions are nothing but different paths to reach the same destination.</p>
+          <p><span class="chip chip-green">Phase 3 (1579–1605):</span> A new religious outlook started rising above narrow religious identities. He lost faith in the interpretation of ulemas. In September 1579, <span class="chip chip-rose">Mahjar's infallibility decree</span> was issued by him through the titles of <span class="chip chip-cyan">'Imam-i-Adil'</span> (supreme priest of Islam) and <span class="chip chip-cyan">'Mujtahid'</span> (final interpreter of Holy Islamic laws). Ulemas were pushed back, and Akbar himself started leading Friday prayer. In <span class="chip chip-purple">1581–82</span> he propounded <span class="chip chip-rose">Din-i-Ilahi</span>.</p>
+        </div>
+      </details>
+
+      <details class="mt-3 bg-white/[0.03] rounded-xl border border-white/5">
+        <summary class="flex items-center gap-3 p-4 cursor-pointer hover:bg-white/[0.02] transition-colors list-none marker:hidden">
+          <i class="fa-regular fa-circle-question text-purple-400"></i>
+          <span class="text-white/80 text-sm font-medium">Din-i-Ilahi (Tauhid-i-Illahi) — Divine Monotheism</span>
+          <i class="fa-solid fa-chevron-down text-white/30 ml-auto transition-transform duration-300"></i>
+        </summary>
+        <div class="px-4 pb-4 text-white/60 text-sm space-y-2">
+          <p>Akbar's quest culminated in <span class="chip chip-rose">Tauhid-i-Illahi</span> (the divine monotheism) or <span class="chip chip-purple">Din-i-Ilahi</span>, a term used decades later. In <span class="chip chip-green">1582</span>, this doctrine, which included <span class="chip chip-blue">mysticism, philosophy, and the worship of nature</span>, was invented by Akbar, who did not consider prophets. Akbar declared himself to be the spiritual leader of his people.</p>
+          <p>His religion Tauhid-i-Illahi loved peace and tolerance. It forbids <span class="chip chip-rose">lust, sensuality, slander and pride</span>, regarding them as sins. <span class="chip chip-green">Piety, prudence, abstinence and kindness</span> are the hallmarks of this religion. The soul is urged to purify itself by longing for God. It honours <span class="chip chip-cyan">celibacy</span> and condemns the killing of animals.</p>
+          <p>Din-i-Ilahi was an <span class="chip chip-purple">eclectic doctrine</span> that contained objects from very different fields. It overturned almost all ceremonial laws, whether Muslim or Islamic, but took positive views from the Brahmins and missionaries and embraced the <span class="chip chip-orange">"Sun"</span> as a symbol of the worship of the creator.</p>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <section id="akbar-mansabdari">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-purple mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-purple"><i class="fa-solid fa-ranking-star"></i></div>
+        <h2 class="text-2xl font-bold text-white">Mansabdari &amp; Land Revenue System</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-white/80 text-sm">
+        <div class="bg-white/[0.03] rounded-xl p-5 border border-white/5">
+          <div class="flex items-center gap-2 mb-3"><i class="fa-solid fa-ranking-star text-purple-400"></i><h3 class="font-semibold text-white">Mansabdari System</h3></div>
+          <ul class="space-y-1 text-white/70 list-none pl-0">
+            <li><i class="fa-solid fa-circle mr-2 text-purple-400" style="font-size:8px"></i><span class="chip chip-rose">Mansab</span> means position, rank or status; it indicated the rank of <span class="chip chip-blue">mansabdar</span> in the official hierarchy</li>
+            <li><i class="fa-solid fa-circle mr-2 text-purple-400" style="font-size:8px"></i>Highest rank <span class="chip chip-green">5000</span> (for nobles), lowest rank <span class="chip chip-green">10</span></li>
+            <li><i class="fa-solid fa-circle mr-2 text-purple-400" style="font-size:8px"></i>Mansabdars paid in cash or jagir assignments</li>
+            <li><i class="fa-solid fa-circle mr-2 text-purple-400" style="font-size:8px"></i>Two ranks: <span class="chip chip-rose">Zat</span> (personal status) and <span class="chip chip-cyan">Sawar</span> (number of cavalrymen required)</li>
+            <li><i class="fa-solid fa-circle mr-2 text-purple-400" style="font-size:8px"></i>At least <span class="chip chip-green">2 horses</span> per sawar</li>
+            <li><i class="fa-solid fa-circle mr-2 text-purple-400" style="font-size:8px"></i><span class="chip chip-rose">Not hereditary</span> — ranks could not be transferred to relatives</li>
+            <li><i class="fa-solid fa-circle mr-2 text-purple-400" style="font-size:8px"></i>Emperor directly made all appointments, promotions, dismissals</li>
+          </ul>
+
+          <div class="mt-3 pt-3 border-t border-white/5">
+            <h4 class="text-white font-medium text-xs mb-2">Types of Jagirs</h4>
+            <ul class="space-y-1 text-white/70 list-none pl-0">
+              <li><i class="fa-solid fa-circle mr-2 text-orange-400" style="font-size:8px"></i><span class="chip chip-orange">Tankha Jagirs</span> — Given in lieu of salaries, transferable every 3–4 years</li>
+              <li><i class="fa-solid fa-circle mr-2 text-blue-400" style="font-size:8px"></i><span class="chip chip-blue">Mashrut Jagirs</span> — Given on certain conditions</li>
+              <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i><span class="chip chip-green">Watan Jagirs</span> — Assigned to zamindar/rajas in their local dominions, hereditary and non-transferable</li>
+              <li><i class="fa-solid fa-circle mr-2 text-purple-400" style="font-size:8px"></i><span class="chip chip-purple">Altamgha Jagirs</span> — Given to Muslim nobles in their family towns or place of birth</li>
+            </ul>
+          </div>
+
+          <div class="mt-3 pt-3 border-t border-white/5">
+            <h4 class="text-white font-medium text-xs mb-2">Mansabdari vs Iqtedari</h4>
+            <ul class="space-y-1 text-white/70 list-none pl-0">
+              <li><i class="fa-solid fa-circle mr-2 text-purple-400" style="font-size:8px"></i>Mughals used Mansabdari; Delhi Sultans used Iqtedari</li>
+              <li><i class="fa-solid fa-circle mr-2 text-purple-400" style="font-size:8px"></i>In Jagirdari, whole land belonged to emperor; in Iqtedari, land was divided between emperor and Iqtedars</li>
+              <li><i class="fa-solid fa-circle mr-2 text-purple-400" style="font-size:8px"></i>Jagirdar had law &amp; order + revenue duties; iqtadar only revenue collection</li>
+              <li><i class="fa-solid fa-circle mr-2 text-purple-400" style="font-size:8px"></i>Iqtedari became hereditary; Mansabdari was not hereditary</li>
+              <li><i class="fa-solid fa-circle mr-2 text-purple-400" style="font-size:8px"></i>Iqta of Sultanate period in modified form became Jagir under Mughals</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="bg-white/[0.03] rounded-xl p-5 border border-white/5">
+          <div class="flex items-center gap-2 mb-3"><i class="fa-solid fa-chart-simple text-purple-400"></i><h3 class="font-semibold text-white">Land Revenue Administration</h3></div>
+          <ul class="space-y-1 text-white/70 list-none pl-0">
+            <li><i class="fa-solid fa-circle mr-2 text-purple-400" style="font-size:8px"></i>Introduced <span class="chip chip-rose">Dahsala System</span> (Zabti Bandobast), completed in 1580</li>
+            <li><i class="fa-solid fa-circle mr-2 text-purple-400" style="font-size:8px"></i><span class="chip chip-cyan">Raja Todar Mal</span> assisted Akbar in the land revenue system</li>
+            <li><i class="fa-solid fa-circle mr-2 text-purple-400" style="font-size:8px"></i>Uniform system of land measurement introduced by Todar Mal</li>
+            <li><i class="fa-solid fa-circle mr-2 text-purple-400" style="font-size:8px"></i>Revenue fixed on average yield of past <span class="chip chip-green">10 years</span></li>
+            <li><i class="fa-solid fa-circle mr-2 text-purple-400" style="font-size:8px"></i>Payment generally in <span class="chip chip-orange">cash</span></li>
+            <li><i class="fa-solid fa-circle mr-2 text-purple-400" style="font-size:8px"></i>Land divided into 3 categories: <span class="chip chip-rose">good, bad, middle</span></li>
+            <li><i class="fa-solid fa-circle mr-2 text-purple-400" style="font-size:8px"></i>Further divided into 4:
+              <ul class="ml-4 mt-1 space-y-1">
+                <li><span class="chip chip-green">Polaz</span> — cultivated every year</li>
+                <li><span class="chip chip-blue">Parauti</span> — cultivated once in two years</li>
+                <li><span class="chip chip-cyan">Chachar</span> — cultivated once in 3–4 years</li>
+                <li><span class="chip chip-orange">Banjar</span> — cultivated once in 5+ years</li>
+              </ul>
+            </li>
+            <li><i class="fa-solid fa-circle mr-2 text-purple-400" style="font-size:8px"></i>Changed land measuring unit, introduced <span class="chip chip-rose">Gaz-i-Ilahi</span></li>
+            <li><i class="fa-solid fa-circle mr-2 text-purple-400" style="font-size:8px"></i><span class="chip chip-purple">Nasaq system</span> — rough calculation of amount payable based on past experience, with remission for crop failure due to drought, floods, etc.</li>
+          </ul>
+
+          <div class="mt-3 pt-3 border-t border-white/5">
+            <h4 class="text-white font-medium text-xs mb-2">Central Treasury &amp; Jagir Assignment</h4>
+            <p class="text-white/70 text-xs">The office of the central Diwan would identify parganas whose Jama equalled the salary claim of the Mansabdars. If recorded Jama exceeded salary, the excess was deposited with central treasury. If less, the shortfall was paid from treasury.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="akbar-culture">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-purple mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-purple"><i class="fa-solid fa-palette"></i></div>
+        <h2 class="text-2xl font-bold text-white">Art, Culture &amp; Navratnas</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-solid fa-paintbrush mr-2 text-purple-400"></i> Besides being a brave ruler, Akbar was also a great patron of art and culture. He was blessed with the company of poets and singers and various types of artistic people. His palaces and forts in and around were great masterpieces with unmatched workmanship. Few amongst those are <span class="chip chip-rose">Buland Darwaza</span>, <span class="chip chip-cyan">Jodha Bai's palace</span>, <span class="chip chip-green">Allahabad Fort</span>, <span class="chip chip-purple">Fatehpur Sikri</span>, and <span class="chip chip-orange">Agra Fort</span>.</p>
+        <p><i class="fa-solid fa-music mr-2 text-purple-400"></i> He also showed great affection for poetry and music; his durbar was a unique amalgamation of great artists, scholars, singers, poets, etc. His <span class="chip chip-rose">"Nine Jewels or Navratnas"</span> excelled in the fields of art and knowledge.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-3 mt-4">
+        <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+          <span class="chip chip-rose">Abul Fazl</span>
+          <p class="mt-1 text-xs text-white/70">Wrote <span class="chip chip-purple">Ain-i-Akbari</span> and <span class="chip chip-purple">Akbar Nama</span>. Led the Mughal imperial army in its wars in Deccan. Was murdered by <span class="chip chip-orange">Bir Singh Bundela</span> on the orders of Prince Salim.</p>
+        </div>
+        <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+          <span class="chip chip-blue">Faizi</span>
+          <p class="mt-1 text-xs text-white/70">Historian Abul Fazl's brother and Persian poet. Translated <span class="chip chip-green">Lilavati</span> into Persian (a work on mathematics). Translated <span class="chip chip-cyan">Panchatantra</span> into Persian.</p>
+        </div>
+        <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+          <span class="chip chip-cyan">Fakir Aziao Din</span>
+          <p class="mt-1 text-xs text-white/70">He was a Sufi mystic and one of the chief advisors of Akbar.</p>
+        </div>
+        <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+          <span class="chip chip-orange">Tansen</span>
+          <p class="mt-1 text-xs text-white/70">Great musician, Hindu of Gwalior, served as court musician to King Ramachandra. Original name <span class="chip chip-rose">Ram Tanu Pandey</span>. Accepted Islam at the hand of Sufi mystic Muhammad Ghaus of Gwalior. Title <span class="chip chip-purple">Mian Tansen</span> by Raja Vikramjit of Gwalior. Believed to bring rain and fire by singing <span class="chip chip-blue">Megh Malhar</span> and <span class="chip chip-blue">Deepak</span> ragas.</p>
+        </div>
+        <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+          <span class="chip chip-rose">Raja Birbal / Mahesh Das</span>
+          <p class="mt-1 text-xs text-white/70">Courtier to whom Akbar gave the title of both <span class="chip chip-green">Raja</span> and <span class="chip chip-green">Birbal</span>. Died fighting <span class="chip chip-purple">Yusuf Shahis</span> on the North West frontier.</p>
+        </div>
+        <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+          <span class="chip chip-green">Raja Todar Mal</span>
+          <p class="mt-1 text-xs text-white/70">Finance minister, overlooked the revenue system. Introduced standard weights and measurements, revenue districts and officers. Earlier worked under <span class="chip chip-rose">Sher Shah Suri</span>. In 1582, Akbar bestowed on him the title of <span class="chip chip-purple">Diwan-i-Ashraf</span>.</p>
+        </div>
+        <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+          <span class="chip chip-purple">Raja Man Singh</span>
+          <p class="mt-1 text-xs text-white/70">Was a Mansabdar, grandson of Akbar's father-in-law, trusted general.</p>
+        </div>
+        <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+          <span class="chip chip-cyan">Abdul Rahim Khan-i-Khanan</span>
+          <p class="mt-1 text-xs text-white/70">Great poet. Son of <span class="chip chip-rose">Bairam Khan</span>. Although Muslim by birth, a devotee of Lord Krishna. Translated <span class="chip chip-orange">Babarnama into Turki</span>.</p>
+        </div>
+        <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+          <span class="chip chip-orange">Mirza Aziz Koka</span>
+          <p class="mt-1 text-xs text-white/70">Known as <span class="chip chip-purple">Khan-i-Azam</span> or <span class="chip chip-purple">Kotaltash</span>. One of the leading nobles, foster brother of Akbar. Served as Subedar of Gujarat.</p>
+        </div>
+      </div>
+
+      <div class="mt-6 space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-solid fa-book mr-2 text-purple-400"></i> <strong class="text-white">Literary Works During Akbar's Reign:</strong> Akbar started a department for the translation of works through which the <span class="chip chip-rose">Mahabharata</span>, the <span class="chip chip-rose">Ramayana</span>, the <span class="chip chip-cyan">Atharvaveda</span>, the <span class="chip chip-green">Bhagavad Gita</span> and the <span class="chip chip-purple">Panchatantra</span> were translated from Sanskrit to the Persian language. <span class="chip chip-blue">Ramayana and Singhasan Batisi</span> were translated by <span class="chip chip-orange">Mulla Abdul Qadir Badayuni</span> into Persian. <span class="chip chip-cyan">Panchatantra</span> was translated into Persian by <span class="chip chip-rose">Faizi</span>. <span class="chip chip-green">Atharva Veda</span> was translated by <span class="chip chip-blue">Ibrahim Sirhindi</span>. <span class="chip chip-purple">Rajataringini</span> was translated by <span class="chip chip-cyan">Maulana Shah Mohammad Shahabadi</span>. Abul Fazl wrote the <span class="chip chip-rose">Ain-i-Akbari</span> and <span class="chip chip-rose">Akbar Nama</span>. Hence, the Akbar period was popularly known as <span class="chip chip-green">'the renaissance of Persian literature'</span>.</p>
+        <p><i class="fa-regular fa-calendar mr-2 text-purple-400"></i> <span class="chip chip-rose">Akbar died on 27 October 1605</span>, after which his body was buried at his mausoleum in <span class="chip chip-green">Sikandra, Agra</span>.</p>
+      </div>
+
+      <details class="mt-4 bg-white/[0.03] rounded-xl border border-white/5">
+        <summary class="flex items-center gap-3 p-4 cursor-pointer hover:bg-white/[0.02] transition-colors list-none marker:hidden">
+          <i class="fa-regular fa-circle-question text-purple-400"></i>
+          <span class="text-white/80 text-sm font-medium">Navratnas — Mahabharata translation supervision</span>
+          <i class="fa-solid fa-chevron-down text-white/30 ml-auto transition-transform duration-300"></i>
+        </summary>
+        <div class="px-4 pb-4 text-white/60 text-sm space-y-2">
+          <p>The <span class="chip chip-rose">Mahabharata</span> was translated into the Persian language under the supervision of <span class="chip chip-purple">Abul Fazl</span>. This was a landmark in Akbar's policy of cultural synthesis and religious understanding. The translation department (Maktab Khana) was established at Fatehpur Sikri to translate major Sanskrit works into Persian, making them accessible to the Mughal elite and fostering a composite Indo-Persian culture.</p>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <div class="divider-grad my-8"></div>
+  <div class="text-center text-white/20 text-xs py-6">
+    <i class="fa-regular fa-copyright mr-1"></i> BPSC Medieval Indian History — <a href="med_ch5_part2.html" class="text-white/30 hover:text-white/60 transition">← Chapter 5 Part 2</a> &middot; <a href="med_ch6_part2.html" class="text-white/30 hover:text-white/60 transition">Continue to Chapter 6 Part 2 →</a>
+  </div>
+</div>
+
+<a id="scrollTopBtn" class="scroll-top" href="#" onclick="window.scrollTo({top:0,behavior:'smooth'});return false">
+  <i class="fa-solid fa-arrow-up"></i>
+</a>
+
+<script>
+window.addEventListener('scroll',function(){
+  var h = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+  var p = (window.scrollY / h) * 100;
+  document.getElementById('progress-bar').style.width = p + '%';
+  document.getElementById('scrollTopBtn').classList.toggle('visible', window.scrollY > 400);
+});
+</script>
+</body>
+</html>

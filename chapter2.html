@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chapter 2: Prehistoric India | BPSC</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+*{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;background:#0a0a0f;background-image:radial-gradient(ellipse at 20% 50%,rgba(72,0,255,0.05) 0%,transparent 50%),radial-gradient(ellipse at 80% 50%,rgba(255,0,128,0.05) 0%,transparent 50%);min-height:100vh}
+.gradient-text{background:linear-gradient(135deg,#f093fb,#f5576c,#4facfe,#00f2fe,#43e97b);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;background-size:300% 300%;animation:gradientShift 4s ease infinite}
+@keyframes gradientShift{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+.glow-card{background:linear-gradient(145deg,rgba(255,255,255,0.05),rgba(255,255,255,0.02));backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,0.06);transition:all .4s cubic-bezier(.175,.885,.32,1.275)}
+.glow-card:hover{transform:translateY(-4px);border-color:rgba(255,255,255,0.15);box-shadow:0 20px 60px -12px rgba(0,0,0,0.5)}
+.accent-pink{border-left:3px solid #f5576c}.accent-blue{border-left:3px solid #4facfe}.accent-green{border-left:3px solid #43e97b}.accent-purple{border-left:3px solid #a855f7}.accent-orange{border-left:3px solid #fb923c}.accent-cyan{border-left:3px solid #22d3ee}.accent-yellow{border-left:3px solid #fbbf24}.accent-rose{border-left:3px solid #f43f5e}.accent-indigo{border-left:3px solid #6366f1}.accent-emerald{border-left:3px solid #34d399}
+.bud-icon{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:10px;font-size:16px}
+.bud-icon-pink{background:rgba(245,87,108,0.15);color:#f5576c}.bud-icon-blue{background:rgba(79,172,254,0.15);color:#4facfe}.bud-icon-green{background:rgba(67,233,123,0.15);color:#43e97b}.bud-icon-purple{background:rgba(168,85,247,0.15);color:#a855f7}.bud-icon-orange{background:rgba(251,146,60,0.15);color:#fb923c}.bud-icon-cyan{background:rgba(34,211,238,0.15);color:#22d3ee}.bud-icon-yellow{background:rgba(251,191,36,0.15);color:#fbbf24}.bud-icon-rose{background:rgba(244,63,94,0.15);color:#f43f5e}.bud-icon-indigo{background:rgba(99,102,241,0.15);color:#6366f1}.bud-icon-emerald{background:rgba(52,211,153,0.15);color:#34d399}
+.faq-checkbox{display:none}
+.faq-content{max-height:0;overflow:hidden;transition:max-height .5s ease,opacity .4s ease;opacity:0}
+.faq-checkbox:checked~.faq-content{max-height:5000px;opacity:1}
+.faq-checkbox:checked~.faq-toggle .fa-chevron-down{transform:rotate(180deg)}
+.faq-toggle{cursor:pointer;user-select:none}
+.faq-toggle .fa-chevron-down{transition:transform .4s ease}
+.chip{display:inline-block;padding:.2rem .7rem;border-radius:999px;font-size:.7rem;font-weight:600;letter-spacing:.02em}
+.chip-pink{background:rgba(245,87,108,0.15);color:#f5576c;border:1px solid rgba(245,87,108,0.25)}
+.chip-blue{background:rgba(79,172,254,0.15);color:#4facfe;border:1px solid rgba(79,172,254,0.25)}
+.chip-green{background:rgba(67,233,123,0.15);color:#43e97b;border:1px solid rgba(67,233,123,0.25)}
+.chip-purple{background:rgba(168,85,247,0.15);color:#a855f7;border:1px solid rgba(168,85,247,0.25)}
+.chip-orange{background:rgba(251,146,60,0.15);color:#fb923c;border:1px solid rgba(251,146,60,0.25)}
+.chip-cyan{background:rgba(34,211,238,0.15);color:#22d3ee;border:1px solid rgba(34,211,238,0.25)}
+.chip-yellow{background:rgba(251,191,36,0.15);color:#fbbf24;border:1px solid rgba(251,191,36,0.25)}
+.chip-rose{background:rgba(244,63,94,0.15);color:#f43f5e;border:1px solid rgba(244,63,94,0.25)}
+.chip-emerald{background:rgba(52,211,153,0.15);color:#34d399;border:1px solid rgba(52,211,153,0.25)}
+.divider-grad{height:2px;background:linear-gradient(90deg,transparent,rgba(255,255,255,0.1),transparent)}
+.prog-bar{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,#f5576c,#4facfe,#43e97b,#a855f7,#fbbf24);background-size:200% 100%;animation:shimmer 2s linear infinite;z-index:9999;transition:width .3s ease}
+@keyframes shimmer{0%{background-position:0% 0%}100%{background-position:200% 0%}}
+.toc-link{color:rgba(255,255,255,0.6);transition:all .3s ease;font-size:.85rem;padding:.3rem .75rem;border-radius:6px}
+.toc-link:hover{color:#fff;background:rgba(255,255,255,0.05)}
+::-webkit-scrollbar{width:6px}::-webkit-scrollbar-track{background:#0a0a0f}::-webkit-scrollbar-thumb{background:rgba(255,255,255,0.1);border-radius:3px}
+.floating-btn{position:fixed;bottom:24px;right:24px;width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,#667eea,#764ba2);color:white;display:flex;align-items:center;justify-content:center;font-size:18px;box-shadow:0 8px 32px rgba(102,126,234,0.4);z-index:999;transition:all .3s ease;opacity:0;transform:translateY(20px);pointer-events:none}
+.floating-btn.visible{opacity:1;transform:translateY(0);pointer-events:auto}
+.floating-btn:hover{transform:translateY(-4px);box-shadow:0 12px 40px rgba(102,126,234,0.6)}
+</style>
+</head>
+<body>
+<div id="progressBar" class="prog-bar" style="width:0%"></div>
+<button id="scrollTopBtn" class="floating-btn" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Scroll to top"><i class="fas fa-arrow-up"></i></button>
+<div class="max-w-4xl mx-auto px-4 sm:px-6 py-6 sm:py-10 relative">
+
+<div class="text-center mb-8 sm:mb-12 pt-4 sm:pt-8">
+<div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs text-gray-400 mb-4 sm:mb-6"><i class="fas fa-bone text-orange-400"></i><span>BPSC Ancient Indian History</span></div>
+<h1 class="text-3xl sm:text-5xl md:text-6xl font-black leading-tight mb-4"><span class="gradient-text">Prehistoric<br class="sm:hidden"> India</span></h1>
+<p class="text-gray-400 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed"><i class="fas fa-quote-left text-orange-400/60 mr-2"></i>Stone Age, Chalcolithic & Megalithic Cultures — Complete BPSC coverage<i class="fas fa-quote-right text-orange-400/60 ml-2"></i></p>
+<div class="flex flex-wrap justify-center gap-3 mt-5 text-xs">
+<span class="chip chip-pink"><i class="fas fa-layer-group mr-1"></i> 3 Phases</span>
+<span class="chip chip-blue"><i class="fas fa-clock mr-1"></i> 5,00,000 BC</span>
+<span class="chip chip-green"><i class="fas fa-tools mr-1"></i> 3 Stone Ages</span>
+<span class="chip chip-purple"><i class="fas fa-home mr-1"></i> 20+ Sites</span>
+<span class="chip chip-cyan"><i class="fas fa-fire mr-1"></i> First Metal: Copper</span>
+</div>
+</div>
+
+<div class="mb-8">
+<div class="glow-card rounded-2xl p-4 sm:p-6 accent-indigo">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-indigo"><i class="fas fa-list"></i></div><h2 class="text-lg sm:text-xl font-bold text-white"><i class="fas fa-bars mr-2 text-indigo-400"></i>Table of Contents</h2></div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5 text-sm">
+<a href="#intro" class="toc-link"><i class="fas fa-compass w-5 text-indigo-400"></i> Introduction</a>
+<a href="#palaeolithic" class="toc-link"><i class="fas fa-tools w-5 text-pink-400"></i> Palaeolithic Age</a>
+<a href="#lower-palaeolithic" class="toc-link"><i class="fas fa-arrow-down w-5 text-orange-400"></i> Lower Palaeolithic</a>
+<a href="#middle-palaeolithic" class="toc-link"><i class="fas fa-minus w-5 text-yellow-400"></i> Middle Palaeolithic</a>
+<a href="#upper-palaeolithic" class="toc-link"><i class="fas fa-arrow-up w-5 text-blue-400"></i> Upper Palaeolithic</a>
+<a href="#mesolithic" class="toc-link"><i class="fas fa-feather-alt w-5 text-green-400"></i> Mesolithic Age</a>
+<a href="#neolithic" class="toc-link"><i class="fas fa-seedling w-5 text-emerald-400"></i> Neolithic Age</a>
+<a href="#chalcolithic" class="toc-link"><i class="fas fa-hammer w-5 text-cyan-400"></i> Chalcolithic Age</a>
+<a href="#megalithic" class="toc-link"><i class="fas fa-mountain w-5 text-purple-400"></i> Megalithic Culture</a>
+<a href="#oneliners" class="toc-link"><i class="fas fa-star w-5 text-yellow-400"></i> BPSC One-Liners</a>
+</div>
+</div>
+</div>
+
+<section id="intro">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-pink">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-pink"><i class="fas fa-compass"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-pink-400">🏺</span> Prehistoric India — Three Phases</h2></div>
+<p class="text-gray-300 text-sm sm:text-base leading-relaxed mb-4">🔹 Three Phases of Prehistory:</p>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-3 sm:gap-4">
+<div class="bg-white/5 rounded-xl p-4 border border-white/5 hover:border-pink-500/30 transition-all text-center">
+<div class="text-3xl mb-2">🪨</div><h3 class="text-white font-bold text-sm">Stone Age</h3><span class="text-xs text-gray-500">Palaeolithic → Mesolithic → Neolithic</span>
+</div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5 hover:border-cyan-500/30 transition-all text-center">
+<div class="text-3xl mb-2">⚱️</div><h3 class="text-white font-bold text-sm">Bronze Age</h3><span class="text-xs text-gray-500">Metal tools emerge</span>
+</div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5 hover:border-orange-500/30 transition-all text-center">
+<div class="text-3xl mb-2">⚔️</div><h3 class="text-white font-bold text-sm">Iron Age</h3><span class="text-xs text-gray-500">Iron implements</span>
+</div>
+</div>
+<div class="mt-4 bg-white/5 rounded-xl p-4 border border-white/5">
+<p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-pink-400 mr-2"></i><span class="text-pink-300 font-medium">Stone Age Divisions:</span></p>
+<div class="overflow-x-auto mt-2"><table class="w-full text-xs sm:text-sm text-gray-300 border-collapse">
+<thead><tr class="border-b border-white/10"><th class="text-left py-2 pr-3 text-pink-300 font-medium">Division</th><th class="text-left py-2 text-pink-300 font-medium">Period</th></tr></thead>
+<tbody>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Palaeolithic</td><td class="py-2 text-gray-400">5,00,000 – 10,000 BC</td></tr>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Mesolithic</td><td class="py-2 text-gray-400">10,000 – 4,000 BC</td></tr>
+<tr><td class="py-2 pr-3 text-white">Neolithic</td><td class="py-2 text-gray-400">6,000 – 1,000 BC</td></tr>
+</tbody></table></div>
+</div>
+</div>
+</section>
+
+<div class="divider-grad my-6 sm:my-8"></div>
+
+<section id="palaeolithic">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-purple">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-purple"><i class="fas fa-tools"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-purple-400">🪓</span> Palaeolithic Age</h2></div>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-4">
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-purple-300 font-bold text-xs sm:text-sm"><i class="fas fa-info-circle mr-2"></i>Meaning</h4><p class="text-gray-400 text-xs">Earliest Stone Age phase. Developed during: <span class="text-white">Pleistocene / Ice Age</span></p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-purple-300 font-bold text-xs sm:text-sm"><i class="fas fa-globe mr-2"></i>Spread</h4><p class="text-gray-400 text-xs">Found almost all over India. <span class="text-yellow-300">Except:</span> Indus plains, Ganga plains</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-purple-300 font-bold text-xs sm:text-sm"><i class="fas fa-user mr-2"></i>Humans</h4><p class="text-gray-400 text-xs">Belonged to → <span class="text-white">Negrito race</span>. Lived in: caves, rock shelters. Main occupation: hunting, gathering. Did <span class="text-yellow-300">NOT</span> know: agriculture, pottery, house building, metal use. Later learned: <span class="text-white">use of fire</span>.</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-purple-300 font-bold text-xs sm:text-sm"><i class="fas fa-wrench mr-2"></i>Tools</h4><p class="text-gray-400 text-xs">Hand axe, Cleaver, Chopper, Blade, Burin, Scraper. Made of → <span class="text-yellow-300">Quartzite</span> → Called → <span class="text-white">Quartzite Men</span></p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-purple-300 font-bold text-xs sm:text-sm"><i class="fas fa-palette mr-2"></i>Art & Religion</h4><p class="text-gray-400 text-xs">Ostrich egg beads used in art. Worshipped: <span class="text-white">Mother Goddess</span></p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-purple-300 font-bold text-xs sm:text-sm"><i class="fas fa-campground mr-2"></i>Lifestyle</h4><p class="text-gray-400 text-xs">Nomadic life. Band society: 50–60 people. No permanent settlements. Reciprocity system existed. Food: Hunting, Wild fruits, Ostrich eggs.</p></div>
+</div>
+</div>
+</section>
+
+<section id="lower-palaeolithic" class="mt-6">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-orange">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-orange"><i class="fas fa-arrow-down"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-orange-400">🔻</span> Lower Palaeolithic Age</h2></div>
+
+<div class="bg-white/5 rounded-xl p-4 mb-4 border border-white/5">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+<div><p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-orange-400 mr-2"></i>Period: <span class="text-orange-300 font-medium">5,00,000 – 1,00,000 BC</span></p></div>
+<div><p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-orange-400 mr-2"></i>Wanderers — Ate raw animal flesh</p></div>
+</div>
+<p class="text-gray-300 text-sm mt-2"><i class="fas fa-angle-right text-orange-400 mr-2"></i>Tools: Hand axes, Cleavers, Choppers (rough stone tools)</p>
+</div>
+
+<div class="mb-4">
+<input type="checkbox" id="homo-e" class="faq-checkbox">
+<label for="homo-e" class="faq-toggle flex items-center justify-between p-3 sm:p-4 rounded-xl bg-white/5 border border-white/5 hover:border-orange-500/30 transition-all">
+<div class="flex items-center gap-3"><div class="bud-icon bud-icon-orange"><i class="fas fa-dna"></i></div><div><h3 class="text-white font-bold text-sm sm:text-base">🧬 Important Discovery</h3></div></div>
+<i class="fas fa-chevron-down text-gray-500 transition-transform duration-300"></i>
+</label>
+<div class="faq-content"><div class="bg-white/[0.03] rounded-xl p-4">
+<p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-orange-400 mr-2"></i><span class="text-white font-medium">Homo Erectus</span> fossil found at: <span class="text-yellow-300">Hathnora, Narmada Valley</span></p>
+</div></div>
+</div>
+
+<div>
+<input type="checkbox" id="lower-sites" class="faq-checkbox">
+<label for="lower-sites" class="faq-toggle flex items-center justify-between p-3 sm:p-4 rounded-xl bg-white/5 border border-white/5 hover:border-orange-500/30 transition-all">
+<div class="flex items-center gap-3"><div class="bud-icon bud-icon-orange"><i class="fas fa-map-marker-alt"></i></div><div><h3 class="text-white font-bold text-sm sm:text-base">📍 Important Sites</h3></div></div>
+<i class="fas fa-chevron-down text-gray-500 transition-transform duration-300"></i>
+</label>
+<div class="faq-content"><div class="bg-white/[0.03] rounded-xl p-4">
+<div class="overflow-x-auto"><table class="w-full text-xs sm:text-sm text-gray-300 border-collapse">
+<thead><tr class="border-b border-white/10"><th class="text-left py-2 pr-3 text-orange-300 font-medium">Site</th><th class="text-left py-2 text-orange-300 font-medium">Location</th></tr></thead>
+<tbody>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Sohan Valley</td><td class="py-2 text-gray-400">Pakistan</td></tr>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Belan Valley</td><td class="py-2 text-gray-400">Mirzapur</td></tr>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Narmada Valley</td><td class="py-2 text-gray-400">Madhya Pradesh</td></tr>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Didwana</td><td class="py-2 text-gray-400">Rajasthan</td></tr>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Bhimbetka</td><td class="py-2 text-gray-400">Madhya Pradesh</td></tr>
+<tr><td class="py-2 pr-3 text-white">Singrauli Basin</td><td class="py-2 text-gray-400">Uttar Pradesh</td></tr>
+</tbody></table></div>
+</div></div>
+</div>
+</div>
+</section>
+
+<section id="middle-palaeolithic" class="mt-6">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-yellow">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-yellow"><i class="fas fa-minus"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-yellow-400">🔻</span> Middle Palaeolithic Age</h2></div>
+
+<div class="bg-white/5 rounded-xl p-4 mb-4 border border-white/5">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+<div><p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-yellow-400 mr-2"></i>Period: <span class="text-yellow-300 font-medium">1,00,000 – 40,000 BC</span></p></div>
+<div><p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-yellow-400 mr-2"></i>Age of <span class="text-yellow-300 font-medium">flakes</span></p></div>
+</div>
+<p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-yellow-400 mr-2"></i>Tools: blades, points, scrapers</p>
+<p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-yellow-400 mr-2"></i>Shelter: Caves, Hollow tree trunks</p>
+<p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-yellow-400 mr-2"></i>Dominant Human: <span class="text-yellow-300 font-medium">Neanderthal Man</span></p>
+</div>
+
+<div>
+<input type="checkbox" id="middle-sites" class="faq-checkbox">
+<label for="middle-sites" class="faq-toggle flex items-center justify-between p-3 sm:p-4 rounded-xl bg-white/5 border border-white/5 hover:border-yellow-500/30 transition-all">
+<div class="flex items-center gap-3"><div class="bud-icon bud-icon-yellow"><i class="fas fa-map-marker-alt"></i></div><div><h3 class="text-white font-bold text-sm sm:text-base">📍 Important Sites</h3></div></div>
+<i class="fas fa-chevron-down text-gray-500 transition-transform duration-300"></i>
+</label>
+<div class="faq-content"><div class="bg-white/[0.03] rounded-xl p-4">
+<div class="flex flex-wrap gap-2">
+<span class="chip chip-yellow">Bankura</span><span class="chip chip-yellow">Purulia</span><span class="chip chip-yellow">Nevasa</span>
+<span class="chip chip-yellow">Malprabha Basin</span><span class="chip chip-yellow">Ghatprabha Basin</span><span class="chip chip-yellow">Narmada Valley</span>
+</div>
+<div class="mt-3 bg-white/5 rounded-lg p-3">
+<h4 class="text-yellow-300 font-bold text-xs">🖼️ Bhimbetka Importance</h4>
+<p class="text-gray-400 text-xs">200 rock shelters discovered. Thousands of paintings found. Related to: scraper & borer culture.</p>
+</div>
+</div></div>
+</div>
+</div>
+</section>
+
+<section id="upper-palaeolithic" class="mt-6">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-blue">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-blue"><i class="fas fa-arrow-up"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-blue-400">🔻</span> Upper Palaeolithic Age</h2></div>
+
+<div class="bg-white/5 rounded-xl p-4 mb-4 border border-white/5">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+<div><p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-blue-400 mr-2"></i>Period: <span class="text-blue-300 font-medium">40,000 – 10,000 BC</span></p></div>
+<div><p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-blue-400 mr-2"></i><span class="text-blue-300 font-medium">Homo sapiens</span> traces found</p></div>
+</div>
+<p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-blue-400 mr-2"></i>Nomadic hunter-gatherers</p>
+</div>
+
+<div class="mb-4">
+<input type="checkbox" id="rock-art-upper" class="faq-checkbox">
+<label for="rock-art-upper" class="faq-toggle flex items-center justify-between p-3 sm:p-4 rounded-xl bg-white/5 border border-white/5 hover:border-blue-500/30 transition-all">
+<div class="flex items-center gap-3"><div class="bud-icon bud-icon-blue"><i class="fas fa-palette"></i></div><div><h3 class="text-white font-bold text-sm sm:text-base">🎨 Rock Paintings</h3></div></div>
+<i class="fas fa-chevron-down text-gray-500 transition-transform duration-300"></i>
+</label>
+<div class="faq-content"><div class="bg-white/[0.03] rounded-xl p-4 space-y-2">
+<p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-blue-400 mr-2"></i>Found at → <span class="text-blue-300 font-medium">Bhimbetka</span></p>
+<p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-blue-400 mr-2"></i>Animals shown: bison, elephants, tigers, bears, rhinoceros</p>
+<p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-blue-400 mr-2"></i>Colours Used: <span class="text-blue-300">Red</span>, <span class="text-green-300">Green</span></p>
+</div></div>
+</div>
+
+<div>
+<input type="checkbox" id="upper-sites" class="faq-checkbox">
+<label for="upper-sites" class="faq-toggle flex items-center justify-between p-3 sm:p-4 rounded-xl bg-white/5 border border-white/5 hover:border-blue-500/30 transition-all">
+<div class="flex items-center gap-3"><div class="bud-icon bud-icon-blue"><i class="fas fa-map-marker-alt"></i></div><div><h3 class="text-white font-bold text-sm sm:text-base">📍 Important Sites</h3></div></div>
+<i class="fas fa-chevron-down text-gray-500 transition-transform duration-300"></i>
+</label>
+<div class="faq-content"><div class="bg-white/[0.03] rounded-xl p-4">
+<div class="flex flex-wrap gap-2">
+<span class="chip chip-blue">Andhra Pradesh</span><span class="chip chip-blue">Karnataka</span><span class="chip chip-blue">Maharashtra</span>
+<span class="chip chip-blue">Bhimbetka</span><span class="chip chip-blue">Chhotanagpur Plateau</span>
+</div>
+</div></div>
+</div>
+</div>
+</section>
+
+<div class="divider-grad my-6 sm:my-8"></div>
+
+<section id="mesolithic">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-green">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-green"><i class="fas fa-feather-alt"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-green-400">🪶</span> Mesolithic Age</h2></div>
+
+<div class="bg-white/5 rounded-xl p-4 mb-4 border border-white/5">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+<div><p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-green-400 mr-2"></i>Meaning: <span class="text-green-300 font-medium">Intermediate Stone Age</span></p></div>
+<div><p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-green-400 mr-2"></i>Era: <span class="text-green-300 font-medium">Holocene Era</span></p></div>
+</div>
+</div>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-4">
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-green-300 font-bold text-xs sm:text-sm"><i class="fas fa-utensils mr-2"></i>Occupation</h4><p class="text-gray-400 text-xs">Hunting, Fishing, Food gathering, Domestication of animals</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-green-300 font-bold text-xs sm:text-sm"><i class="fas fa-tools mr-2"></i>Tools — Microliths</h4><p class="text-gray-400 text-xs">Miniature stone tools. Made of: chalcedony, chert, silica. Uses: Spearheads, Arrowheads, Sickles.</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-green-300 font-bold text-xs sm:text-sm"><i class="fas fa-jar mr-2"></i>Pottery</h4><p class="text-gray-400 text-xs">Mostly absent. Present at: <span class="text-white">Langhnaj (Gujarat)</span>, <span class="text-white">Kaimur region (UP)</span></p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-green-300 font-bold text-xs sm:text-sm"><i class="fas fa-seedling mr-2"></i>Agriculture</h4><p class="text-gray-400 text-xs">Last phase saw beginning of: <span class="text-white">plant cultivation</span></p></div>
+</div>
+
+<div class="mb-4">
+<input type="checkbox" id="meso-rockart" class="faq-checkbox">
+<label for="meso-rockart" class="faq-toggle flex items-center justify-between p-3 sm:p-4 rounded-xl bg-white/5 border border-white/5 hover:border-green-500/30 transition-all">
+<div class="flex items-center gap-3"><div class="bud-icon bud-icon-green"><i class="fas fa-palette"></i></div><div><h3 class="text-white font-bold text-sm sm:text-base">🎨 Mesolithic Rock Art</h3></div></div>
+<i class="fas fa-chevron-down text-gray-500 transition-transform duration-300"></i>
+</label>
+<div class="faq-content"><div class="bg-white/[0.03] rounded-xl p-4 space-y-2">
+<p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-green-400 mr-2"></i>First Discovery: <span class="text-green-300 font-medium">Sohagighat, Kaimur Hills (UP)</span> — Year → 1867</p>
+<p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-green-400 mr-2"></i>Important Rock Art Sites:</p>
+<div class="overflow-x-auto"><table class="w-full text-xs sm:text-sm text-gray-300 border-collapse">
+<thead><tr class="border-b border-white/10"><th class="text-left py-2 pr-3 text-green-300 font-medium">Site</th><th class="text-left py-2 text-green-300 font-medium">State</th></tr></thead>
+<tbody>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Bhimbetka</td><td class="py-2 text-gray-400">MP</td></tr>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Kharwar</td><td class="py-2 text-gray-400">MP</td></tr>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Jaora</td><td class="py-2 text-gray-400">MP</td></tr>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Kathotia</td><td class="py-2 text-gray-400">MP</td></tr>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Sundargarh</td><td class="py-2 text-gray-400">Odisha</td></tr>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Sambalpur</td><td class="py-2 text-gray-400">Odisha</td></tr>
+<tr><td class="py-2 pr-3 text-white">Ezhuthu Guha</td><td class="py-2 text-gray-400">Kerala</td></tr>
+</tbody></table></div>
+<p class="text-yellow-300 text-xs mt-2"><i class="fas fa-star mr-1"></i> <span class="text-gray-300">Snakes</span> NOT depicted in Mesolithic paintings</p>
+</div></div>
+</div>
+
+<div class="mb-4">
+<input type="checkbox" id="meso-burials" class="faq-checkbox">
+<label for="meso-burials" class="faq-toggle flex items-center justify-between p-3 sm:p-4 rounded-xl bg-white/5 border border-white/5 hover:border-green-500/30 transition-all">
+<div class="flex items-center gap-3"><div class="bud-icon bud-icon-green"><i class="fas fa-crosshairs"></i></div><div><h3 class="text-white font-bold text-sm sm:text-base">⚰️ Burials</h3></div></div>
+<i class="fas fa-chevron-down text-gray-500 transition-transform duration-300"></i>
+</label>
+<div class="faq-content"><div class="bg-white/[0.03] rounded-xl p-4">
+<p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-green-400 mr-2"></i>Show development of: religion, gender-based division of labour</p>
+</div></div>
+</div>
+
+<div>
+<input type="checkbox" id="meso-sites" class="faq-checkbox">
+<label for="meso-sites" class="faq-toggle flex items-center justify-between p-3 sm:p-4 rounded-xl bg-white/5 border border-white/5 hover:border-green-500/30 transition-all">
+<div class="flex items-center gap-3"><div class="bud-icon bud-icon-green"><i class="fas fa-map-marker-alt"></i></div><div><h3 class="text-white font-bold text-sm sm:text-base">📍 Important Mesolithic Sites</h3></div></div>
+<i class="fas fa-chevron-down text-gray-500 transition-transform duration-300"></i>
+</label>
+<div class="faq-content"><div class="bg-white/[0.03] rounded-xl p-4">
+<div class="overflow-x-auto"><table class="w-full text-xs sm:text-sm text-gray-300 border-collapse">
+<thead><tr class="border-b border-white/10"><th class="text-left py-2 pr-3 text-green-300 font-medium">Site</th><th class="text-left py-2 text-green-300 font-medium">State</th></tr></thead>
+<tbody>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Bagor</td><td class="py-2 text-gray-400">Rajasthan</td></tr>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Tilwara</td><td class="py-2 text-gray-400">Rajasthan</td></tr>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Langhnaj</td><td class="py-2 text-gray-400">Gujarat</td></tr>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Sarai Nahar Rai</td><td class="py-2 text-gray-400">UP</td></tr>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Adamgarh</td><td class="py-2 text-gray-400">MP</td></tr>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Bhimbetka</td><td class="py-2 text-gray-400">MP</td></tr>
+<tr><td class="py-2 pr-3 text-white">Chota Nagpur Plateau</td><td class="py-2 text-gray-400">Jharkhand</td></tr>
+</tbody></table></div>
+</div></div>
+</div>
+</div>
+</section>
+
+<section id="neolithic" class="mt-6">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-emerald">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-emerald"><i class="fas fa-seedling"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-emerald-400">🌾</span> Neolithic Age</h2></div>
+
+<div class="bg-white/5 rounded-xl p-4 mb-4 border border-white/5">
+<p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-emerald-400 mr-2"></i>Period: North India → <span class="text-emerald-300 font-medium">8000–6000 BCE</span>. South/East India → till <span class="text-emerald-300 font-medium">1000 BCE</span></p>
+<p class="text-yellow-300 text-sm"><i class="fas fa-star mr-1"></i> Called → <span class="text-yellow-300 font-medium">Neolithic Revolution</span>. Term given by → <span class="text-yellow-300 font-medium">V. Gordon Childe</span></p>
+</div>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-4">
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-emerald-300 font-bold text-xs sm:text-sm"><i class="fas fa-wheat-alt mr-2"></i>Food Production</h4><p class="text-gray-400 text-xs">Agriculture started. Crops: ragi, horse gram. Domesticated: cattle, sheep, goats.</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-emerald-300 font-bold text-xs sm:text-sm"><i class="fas fa-microchip mr-2"></i>Tech Innovations</h4><p class="text-gray-400 text-xs">Polished stone tools, Ground stone tools, Pecked tools.</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-emerald-300 font-bold text-xs sm:text-sm"><i class="fas fa-axe mr-2"></i>Types of Axes</h4><p class="text-gray-400 text-xs">North-West: Rectangular. North-East: Shouldered hoes. South India: Oval-sided.</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-emerald-300 font-bold text-xs sm:text-sm"><i class="fas fa-jar mr-2"></i>Pottery</h4><p class="text-gray-400 text-xs">Handmade → Potter's wheel. Types: Black burnished ware, Grey ware, Mat-impressed ware.</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-emerald-300 font-bold text-xs sm:text-sm"><i class="fas fa-home mr-2"></i>Settlements</h4><p class="text-gray-400 text-xs">Circular & rectangular houses. Made of: mud, reed. Boat making, Cotton spinning, Wool weaving.</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-emerald-300 font-bold text-xs sm:text-sm"><i class="fas fa-people-arrows mr-2"></i>Labour Division</h4><p class="text-gray-400 text-xs">Based on: sex & age.</p></div>
+</div>
+
+<div class="mb-4">
+<input type="checkbox" id="neo-sites" class="faq-checkbox">
+<label for="neo-sites" class="faq-toggle flex items-center justify-between p-3 sm:p-4 rounded-xl bg-white/5 border border-white/5 hover:border-emerald-500/30 transition-all">
+<div class="flex items-center gap-3"><div class="bud-icon bud-icon-emerald"><i class="fas fa-map-marker-alt"></i></div><div><h3 class="text-white font-bold text-sm sm:text-base">📍 Important Neolithic Sites</h3></div></div>
+<i class="fas fa-chevron-down text-gray-500 transition-transform duration-300"></i>
+</label>
+<div class="faq-content"><div class="bg-white/[0.03] rounded-xl p-4">
+<div class="overflow-x-auto"><table class="w-full text-xs sm:text-sm text-gray-300 border-collapse">
+<thead><tr class="border-b border-white/10"><th class="text-left py-2 pr-3 text-emerald-300 font-medium">Site</th><th class="text-left py-2 text-emerald-300 font-medium">Importance</th></tr></thead>
+<tbody>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Burzahom</td><td class="py-2 text-gray-400">Dog burial with humans</td></tr>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Gufkral</td><td class="py-2 text-gray-400">Pit dwellings</td></tr>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Piklihal</td><td class="py-2 text-gray-400">Cattle herding</td></tr>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Budihal</td><td class="py-2 text-gray-400">Community feasting</td></tr>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Chirand</td><td class="py-2 text-gray-400">Bone tools</td></tr>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Mehrgarh</td><td class="py-2 text-yellow-300">Earliest Neolithic site</td></tr>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Koldihwa</td><td class="py-2 text-yellow-300">Earliest rice cultivation</td></tr>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Mahagara</td><td class="py-2 text-gray-400">Circular huts</td></tr>
+<tr><td class="py-2 pr-3 text-white">Chopani Mando</td><td class="py-2 text-yellow-300">Earliest pottery evidence</td></tr>
+</tbody></table></div>
+<p class="text-yellow-300 text-xs mt-2"><i class="fas fa-star mr-1"></i> <span class="text-gray-300">Mehrgarh</span> called: <span class="text-yellow-300">Breadbasket of Baluchistan</span></p>
+<p class="text-yellow-300 text-xs"><i class="fas fa-star mr-1"></i> Earliest Rice Cultivation: <span class="text-yellow-300">Koldihwa & Mahagara</span>, Belan Valley</p>
+</div></div>
+</div>
+</div>
+</section>
+
+<section id="chalcolithic" class="mt-6">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-cyan">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-cyan"><i class="fas fa-hammer"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-cyan-400">🏺</span> Chalcolithic Age</h2></div>
+
+<div class="bg-white/5 rounded-xl p-4 mb-4 border border-white/5">
+<p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-cyan-400 mr-2"></i>Meaning: <span class="text-cyan-300 font-medium">Copper-Stone Age</span></p>
+<p class="text-yellow-300 text-xs sm:text-sm"><i class="fas fa-star mr-1"></i> Copper = <span class="text-yellow-300 font-medium">first metal used</span></p>
+</div>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-4">
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-cyan-300 font-bold text-xs sm:text-sm"><i class="fas fa-seedling mr-2"></i>Economy</h4><p class="text-gray-400 text-xs">Agriculture, Stock raising, Hunting, Fishing</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-cyan-300 font-bold text-xs sm:text-sm"><i class="fas fa-crosshairs mr-2"></i>Burial Practices</h4><p class="text-gray-400 text-xs">Maharashtra → <span class="text-white">North-South</span>. South India → <span class="text-white">East-West</span></p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-cyan-300 font-bold text-xs sm:text-sm"><i class="fas fa-wheat mr-2"></i>Agriculture</h4><p class="text-gray-400 text-xs">Both Kharif & Rabi crops grown. Main crop → <span class="text-yellow-300">Barley</span></p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-cyan-300 font-bold text-xs sm:text-sm"><i class="fas fa-tshirt mr-2"></i>Cotton</h4><p class="text-gray-400 text-xs">Cotton <span class="text-yellow-300">first produced</span> during this period</p></div>
+</div>
+
+<div class="mb-4">
+<input type="checkbox" id="chalco-details" class="faq-checkbox">
+<label for="chalco-details" class="faq-toggle flex items-center justify-between p-3 sm:p-4 rounded-xl bg-white/5 border border-white/5 hover:border-cyan-500/30 transition-all">
+<div class="flex items-center gap-3"><div class="bud-icon bud-icon-cyan"><i class="fas fa-info-circle"></i></div><div><h3 class="text-white font-bold text-sm sm:text-base">📋 More Chalcolithic Details</h3></div></div>
+<i class="fas fa-chevron-down text-gray-500 transition-transform duration-300"></i>
+</label>
+<div class="faq-content"><div class="bg-white/[0.03] rounded-xl p-4 space-y-3">
+<div class="bg-white/5 rounded-lg p-3"><h4 class="text-cyan-300 font-bold text-xs">🏘️ Settlements</h4><p class="text-gray-400 text-xs">First fortified settlements appeared. Examples: <span class="text-white">Daimabad, Inamgaon, Nagada</span></p></div>
+<div class="bg-white/5 rounded-lg p-3"><h4 class="text-cyan-300 font-bold text-xs">🪓 Copper Hoard Site</h4><p class="text-gray-400 text-xs"><span class="text-white">Gungeria (MP)</span> — 424 copper tools found + 102 silver sheets found</p></div>
+<div class="bg-white/5 rounded-lg p-3"><h4 class="text-cyan-300 font-bold text-xs">🏺 Pottery Types</h4><p class="text-gray-400 text-xs"><span class="text-yellow-300">OCP</span> → Ochre Coloured Pottery. <span class="text-yellow-300">BRW</span> → Black and Red Ware</p></div>
+<div class="bg-white/5 rounded-lg p-3"><h4 class="text-cyan-300 font-bold text-xs">🌧️ Decline</h4><p class="text-gray-400 text-xs">Decline in rainfall around: <span class="text-white">1200 BC</span>. Epidemics also responsible.</p></div>
+</div></div>
+</div>
+</div>
+</section>
+
+<section id="megalithic" class="mt-6">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-purple">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-purple"><i class="fas fa-mountain"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-purple-400">🪨</span> Megalithic Culture</h2></div>
+
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-4">
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-purple-300 font-bold text-xs"><i class="fas fa-info-circle mr-2"></i>Meaning</h4><p class="text-gray-400 text-xs">Large stone structures. Mainly associated with graves.</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-purple-300 font-bold text-xs"><i class="fas fa-book mr-2"></i>Sources</h4><p class="text-gray-400 text-xs">Ashokan inscriptions, Sangam literature, Megasthenes accounts</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-purple-300 font-bold text-xs"><i class="fas fa-user-graduate mr-2"></i>Archaeologists</h4><p class="text-gray-400 text-xs"><span class="text-white">B.B. Lal</span> — Linked BRW with Painted Grey Ware. <span class="text-white">Mayank Vahia</span> — Genetic history of India.</p></div>
+</div>
+</div>
+</section>
+
+<div class="divider-grad my-6 sm:my-8"></div>
+
+<section id="oneliners">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-yellow border-2 border-yellow-500/20">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-yellow"><i class="fas fa-star"></i></div><h2 class="text-xl sm:text-2xl font-bold"><span class="gradient-text">🎯 Super Important BPSC One-Liners</span></h2></div>
+<p class="text-gray-400 text-xs sm:text-sm mb-4"><i class="fas fa-exclamation-triangle text-yellow-400 mr-2"></i>Most frequently asked in BPSC Prelims & Mains — memorize these!</p>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2 sm:gap-3">
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Quartzite Man</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Palaeolithic man</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Microliths</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Mesolithic tools</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Neolithic Revolution term</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> V. Gordon Childe</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Earliest Neolithic site</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Mehrgarh</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Earliest rice cultivation</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Koldihwa</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Earliest pottery evidence</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Chopani Mando</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">First metal used</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Copper</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Bhimbetka famous for</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Rock paintings</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Bagor</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Largest Mesolithic site in India</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Burzahom famous for</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Dog burial</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Gufkral famous for</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Pit dwellings</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Main Chalcolithic crop</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Barley</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">OCP</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Ochre Coloured Pottery</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">BRW</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Black and Red Ware</span></div>
+</div>
+</div>
+</section>
+
+<div class="divider-grad my-6 sm:my-8"></div>
+
+<footer class="text-center py-6 text-gray-500 text-xs sm:text-sm">
+<i class="fas fa-bone text-orange-400 mr-2"></i>BPSC Ancient Indian History — Chapter 2: Prehistoric India
+<p class="mt-1 text-gray-600">📚 All content preserved from original notes. Interactive UI powered by Tailwind CSS & Font Awesome.</p>
+</footer>
+</div>
+
+<script>
+window.onscroll=function(){var e=document.documentElement.scrollTop||document.body.scrollTop,t=document.documentElement.scrollHeight-document.documentElement.clientHeight;document.getElementById("progressBar").style.width=e/t*100+"%";document.getElementById("scrollTopBtn").classList.toggle("visible",e>300)};
+document.querySelectorAll('.faq-checkbox').forEach(function(e){e.addEventListener('change',function(){if(this.checked){document.querySelectorAll('.faq-checkbox').forEach(function(e){if(e!==this)e.checked=false},this)}})});
+</script>
+</body>
+</html>

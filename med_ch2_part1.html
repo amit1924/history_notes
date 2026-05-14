@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maratha — Part 1 | BPSC Medieval History</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+*{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;background:#0a0a0f;background-image:radial-gradient(ellipse at 20% 50%,rgba(72,0,255,0.05) 0%,transparent 50%),radial-gradient(ellipse at 80% 50%,rgba(255,0,128,0.05) 0%,transparent 50%);min-height:100vh}
+.gradient-text{background:linear-gradient(135deg,#f093fb,#f5576c,#4facfe,#00f2fe,#43e97b);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;background-size:300% 300%;animation:gradientShift 4s ease infinite}
+@keyframes gradientShift{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+.glow-card{background:linear-gradient(145deg,rgba(255,255,255,0.05),rgba(255,255,255,0.02));backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,0.06);transition:all .4s cubic-bezier(.175,.885,.32,1.275)}
+.glow-card:hover{transform:translateY(-4px);border-color:rgba(255,255,255,0.15);box-shadow:0 20px 60px -12px rgba(0,0,0,0.5)}
+.accent-pink{border-left:3px solid #f5576c}.accent-blue{border-left:3px solid #4facfe}.accent-green{border-left:3px solid #43e97b}.accent-purple{border-left:3px solid #a855f7}.accent-orange{border-left:3px solid #fb923c}.accent-cyan{border-left:3px solid #22d3ee}.accent-yellow{border-left:3px solid #fbbf24}.accent-rose{border-left:3px solid #f43f5e}.accent-indigo{border-left:3px solid #6366f1}.accent-emerald{border-left:3px solid #34d399}
+.bud-icon{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:10px;font-size:16px}
+.bud-icon-pink{background:rgba(245,87,108,0.15);color:#f5576c}.bud-icon-blue{background:rgba(79,172,254,0.15);color:#4facfe}.bud-icon-green{background:rgba(67,233,123,0.15);color:#43e97b}.bud-icon-purple{background:rgba(168,85,247,0.15);color:#a855f7}.bud-icon-orange{background:rgba(251,146,60,0.15);color:#fb923c}.bud-icon-cyan{background:rgba(34,211,238,0.15);color:#22d3ee}.bud-icon-yellow{background:rgba(251,191,36,0.15);color:#fbbf24}.bud-icon-rose{background:rgba(244,63,94,0.15);color:#f43f5e}.bud-icon-indigo{background:rgba(99,102,241,0.15);color:#6366f1}.bud-icon-emerald{background:rgba(52,211,153,0.15);color:#34d399}
+.faq-checkbox{display:none}
+.faq-content{max-height:0;overflow:hidden;transition:max-height .5s ease,opacity .4s ease;opacity:0}
+.faq-checkbox:checked~.faq-content{max-height:5000px;opacity:1}
+.faq-checkbox:checked~.faq-toggle .fa-chevron-down{transform:rotate(180deg)}
+.faq-toggle{cursor:pointer;user-select:none}
+.faq-toggle .fa-chevron-down{transition:transform .4s ease}
+.chip{display:inline-block;padding:.2rem .7rem;border-radius:999px;font-size:.7rem;font-weight:600;letter-spacing:.02em}
+.chip-pink{background:rgba(245,87,108,0.15);color:#f5576c;border:1px solid rgba(245,87,108,0.25)}
+.chip-blue{background:rgba(79,172,254,0.15);color:#4facfe;border:1px solid rgba(79,172,254,0.25)}
+.chip-green{background:rgba(67,233,123,0.15);color:#43e97b;border:1px solid rgba(67,233,123,0.25)}
+.chip-purple{background:rgba(168,85,247,0.15);color:#a855f7;border:1px solid rgba(168,85,247,0.25)}
+.chip-orange{background:rgba(251,146,60,0.15);color:#fb923c;border:1px solid rgba(251,146,60,0.25)}
+.chip-cyan{background:rgba(34,211,238,0.15);color:#22d3ee;border:1px solid rgba(34,211,238,0.25)}
+.chip-yellow{background:rgba(251,191,36,0.15);color:#fbbf24;border:1px solid rgba(251,191,36,0.25)}
+.chip-rose{background:rgba(244,63,94,0.15);color:#f43f5e;border:1px solid rgba(244,63,94,0.25)}
+.chip-emerald{background:rgba(52,211,153,0.15);color:#34d399;border:1px solid rgba(52,211,153,0.25)}
+.chip-indigo{background:rgba(99,102,241,0.15);color:#6366f1;border:1px solid rgba(99,102,241,0.25)}
+.divider-grad{height:2px;background:linear-gradient(90deg,transparent,rgba(255,255,255,0.1),transparent)}
+.prog-bar{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,#f5576c,#4facfe,#43e97b,#a855f7,#fbbf24);background-size:200% 100%;animation:shimmer 2s linear infinite;z-index:9999;transition:width .3s ease}
+@keyframes shimmer{0%{background-position:0% 0%}100%{background-position:200% 0%}}
+.toc-link{color:rgba(255,255,255,0.6);transition:all .3s ease;font-size:.85rem;padding:.3rem .75rem;border-radius:6px;display:block}
+.toc-link:hover{color:#fff;background:rgba(255,255,255,0.05);text-decoration:none}
+.scroll-top{position:fixed;bottom:2rem;right:2rem;width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,#f5576c,#4facfe);color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.2rem;box-shadow:0 8px 32px rgba(245,87,108,0.3);transition:all .4s ease;opacity:0;transform:translateY(20px);pointer-events:none;z-index:9999}
+.scroll-top.visible{opacity:1;transform:translateY(0);pointer-events:auto}
+.scroll-top:hover{transform:translateY(-4px);box-shadow:0 12px 40px rgba(245,87,108,0.5)}
+</style>
+</head>
+<body>
+
+<div id="progress-bar" class="prog-bar" style="width:0%"></div>
+
+<div class="max-w-5xl mx-auto px-4 py-8">
+  <div class="text-center mb-12">
+    <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10 text-xs text-white/50 mb-4">
+      <i class="fa-regular fa-bookmark text-orange-400"></i> Medieval Indian History — Chapter 2
+    </div>
+    <h1 class="text-4xl md:text-5xl font-black gradient-text leading-tight mb-3">
+      <i class="fa-solid fa-crossed-swords mr-3" style="-webkit-text-fill-color:initial;background:linear-gradient(135deg,#f093fb,#f5576c);-webkit-background-clip:text;background-clip:text"></i>
+      Turkish Invasion of India
+    </h1>
+    <p class="text-white/40 text-sm md:text-base max-w-xl mx-auto">
+      <i class="fa-regular fa-circle-info mr-1"></i> Arab Invasions &middot; Mahmud of Ghazni &middot; Part 1
+    </p>
+  </div>
+
+  <div class="divider-grad my-8"></div>
+
+  <details class="bg-white/[0.03] rounded-2xl border border-white/10 mb-4 overflow-hidden group">
+    <summary class="flex items-center gap-3 p-5 cursor-pointer hover:bg-white/[0.02] transition-colors list-none marker:hidden">
+      <div class="bud-icon bud-icon-orange"><i class="fa-solid fa-list"></i></div>
+      <div class="flex-1"><span class="text-white font-semibold text-lg">Contents</span></div>
+      <i class="fa-solid fa-chevron-down text-white/30 group-open:rotate-180 transition-transform duration-300"></i>
+    </summary>
+    <div class="px-5 pb-5 grid grid-cols-1 md:grid-cols-2 gap-1">
+      <a href="#background" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-orange-400"></i>Background — Arab Invasions</a>
+      <a href="#muhammad-qasim" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-blue-400"></i>Muhammad Bin Qasim</a>
+      <a href="#mahmud-ghazni" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-green-400"></i>Mahmud of Ghazni (998-1030)</a>
+      <a href="#ghazni-raids" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-purple-400"></i>Raids into India</a>
+      <a href="#ghazni-legacy" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-cyan-400"></i>Legacy of Mahmud</a>
+    </div>
+  </details>
+
+  <section id="background">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-orange mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-orange"><i class="fa-solid fa-clock"></i></div>
+        <h2 class="text-2xl font-bold text-white">Background — Arab Invasions</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-calendar mr-2 text-orange-400"></i> After the death of <span class="chip chip-rose">Harshavardhan</span>, the last independent Hindu king, India faced widespread political instability which instigated foreign elements to attack India.</p>
+        <p><i class="fa-solid fa-mosque mr-2 text-orange-400"></i> After the rise of Islam, the Arabs turned to Sind, having successfully implanted it in Syria, Palestine, Egypt and Persia.</p>
+        <p><i class="fa-regular fa-clock mr-2 text-orange-400"></i> Arab attacks on Sind seacoast began as early as <span class="chip chip-blue">636 CE</span> in the time of Caliph Umar.</p>
+        <p><i class="fa-solid fa-flag mr-2 text-red-400"></i> Systematic conquest took place in <span class="chip chip-green">712 CE</span> when Sind was incorporated into the Muslim empire during the reign of Umayyad Caliph <span class="chip chip-purple">al-Walid (705-715)</span>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="muhammad-qasim">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-blue mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-blue"><i class="fa-solid fa-person"></i></div>
+        <h2 class="text-2xl font-bold text-white">Muhammad Bin Qasim</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-star mr-2 text-blue-400"></i> Muhammad-bin-Qasim was a bold, courageous and ambitious <span class="chip chip-rose">17-year-old</span> assigned to invade Sind.</p>
+        <p><i class="fa-solid fa-people-group mr-2 text-blue-400"></i> Sind had a heterogeneous population — Hindus, Buddhists, Jains, Jats, and Meds. There was <span class="chip chip-orange">no unity</span> among them. The subjects of Dahir lacked unity at the social level.</p>
+        <p><i class="fa-solid fa-book mr-2 text-blue-400"></i> By spreading Islam, the Arabs accomplished political and religious unity in India.</p>
+        <p><i class="fa-solid fa-star mr-2 text-yellow-400"></i> Sind invasion is considered one of the world's historic marvels — it led to the spread of Islam in South Asia. Sind is called <span class="chip chip-green">"Bab-e-Islam"</span> (Gateway of Islam).</p>
+        <p><i class="fa-solid fa-info-circle mr-2 text-blue-400"></i> Muhammad Bin Qasim's exploration was the <span class="chip chip-purple">third attempt</span> at invading Sind.</p>
+        <p><i class="fa-solid fa-triangle-exclamation mr-2 text-yellow-400"></i> Though Muhammad Bin Qasim conquered territories, the <span class="chip chip-rose">Arabs could not expand beyond Multan and Sind</span>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="mahmud-ghazni">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-green mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-green"><i class="fa-solid fa-crown"></i></div>
+        <h2 class="text-2xl font-bold text-white">Mahmud of Ghazni (998-1030)</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-clock mr-2 text-green-400"></i> After the <span class="chip chip-blue">Samanid kingdom</span> ended, the Ghaznavids took over, defending Islamic lands from Central Asian tribesmen.</p>
+        <p><i class="fa-solid fa-language mr-2 text-green-400"></i> Persian language and culture became dominant — Mahmud himself claimed descent from the legendary Iranian king <span class="chip chip-rose">Afrasiyab</span>.</p>
+        <p><i class="fa-solid fa-mosque mr-2 text-green-400"></i> Turks became not only <span class="chip chip-orange">Islamized</span> but also <span class="chip chip-purple">Persianized</span>. This culture was brought to India two centuries later.</p>
+        <p><i class="fa-solid fa-crown mr-2 text-yellow-400"></i> Mahmud ascended the throne of Ghazni in <span class="chip chip-green">998 CE</span>.</p>
+        <p><i class="fa-regular fa-star mr-2 text-green-400"></i> Medieval Muslim historians consider him a hero of Islam for his stout defence against Central Asian Turkish tribal invaders.</p>
+        <p><i class="fa-solid fa-triangle-exclamation mr-2 text-red-400"></i> In India, he is remembered only as a <span class="chip chip-rose">plunderer and destroyer of temples</span>, though he played an essential role in defending Islamic states against Turkish tribes and in the Iranian cultural renaissance.</p>
+        <p><i class="fa-solid fa-hashtag mr-2 text-green-400"></i> Mahmud made <span class="chip chip-blue">seventeen raids</span> into India.</p>
+        <p><i class="fa-regular fa-clock mr-2 text-green-400"></i> After his death, the <span class="chip chip-purple">Seljuk Empire</span> came into being.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="ghazni-raids">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-purple mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-purple"><i class="fa-solid fa-map-location-dot"></i></div>
+        <h2 class="text-2xl font-bold text-white">Raids into India by Mahmud of Ghazni</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p class="text-white/60 text-sm italic mb-3">Mahmud conducted 17 raids (1000-1027 CE). His main targets were the wealthy temples and cities of north India.</p>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-3 mt-3">
+          <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+            <span class="chip chip-blue">1001 CE</span>
+            <p class="mt-1 text-sm text-white/70">Defeated <span class="chip chip-rose">Jayapala</span> of the Hindu Shahi dynasty; Jayapala committed suicide.</p>
+          </div>
+          <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+            <span class="chip chip-green">1008-09 CE</span>
+            <p class="mt-1 text-sm text-white/70">Defeated <span class="chip chip-rose">Anandapala</span> (son of Jayapala) and the Hindu Shahi confederacy.</p>
+          </div>
+          <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+            <span class="chip chip-purple">1018-19 CE</span>
+            <p class="mt-1 text-sm text-white/70">Plundered <span class="chip chip-rose">Mathura</span> and <span class="chip chip-rose">Kannauj</span>.</p>
+          </div>
+          <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5">
+            <span class="chip chip-orange">1025 CE</span>
+            <p class="mt-1 text-sm text-white/70">Famous raid on <span class="chip chip-rose">Somnath Temple</span> in Gujarat. After this, he modified his route to avoid <span class="chip chip-cyan">Param Dev (Bhoja)</span>.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="ghazni-legacy">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-cyan mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-cyan"><i class="fa-solid fa-scale-balanced"></i></div>
+        <h2 class="text-2xl font-bold text-white">Legacy of Mahmud of Ghazni</h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div class="bg-white/[0.03] rounded-xl p-5 border border-white/5">
+          <div class="flex items-center gap-2 mb-2"><i class="fa-solid fa-circle-check text-green-400"></i><h3 class="font-semibold text-white text-sm">Positive</h3></div>
+          <ul class="space-y-1 text-sm text-white/70 list-none pl-0">
+            <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i>Patronised Persian literature</li>
+            <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i>Firdausi wrote <span class="chip chip-purple">Shahnama</span> (Book of Kings) in his court</li>
+            <li><i class="fa-solid fa-circle mr-2 text-green-400" style="font-size:8px"></i>Alberuni wrote <span class="chip chip-cyan">Kitab-ul-Hind</span> during his stay at Ghazni</li>
+          </ul>
+        </div>
+        <div class="bg-white/[0.03] rounded-xl p-5 border border-white/5">
+          <div class="flex items-center gap-2 mb-2"><i class="fa-solid fa-circle-xmark text-red-400"></i><h3 class="font-semibold text-white text-sm">Negative</h3></div>
+          <ul class="space-y-1 text-sm text-white/70 list-none pl-0">
+            <li><i class="fa-solid fa-circle mr-2 text-red-400" style="font-size:8px"></i>Plundered and destroyed many temples</li>
+            <li><i class="fa-solid fa-circle mr-2 text-red-400" style="font-size:8px"></i>Did not establish permanent rule in India</li>
+            <li><i class="fa-solid fa-circle mr-2 text-red-400" style="font-size:8px"></i>Weakened Indian states, paving way for Ghori</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider-grad my-8"></div>
+  <div class="text-center text-white/20 text-xs py-6">
+    <i class="fa-regular fa-copyright mr-1"></i> BPSC Medieval Indian History — <a href="med_ch1_part2.html" class="text-white/30 hover:text-white/60 transition">← Chapter 1</a> &middot; <a href="med_ch2_part2.html" class="text-white/30 hover:text-white/60 transition">Continue to Part 2 →</a>
+  </div>
+</div>
+
+<a id="scrollTopBtn" class="scroll-top" href="#" onclick="window.scrollTo({top:0,behavior:'smooth'});return false">
+  <i class="fa-solid fa-arrow-up"></i>
+</a>
+
+<script>
+window.addEventListener('scroll',function(){
+  var h = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+  var p = (window.scrollY / h) * 100;
+  document.getElementById('progress-bar').style.width = p + '%';
+  document.getElementById('scrollTopBtn').classList.toggle('visible', window.scrollY > 400);
+});
+</script>
+</body>
+</html>

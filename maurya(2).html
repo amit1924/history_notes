@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mauryan Empire — Part 2 | BPSC</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+*{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;background:#0a0a0f;background-image:radial-gradient(ellipse at 20% 50%,rgba(72,0,255,0.05) 0%,transparent 50%),radial-gradient(ellipse at 80% 50%,rgba(255,0,128,0.05) 0%,transparent 50%);min-height:100vh}
+.gradient-text{background:linear-gradient(135deg,#f093fb,#f5576c,#4facfe,#00f2fe,#43e97b);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;background-size:300% 300%;animation:gradientShift 4s ease infinite}
+@keyframes gradientShift{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+.glow-card{background:linear-gradient(145deg,rgba(255,255,255,0.05),rgba(255,255,255,0.02));backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,0.06);transition:all .4s cubic-bezier(.175,.885,.32,1.275)}
+.glow-card:hover{transform:translateY(-4px);border-color:rgba(255,255,255,0.15);box-shadow:0 20px 60px -12px rgba(0,0,0,0.5)}
+.accent-pink{border-left:3px solid #f5576c}.accent-blue{border-left:3px solid #4facfe}.accent-green{border-left:3px solid #43e97b}.accent-purple{border-left:3px solid #a855f7}.accent-orange{border-left:3px solid #fb923c}.accent-cyan{border-left:3px solid #22d3ee}.accent-yellow{border-left:3px solid #fbbf24}.accent-rose{border-left:3px solid #f43f5e}.accent-indigo{border-left:3px solid #6366f1}.accent-emerald{border-left:3px solid #34d399}
+.bud-icon{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:10px;font-size:16px}
+.bud-icon-pink{background:rgba(245,87,108,0.15);color:#f5576c}.bud-icon-blue{background:rgba(79,172,254,0.15);color:#4facfe}.bud-icon-green{background:rgba(67,233,123,0.15);color:#43e97b}.bud-icon-purple{background:rgba(168,85,247,0.15);color:#a855f7}.bud-icon-orange{background:rgba(251,146,60,0.15);color:#fb923c}.bud-icon-cyan{background:rgba(34,211,238,0.15);color:#22d3ee}.bud-icon-yellow{background:rgba(251,191,36,0.15);color:#fbbf24}.bud-icon-rose{background:rgba(244,63,94,0.15);color:#f43f5e}.bud-icon-indigo{background:rgba(99,102,241,0.15);color:#6366f1}.bud-icon-emerald{background:rgba(52,211,153,0.15);color:#34d399}
+.faq-checkbox{display:none}
+.faq-content{max-height:0;overflow:hidden;transition:max-height .5s ease,opacity .4s ease;opacity:0}
+.faq-checkbox:checked~.faq-content{max-height:5000px;opacity:1}
+.faq-checkbox:checked~.faq-toggle .fa-chevron-down{transform:rotate(180deg)}
+.faq-toggle{cursor:pointer;user-select:none}
+.faq-toggle .fa-chevron-down{transition:transform .4s ease}
+.chip{display:inline-block;padding:.2rem .7rem;border-radius:999px;font-size:.7rem;font-weight:600;letter-spacing:.02em}
+.chip-pink{background:rgba(245,87,108,0.15);color:#f5576c;border:1px solid rgba(245,87,108,0.25)}
+.chip-blue{background:rgba(79,172,254,0.15);color:#4facfe;border:1px solid rgba(79,172,254,0.25)}
+.chip-green{background:rgba(67,233,123,0.15);color:#43e97b;border:1px solid rgba(67,233,123,0.25)}
+.chip-purple{background:rgba(168,85,247,0.15);color:#a855f7;border:1px solid rgba(168,85,247,0.25)}
+.chip-orange{background:rgba(251,146,60,0.15);color:#fb923c;border:1px solid rgba(251,146,60,0.25)}
+.chip-cyan{background:rgba(34,211,238,0.15);color:#22d3ee;border:1px solid rgba(34,211,238,0.25)}
+.chip-yellow{background:rgba(251,191,36,0.15);color:#fbbf24;border:1px solid rgba(251,191,36,0.25)}
+.chip-rose{background:rgba(244,63,94,0.15);color:#f43f5e;border:1px solid rgba(244,63,94,0.25)}
+.chip-emerald{background:rgba(52,211,153,0.15);color:#34d399;border:1px solid rgba(52,211,153,0.25)}
+.divider-grad{height:2px;background:linear-gradient(90deg,transparent,rgba(255,255,255,0.1),transparent)}
+.prog-bar{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,#f5576c,#4facfe,#43e97b,#a855f7,#fbbf24);background-size:200% 100%;animation:shimmer 2s linear infinite;z-index:9999;transition:width .3s ease}
+@keyframes shimmer{0%{background-position:0% 0%}100%{background-position:200% 0%}}
+.toc-link{color:rgba(255,255,255,0.6);transition:all .3s ease;font-size:.85rem;padding:.3rem .75rem;border-radius:6px}
+.toc-link:hover{color:#fff;background:rgba(255,255,255,0.05)}
+::-webkit-scrollbar{width:6px}::-webkit-scrollbar-track{background:#0a0a0f}::-webkit-scrollbar-thumb{background:rgba(255,255,255,0.1);border-radius:3px}
+.floating-btn{position:fixed;bottom:24px;right:24px;width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,#667eea,#764ba2);color:white;display:flex;align-items:center;justify-content:center;font-size:18px;box-shadow:0 8px 32px rgba(102,126,234,0.4);z-index:999;transition:all .3s ease;opacity:0;transform:translateY(20px);pointer-events:none}
+.floating-btn.visible{opacity:1;transform:translateY(0);pointer-events:auto}
+.floating-btn:hover{transform:translateY(-4px);box-shadow:0 12px 40px rgba(102,126,234,0.6)}
+</style>
+</head>
+<body>
+<div id="progressBar" class="prog-bar" style="width:0%"></div>
+<button id="scrollTopBtn" class="floating-btn" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Scroll to top"><i class="fas fa-arrow-up"></i></button>
+<div class="max-w-4xl mx-auto px-4 sm:px-6 py-6 sm:py-10 relative">
+
+<div class="text-center mb-8 sm:mb-12 pt-4 sm:pt-8">
+<div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs text-gray-400 mb-4 sm:mb-6"><i class="fas fa-landmark text-purple-400"></i><span>BPSC Ancient Indian History</span></div>
+<h1 class="text-3xl sm:text-5xl md:text-6xl font-black leading-tight mb-4"><span class="gradient-text">Mauryan Empire<br class="sm:hidden"> — Part 2</span></h1>
+<p class="text-gray-400 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed"><i class="fas fa-quote-left text-purple-400/60 mr-2"></i>Administration, Ashokan edicts, pillars, art, society, economy &amp; inscriptions<i class="fas fa-quote-right text-purple-400/60 ml-2"></i></p>
+<div class="flex flex-wrap justify-center gap-3 mt-5 text-xs">
+<span class="chip chip-purple"><i class="fas fa-landmark mr-1"></i> 5 Political Centres</span>
+<span class="chip chip-blue"><i class="fas fa-scroll mr-1"></i> 14 Rock Edicts</span>
+<span class="chip chip-green"><i class="fas fa-archway mr-1"></i> Pillar Edicts</span>
+<span class="chip chip-pink"><i class="fas fa-coin mr-1"></i> NBPW &amp; Coins</span>
+</div>
+</div>
+
+<div class="mb-8">
+<div class="glow-card rounded-2xl p-4 sm:p-6 accent-indigo">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-indigo"><i class="fas fa-list"></i></div><h2 class="text-lg sm:text-xl font-bold text-white"><i class="fas fa-bars mr-2 text-indigo-400"></i>Table of Contents</h2></div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5 text-sm">
+<a href="#spread" class="toc-link"><i class="fas fa-dove w-5 text-green-400"></i> Spread of Dhamma</a>
+<a href="#admin" class="toc-link"><i class="fas fa-landmark w-5 text-purple-400"></i> Mauryan Administration</a>
+<a href="#inscriptions" class="toc-link"><i class="fas fa-scroll w-5 text-amber-400"></i> Ashokan Inscriptions</a>
+<a href="#pillars" class="toc-link"><i class="fas fa-archway w-5 text-cyan-400"></i> Pillar Edicts &amp; Sites</a>
+<a href="#art" class="toc-link"><i class="fas fa-palette w-5 text-pink-400"></i> Mauryan Art &amp; Architecture</a>
+<a href="#army" class="toc-link"><i class="fas fa-shield-halved w-5 text-rose-400"></i> Army &amp; Espionage</a>
+<a href="#economy" class="toc-link"><i class="fas fa-coins w-5 text-yellow-400"></i> Economy &amp; Society</a>
+<a href="#key-inscriptions" class="toc-link"><i class="fas fa-file-alt w-5 text-orange-400"></i> Key Inscriptions</a>
+<a href="#oneliners" class="toc-link"><i class="fas fa-star w-5 text-yellow-400"></i> BPSC One-Liners</a>
+</div>
+</div>
+</div>
+
+<section id="spread">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-green">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-green"><i class="fas fa-dove"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-green-400">🕊️</span> Spread of Ashoka's Dhamma</h2></div>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-green-300 font-bold text-xs sm:text-sm"><i class="fas fa-pen mr-2"></i>Medium Used</h4><p class="text-gray-400 text-xs">Messages inscribed on: rocks, pillars. Officials read to illiterate people.</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-green-300 font-bold text-xs sm:text-sm"><i class="fas fa-globe mr-2"></i>Foreign Missions</h4><p class="text-gray-400 text-xs">Countries: Syria, Egypt, Greece, Sri Lanka</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-green-300 font-bold text-xs sm:text-sm"><i class="fas fa-user mr-2"></i>Missionaries</h4><p class="text-gray-400 text-xs"><span class="text-white">Mahendra</span> → Sri Lanka &nbsp; <span class="text-white">Sanghamitra</span> → Sri Lanka</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-green-300 font-bold text-xs sm:text-sm"><i class="fas fa-road mr-2"></i>Welfare Measures</h4><p class="text-gray-400 text-xs">Built roads, Dug wells, Constructed rest houses, Medical facilities for humans &amp; animals</p></div>
+</div>
+</div>
+</section>
+
+<section id="admin" class="mt-6">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-purple">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-purple"><i class="fas fa-landmark"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-purple-400">🏛️</span> Mauryan Administration</h2></div>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-4">
+<div class="bg-white/5 rounded-xl p-4 border border-white/5 sm:col-span-2"><h4 class="text-purple-300 font-bold text-xs sm:text-sm"><i class="fas fa-globe mr-2"></i>Five Political Centres</h4><p class="text-gray-400 text-xs"><span class="text-white">Pataliputra</span> (Capital), <span class="text-white">Taxila</span>, <span class="text-white">Ujjayini</span>, <span class="text-white">Tosali</span>, <span class="text-white">Suvarnagiri</span> (Provincial centres)</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5 sm:col-span-2"><h4 class="text-purple-300 font-bold text-xs sm:text-sm"><i class="fas fa-user-graduate mr-2"></i>Romila Thapar's View</h4><p class="text-gray-400 text-xs">Mauryan administration called: <span class="text-yellow-300">Complex System of Administration</span>. Three zones: Metropolitan State, Core Area, Peripheral Area.</p></div>
+</div>
+
+<div>
+<input type="checkbox" id="mantriparishad" class="faq-checkbox">
+<label for="mantriparishad" class="faq-toggle flex items-center justify-between p-3 sm:p-4 rounded-xl bg-white/5 border border-white/5 hover:border-purple-500/30 transition-all">
+<div class="flex items-center gap-3"><div class="bud-icon bud-icon-purple"><i class="fas fa-users-cog"></i></div><div><h3 class="text-white font-bold text-sm sm:text-base">🏛️ Mauryan Mantriparishad</h3></div></div>
+<i class="fas fa-chevron-down text-gray-500 transition-transform duration-300"></i>
+</label>
+<div class="faq-content"><div class="bg-white/[0.03] rounded-xl p-4">
+<div class="overflow-x-auto"><table class="w-full text-xs sm:text-sm text-gray-300 border-collapse">
+<thead><tr class="border-b border-white/10"><th class="text-left py-2 pr-3 text-purple-300 font-medium">Post</th><th class="text-left py-2 text-purple-300 font-medium">Function</th></tr></thead>
+<tbody>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Mantrin</td><td class="py-2 text-gray-400">Chief Minister</td></tr>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Purohita</td><td class="py-2 text-gray-400">High Priest</td></tr>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Senapati</td><td class="py-2 text-gray-400">Army Chief</td></tr>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Yuvaraj</td><td class="py-2 text-gray-400">Crown Prince</td></tr>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Samaharta</td><td class="py-2 text-gray-400">Revenue Collector</td></tr>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Yukta</td><td class="py-2 text-gray-400">Revenue Officer</td></tr>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Sannidhata</td><td class="py-2 text-gray-400">Treasury Head</td></tr>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Dandapala</td><td class="py-2 text-gray-400">Police Chief</td></tr>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Durgapala</td><td class="py-2 text-gray-400">Fort Head</td></tr>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Annapala</td><td class="py-2 text-gray-400">Food Grain Head</td></tr>
+<tr><td class="py-2 pr-3 text-white">Rajjukas</td><td class="py-2 text-gray-400">Land survey officers</td></tr>
+</tbody></table></div>
+</div></div>
+</div>
+
+<div class="mt-3 bg-white/5 rounded-xl p-4 border border-white/5">
+<h4 class="text-purple-300 font-bold text-xs sm:text-sm"><i class="fas fa-shield-halved mr-2"></i>Military Administration</h4>
+<p class="text-gray-400 text-xs">Megasthenes' Description: Committee with 6 subcommittees.</p>
+<p class="text-gray-400 text-xs mt-1"><span class="text-yellow-300">Six Military Wings:</span> Navy, Transport &amp; provisions, Infantry, Cavalry, Chariots, Elephants</p>
+</div>
+</div>
+</section>
+
+<section id="inscriptions" class="mt-6">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-amber">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-orange"><i class="fas fa-scroll"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-amber-400">📜</span> Ashokan Inscriptions</h2></div>
+
+<div class="bg-white/5 rounded-xl p-4 mb-4 border border-white/5">
+<h4 class="text-amber-300 font-bold text-xs sm:text-sm"><i class="fas fa-tag mr-2"></i>Types</h4>
+<p class="text-gray-400 text-xs">Major Rock Edicts, Minor Rock Edicts, Pillar Edicts</p>
+</div>
+
+<div>
+<input type="checkbox" id="rock-edicts" class="faq-checkbox">
+<label for="rock-edicts" class="faq-toggle flex items-center justify-between p-3 sm:p-4 rounded-xl bg-white/5 border border-white/5 hover:border-amber-500/30 transition-all">
+<div class="flex items-center gap-3"><div class="bud-icon bud-icon-orange"><i class="fas fa-list"></i></div><div><h3 class="text-white font-bold text-sm sm:text-base">📜 Fourteen Major Rock Edicts</h3></div></div>
+<i class="fas fa-chevron-down text-gray-500 transition-transform duration-300"></i>
+</label>
+<div class="faq-content"><div class="bg-white/[0.03] rounded-xl p-4 space-y-2">
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-amber-300 font-bold text-xs">1st Edict</span><p class="text-gray-400 text-xs">Prohibited: animal sacrifice</p></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-amber-300 font-bold text-xs">2nd Edict</span><p class="text-gray-400 text-xs">Medical treatment for humans &amp; animals. Medicinal herbs. Digging wells.</p></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-amber-300 font-bold text-xs">3rd Edict</span><p class="text-gray-400 text-xs">Officials: Pradeshikas, Rajukas, Yuktas. Inspection tours every 5 years.</p></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-amber-300 font-bold text-xs">4th Edict</span><p class="text-gray-400 text-xs">Bheri Ghosha replaced by: Dhamma Ghosha</p></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-amber-300 font-bold text-xs">5th Edict</span><p class="text-gray-400 text-xs">Appointment of: Dhamma Mahamattas</p></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-amber-300 font-bold text-xs">8th Edict</span><p class="text-gray-400 text-xs">Vihara-yatra replaced by: Dhammayatras</p></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-amber-300 font-bold text-xs">13th Edict</span><p class="text-gray-400 text-xs">Kalinga War described. Digvijaya replaced by: Dhamma Vijaya. Ashoka turned towards Buddhism.</p></div>
+</div></div>
+</div>
+</div>
+</section>
+
+<section id="pillars" class="mt-6">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-cyan">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-cyan"><i class="fas fa-archway"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-cyan-400">🏛️</span> Pillar Edicts &amp; Sites</h2></div>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-cyan-300 font-bold text-xs sm:text-sm"><i class="fas fa-map-pin mr-2"></i>Important Pillar Sites</h4><p class="text-gray-400 text-xs">Lauriya Araraj, Lauriya Nandangarh, Rampurva, Nigali Sagar, Sarnath, Topra, Meerut</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-cyan-300 font-bold text-xs sm:text-sm"><i class="fas fa-crown mr-2"></i>Feroz Shah Tughlaq</h4><p class="text-gray-400 text-xs">Shifted pillars from: Topra &amp; Meerut → Delhi</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-cyan-300 font-bold text-xs sm:text-sm"><i class="fas fa-minus-circle mr-2"></i>Pillars Without Inscriptions</h4><p class="text-gray-400 text-xs">Rampurva (Bull capital), Vaishali (Lion capital), Kolhua (No capital)</p></div>
+</div>
+</div>
+</section>
+
+<section id="art" class="mt-6">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-pink">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-pink"><i class="fas fa-palette"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-pink-400">🎨</span> Mauryan Art &amp; Architecture</h2></div>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-4">
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-pink-300 font-bold text-xs sm:text-sm"><i class="fas fa-palace mr-2"></i>Palace of Chandragupta</h4><p class="text-gray-400 text-xs">Made of: wood</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-pink-300 font-bold text-xs sm:text-sm"><i class="fas fa-archway mr-2"></i>Stupas</h4><p class="text-gray-400 text-xs">Ashoka built around: 84,000 stupas</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-pink-300 font-bold text-xs sm:text-sm"><i class="fas fa-mountain mr-2"></i>Barabar &amp; Nagarjuna Caves</h4><p class="text-gray-400 text-xs">Location: Bihar. Earliest rock-cut caves, Mauryan art example.</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-pink-300 font-bold text-xs sm:text-sm"><i class="fas fa-columns mr-2"></i>Kumrahar Hall</h4><p class="text-gray-400 text-xs">80-pillared hall remains found near Patna</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-pink-300 font-bold text-xs sm:text-sm"><i class="fas fa-columns mr-2"></i>Mauryan Pillars</h4><p class="text-gray-400 text-xs">Made from single sandstone piece. Highly polished.</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-pink-300 font-bold text-xs sm:text-sm"><i class="fas fa-lion mr-2"></i>Important Capitals</h4><p class="text-gray-400 text-xs"><span class="text-yellow-300">Four-lion capital</span> → Sarnath<br><span class="text-yellow-300">Single lion capital</span> → Lauriya Nandangarh<br><span class="text-yellow-300">Bull capital</span> → Rampurva</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-pink-300 font-bold text-xs sm:text-sm"><i class="fas fa-elephant mr-2"></i>Elephant Sculptures</h4><p class="text-gray-400 text-xs">Dhauli (carved elephant), Kalsi (engraved elephant)</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-pink-300 font-bold text-xs sm:text-sm"><i class="fas fa-palette mr-2"></i>Other Art Forms</h4><p class="text-gray-400 text-xs">Yaksha &amp; Yakshini sculptures, Terracotta figurines, <span class="text-yellow-300">NBPW pottery</span></p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-pink-300 font-bold text-xs sm:text-sm"><i class="fas fa-coins mr-2"></i>Mauryan Coins</h4><p class="text-gray-400 text-xs">Punch-marked silver coins. Symbols: Peacock, Hill, Crescent.</p></div>
+</div>
+</div>
+</section>
+
+<section id="army" class="mt-6">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-rose">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-rose"><i class="fas fa-shield-halved"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-rose-400">⚔️</span> Mauryan Army &amp; Espionage</h2></div>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-rose-300 font-bold text-xs sm:text-sm"><i class="fas fa-book mr-2"></i>Pliny's Account</h4><p class="text-gray-400 text-xs">Infantry: 6,00,000 &nbsp; Cavalry: 30,000 &nbsp; Elephants: 9,000</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-rose-300 font-bold text-xs sm:text-sm"><i class="fas fa-eye mr-2"></i>Espionage System</h4><p class="text-gray-400 text-xs"><span class="text-white">Santha</span> (Stationary spies), <span class="text-white">Sanchar</span> (Moving spies). Spies called: <span class="text-yellow-300">Gudhapurushas</span></p></div>
+</div>
+</div>
+</section>
+
+<section id="economy" class="mt-6">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-yellow">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-yellow"><i class="fas fa-coins"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-yellow-400">💰</span> Economy, Society &amp; Trade</h2></div>
+
+<div>
+<input type="checkbox" id="revenue" class="faq-checkbox">
+<label for="revenue" class="faq-toggle flex items-center justify-between p-3 sm:p-4 rounded-xl bg-white/5 border border-white/5 hover:border-yellow-500/30 transition-all">
+<div class="flex items-center gap-3"><div class="bud-icon bud-icon-yellow"><i class="fas fa-chart-pie"></i></div><div><h3 class="text-white font-bold text-sm sm:text-base">💰 Revenue Sources</h3></div></div>
+<i class="fas fa-chevron-down text-gray-500 transition-transform duration-300"></i>
+</label>
+<div class="faq-content"><div class="bg-white/[0.03] rounded-xl p-4">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-yellow-300 font-bold text-xs">Durga</span><p class="text-gray-400 text-xs">Cities</p></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-yellow-300 font-bold text-xs">Rashtra</span><p class="text-gray-400 text-xs">Rural areas</p></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-yellow-300 font-bold text-xs">Khan</span><p class="text-gray-400 text-xs">Mines</p></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-yellow-300 font-bold text-xs">Vanikpatha</span><p class="text-gray-400 text-xs">Trade routes</p></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-yellow-300 font-bold text-xs">Vraja</span><p class="text-gray-400 text-xs">Pastures</p></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-yellow-300 font-bold text-xs">Setu</span><p class="text-gray-400 text-xs">Plantations</p></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5 sm:col-span-2"><span class="text-yellow-300 font-bold text-xs">Vana</span><p class="text-gray-400 text-xs">Forests</p></div>
+</div>
+</div></div>
+</div>
+
+<div class="mt-3">
+<input type="checkbox" id="trade" class="faq-checkbox">
+<label for="trade" class="faq-toggle flex items-center justify-between p-3 sm:p-4 rounded-xl bg-white/5 border border-white/5 hover:border-yellow-500/30 transition-all">
+<div class="flex items-center gap-3"><div class="bud-icon bud-icon-yellow"><i class="fas fa-ship"></i></div><div><h3 class="text-white font-bold text-sm sm:text-base">🚢 Trade &amp; Taxation</h3></div></div>
+<i class="fas fa-chevron-down text-gray-500 transition-transform duration-300"></i>
+</label>
+<div class="faq-content"><div class="bg-white/[0.03] rounded-xl p-4 space-y-3">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-yellow-300 font-bold text-xs">Import Duty (Praveshya)</span><p class="text-gray-400 text-xs">Rate: 20%</p></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-yellow-300 font-bold text-xs">Trade Officials</span><p class="text-gray-400 text-xs">Panyadhyaksha (import supervision), Pattanadhyaksha (export supervision)</p></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-yellow-300 font-bold text-xs">Export Revenue (Nishkramya)</span></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-yellow-300 font-bold text-xs">Sales Tax</span><p class="text-gray-400 text-xs">9.5% on measurement, 5% on weight, 6.5%</p></div>
+</div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-yellow-300 font-bold text-xs">Exports</span><p class="text-gray-400 text-xs">Spices, Pearls, Diamonds, Cotton textiles, Ivory works</p></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-yellow-300 font-bold text-xs">Imports</span><p class="text-gray-400 text-xs">Horses, Gold, Glass, Linen</p></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-yellow-300 font-bold text-xs">Trade Balance</span><p class="text-gray-400 text-xs">In favour of India</p></div>
+</div></div>
+</div>
+
+<div class="mt-3">
+<input type="checkbox" id="society" class="faq-checkbox">
+<label for="society" class="faq-toggle flex items-center justify-between p-3 sm:p-4 rounded-xl bg-white/5 border border-white/5 hover:border-yellow-500/30 transition-all">
+<div class="flex items-center gap-3"><div class="bud-icon bud-icon-yellow"><i class="fas fa-users"></i></div><div><h3 class="text-white font-bold text-sm sm:text-base">👥 Social &amp; Economic Conditions</h3></div></div>
+<i class="fas fa-chevron-down text-gray-500 transition-transform duration-300"></i>
+</label>
+<div class="faq-content"><div class="bg-white/[0.03] rounded-xl p-4 space-y-3">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-yellow-300 font-bold text-xs">Society</span><p class="text-gray-400 text-xs">Varna system developed strongly, Slavery existed, Women respected</p></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-yellow-300 font-bold text-xs">Lifestyle</span><p class="text-gray-400 text-xs">Festivals common, Moral &amp; peaceful society</p></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-yellow-300 font-bold text-xs">Religions</span><p class="text-gray-400 text-xs">Buddhism, Jainism, Ajivikas</p></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-yellow-300 font-bold text-xs">Education Centres</span><p class="text-gray-400 text-xs">Taxila (Higher learning), Banaras (Brahmanical &amp; Buddhist studies)</p></div>
+</div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-yellow-300 font-bold text-xs">State-owned Lands</span><p class="text-gray-400 text-xs">Called: Sita Lands</p></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-yellow-300 font-bold text-xs">Taxes</span><p class="text-gray-400 text-xs">Bali, Bhaga, Shulka, Kara</p></div>
+</div></div>
+</div>
+</div>
+</section>
+
+<section id="key-inscriptions" class="mt-6">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-orange">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-orange"><i class="fas fa-file-alt"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-orange-400">📜</span> Other Important Inscriptions</h2></div>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-orange-300 font-bold text-xs sm:text-sm"><i class="fas fa-map-pin mr-2"></i>Allahabad/Kosam Edict</h4><p class="text-gray-400 text-xs">Warned Sangha against division</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-orange-300 font-bold text-xs sm:text-sm"><i class="fas fa-map-pin mr-2"></i>Girnar Inscription</h4><p class="text-gray-400 text-xs">Mentions Sudarshan Lake. Built by: Pushyagupta.</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-orange-300 font-bold text-xs sm:text-sm"><i class="fas fa-map-pin mr-2"></i>Rummindei Inscription</h4><p class="text-gray-400 text-xs">Marks birthplace of Buddha Lumbini. Exempted from Bali tax.</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-orange-300 font-bold text-xs sm:text-sm"><i class="fas fa-map-pin mr-2"></i>Kalinga Edict</h4><p class="text-gray-400 text-xs">Famous line: "All men are my children."</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-orange-300 font-bold text-xs sm:text-sm"><i class="fas fa-map-pin mr-2"></i>Minor Rock Edict-I</h4><p class="text-gray-400 text-xs">Shows Ashoka gradually adopted Buddhism</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-orange-300 font-bold text-xs sm:text-sm"><i class="fas fa-map-pin mr-2"></i>Minor Rock Edict-III</h4><p class="text-gray-400 text-xs">Ashoka praises: Buddha, Dhamma, Sangha</p></div>
+</div>
+</div>
+</section>
+
+<div class="divider-grad my-6 sm:my-8"></div>
+
+<section id="oneliners">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-yellow border-2 border-yellow-500/20">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-yellow"><i class="fas fa-star"></i></div><h2 class="text-xl sm:text-2xl font-bold"><span class="gradient-text">🎯 Super Important BPSC One-Liners</span></h2></div>
+<p class="text-gray-400 text-xs sm:text-sm mb-4"><i class="fas fa-exclamation-triangle text-yellow-400 mr-2"></i>Most frequently asked in BPSC Prelims &amp; Mains</p>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2 sm:gap-3">
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Five Mauryan political centres</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Pataliputra, Taxila, Ujjain, Tosali, Suvarnagiri</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Complex administration theory</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Romila Thapar</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Officials spreading dhamma</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Dhamma Mahamattas</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">First Major Rock Edict</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Animal sacrifice ban</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Fifth Major Rock Edict</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Dhamma Mahamattas appointed</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Thirteenth Rock Edict</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Kalinga War</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Four-lion capital</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Sarnath</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">80-pillared hall found at</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Kumrahar</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Earliest rock-cut caves</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Barabar caves</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Mauryan spies</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Gudhapurushas</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Import duty called</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Praveshya</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Export revenue called</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Nishkramya</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">State-owned land</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Sita land</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Mauryan pottery</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> NBPW</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">"All men are my children"</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Kalinga Edict</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Birthplace inscription of Buddha</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Rummindei inscription</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Sudarshan Lake mentioned in</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Girnar inscription</span></div>
+</div>
+</div>
+</section>
+
+<div class="divider-grad my-6 sm:my-8"></div>
+
+<footer class="text-center py-6 text-gray-500 text-xs sm:text-sm">
+<i class="fas fa-landmark text-purple-400 mr-2"></i>BPSC Ancient Indian History — Mauryan Empire: Part 2
+<p class="mt-1 text-gray-600">📚 All content preserved from original notes. Interactive UI powered by Tailwind CSS &amp; Font Awesome.</p>
+</footer>
+</div>
+
+<script>
+window.onscroll=function(){var e=document.documentElement.scrollTop||document.body.scrollTop,t=document.documentElement.scrollHeight-document.documentElement.clientHeight;document.getElementById("progressBar").style.width=e/t*100+"%";document.getElementById("scrollTopBtn").classList.toggle("visible",e>300)};
+document.querySelectorAll('.faq-checkbox').forEach(function(e){e.addEventListener('change',function(){if(this.checked){document.querySelectorAll('.faq-checkbox').forEach(function(e){if(e!==this)e.checked=false},this)}})});
+</script>
+</body>
+</html>

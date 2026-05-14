@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Regional Kingdoms — Part 2 | BPSC Medieval History</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+*{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;background:#0a0a0f;background-image:radial-gradient(ellipse at 20% 50%,rgba(72,0,255,0.05) 0%,transparent 50%),radial-gradient(ellipse at 80% 50%,rgba(255,0,128,0.05) 0%,transparent 50%);min-height:100vh}
+.gradient-text{background:linear-gradient(135deg,#f093fb,#f5576c,#4facfe,#00f2fe,#43e97b);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;background-size:300% 300%;animation:gradientShift 4s ease infinite}
+@keyframes gradientShift{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+.glow-card{background:linear-gradient(145deg,rgba(255,255,255,0.05),rgba(255,255,255,0.02));backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,0.06);transition:all .4s cubic-bezier(.175,.885,.32,1.275)}
+.glow-card:hover{transform:translateY(-4px);border-color:rgba(255,255,255,0.15);box-shadow:0 20px 60px -12px rgba(0,0,0,0.5)}
+.accent-pink{border-left:3px solid #f5576c}.accent-blue{border-left:3px solid #4facfe}.accent-green{border-left:3px solid #43e97b}.accent-purple{border-left:3px solid #a855f7}.accent-orange{border-left:3px solid #fb923c}.accent-cyan{border-left:3px solid #22d3ee}.accent-yellow{border-left:3px solid #fbbf24}.accent-rose{border-left:3px solid #f43f5e}.accent-indigo{border-left:3px solid #6366f1}.accent-emerald{border-left:3px solid #34d399}
+.bud-icon{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:10px;font-size:16px}
+.bud-icon-pink{background:rgba(245,87,108,0.15);color:#f5576c}.bud-icon-blue{background:rgba(79,172,254,0.15);color:#4facfe}.bud-icon-green{background:rgba(67,233,123,0.15);color:#43e97b}.bud-icon-purple{background:rgba(168,85,247,0.15);color:#a855f7}.bud-icon-orange{background:rgba(251,146,60,0.15);color:#fb923c}.bud-icon-cyan{background:rgba(34,211,238,0.15);color:#22d3ee}.bud-icon-yellow{background:rgba(251,191,36,0.15);color:#fbbf24}.bud-icon-rose{background:rgba(244,63,94,0.15);color:#f43f5e}.bud-icon-indigo{background:rgba(99,102,241,0.15);color:#6366f1}.bud-icon-emerald{background:rgba(52,211,153,0.15);color:#34d399}
+.faq-checkbox{display:none}
+.faq-content{max-height:0;overflow:hidden;transition:max-height .5s ease,opacity .4s ease;opacity:0}
+.faq-checkbox:checked~.faq-content{max-height:5000px;opacity:1}
+.faq-checkbox:checked~.faq-toggle .fa-chevron-down{transform:rotate(180deg)}
+.faq-toggle{cursor:pointer;user-select:none}
+.faq-toggle .fa-chevron-down{transition:transform .4s ease}
+.chip{display:inline-block;padding:.2rem .7rem;border-radius:999px;font-size:.7rem;font-weight:600;letter-spacing:.02em}
+.chip-pink{background:rgba(245,87,108,0.15);color:#f5576c;border:1px solid rgba(245,87,108,0.25)}
+.chip-blue{background:rgba(79,172,254,0.15);color:#4facfe;border:1px solid rgba(79,172,254,0.25)}
+.chip-green{background:rgba(67,233,123,0.15);color:#43e97b;border:1px solid rgba(67,233,123,0.25)}
+.chip-purple{background:rgba(168,85,247,0.15);color:#a855f7;border:1px solid rgba(168,85,247,0.25)}
+.chip-orange{background:rgba(251,146,60,0.15);color:#fb923c;border:1px solid rgba(251,146,60,0.25)}
+.chip-cyan{background:rgba(34,211,238,0.15);color:#22d3ee;border:1px solid rgba(34,211,238,0.25)}
+.chip-yellow{background:rgba(251,191,36,0.15);color:#fbbf24;border:1px solid rgba(251,191,36,0.25)}
+.chip-rose{background:rgba(244,63,94,0.15);color:#f43f5e;border:1px solid rgba(244,63,94,0.25)}
+.chip-emerald{background:rgba(52,211,153,0.15);color:#34d399;border:1px solid rgba(52,211,153,0.25)}
+.chip-indigo{background:rgba(99,102,241,0.15);color:#6366f1;border:1px solid rgba(99,102,241,0.25)}
+.divider-grad{height:2px;background:linear-gradient(90deg,transparent,rgba(255,255,255,0.1),transparent)}
+.prog-bar{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,#f5576c,#4facfe,#43e97b,#a855f7,#fbbf24);background-size:200% 100%;animation:shimmer 2s linear infinite;z-index:9999;transition:width .3s ease}
+@keyframes shimmer{0%{background-position:0% 0%}100%{background-position:200% 0%}}
+.toc-link{color:rgba(255,255,255,0.6);transition:all .3s ease;font-size:.85rem;padding:.3rem .75rem;border-radius:6px;display:block}
+.toc-link:hover{color:#fff;background:rgba(255,255,255,0.05);text-decoration:none}
+.scroll-top{position:fixed;bottom:2rem;right:2rem;width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,#f5576c,#4facfe);color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.2rem;box-shadow:0 8px 32px rgba(245,87,108,0.3);transition:all .4s ease;opacity:0;transform:translateY(20px);pointer-events:none;z-index:9999}
+.scroll-top.visible{opacity:1;transform:translateY(0);pointer-events:auto}
+.scroll-top:hover{transform:translateY(-4px);box-shadow:0 12px 40px rgba(245,87,108,0.5)}
+</style>
+</head>
+<body>
+
+<div id="progress-bar" class="prog-bar" style="width:0%"></div>
+
+<div class="max-w-5xl mx-auto px-4 py-8">
+  <div class="text-center mb-12">
+    <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10 text-xs text-white/50 mb-4">
+      <i class="fa-regular fa-bookmark text-orange-400"></i> Medieval Indian History — Chapter 4
+    </div>
+    <h1 class="text-4xl md:text-5xl font-black gradient-text leading-tight mb-3">
+      <i class="fa-solid fa-chess-board mr-3" style="-webkit-text-fill-color:initial;background:linear-gradient(135deg,#f093fb,#f5576c);-webkit-background-clip:text;background-clip:text"></i>
+      Regional Kingdoms — Part 2
+    </h1>
+    <p class="text-white/40 text-sm md:text-base max-w-xl mx-auto">
+      <i class="fa-regular fa-circle-info mr-1"></i> Rajputs &middot; Kashmir &middot; Bengal &middot; Other Kingdoms &middot; Part 2
+    </p>
+  </div>
+
+  <div class="divider-grad my-8"></div>
+
+  <details class="bg-white/[0.03] rounded-2xl border border-white/10 mb-4 overflow-hidden group">
+    <summary class="flex items-center gap-3 p-5 cursor-pointer hover:bg-white/[0.02] transition-colors list-none marker:hidden">
+      <div class="bud-icon bud-icon-orange"><i class="fa-solid fa-list"></i></div>
+      <div class="flex-1"><span class="text-white font-semibold text-lg">Contents</span></div>
+      <i class="fa-solid fa-chevron-down text-white/30 group-open:rotate-180 transition-transform duration-300"></i>
+    </summary>
+    <div class="px-5 pb-5 grid grid-cols-1 md:grid-cols-2 gap-1">
+      <a href="#rajput-states" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-purple-400"></i>Rajput States — Mewar &amp; Marwar</a>
+      <a href="#orissa" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-indigo-400"></i>Orissa — Eastern Gangas &amp; Gajapatis</a>
+      <a href="#jaunpur" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-rose-400"></i>Jaunpur — Sharqi Dynasty</a>
+      <a href="#bengal" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-orange-400"></i>Bengal — Ilyas Shahi &amp; Hussain Shahi</a>
+      <a href="#ahom" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-cyan-400"></i>Ahom Kingdom — Assam</a>
+      <a href="#conclusion" class="toc-link"><i class="fa-regular fa-circle-right mr-2 text-emerald-400"></i>Conclusion</a>
+    </div>
+  </details>
+
+  <section id="rajput-states">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-purple mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-purple"><i class="fa-solid fa-chess-king"></i></div>
+        <h2 class="text-2xl font-bold text-white">Rajput States — Mewar &amp; Marwar</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+
+        <p><i class="fa-regular fa-circle-right mr-2 text-purple-400"></i> Nasir-ud-din Shah was a tyrant who died in <span class="chip chip-pink">1511</span> and was succeeded by his younger son, Azam Humayun, who then assumed the title of Mahmud Shah II. The Mughal emperor Akbar then annexed both Malwa and Gujarat to his empire afterwards.</p>
+
+        <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5 mt-4">
+          <h3 class="text-white font-semibold mb-2"><i class="fa-solid fa-flag mr-2 text-purple-400"></i>Mewar (Udaipur) — Sisodiya Rajputs</h3>
+
+          <div class="space-y-2 text-white/70 text-sm">
+            <p><span class="chip chip-rose">Rana Ratan Singh</span> was a member of the elder branch of the Guhilot family. He ruled at Mewar when Alauddin attacked and captured it in <span class="chip chip-blue">1303</span>.</p>
+            <p><span class="chip chip-purple">Lakshman Singh</span>, a member of the junior branch of the Guhilots, viz., the Sisodiya, was put on the throne during the battle. In defence of the fort of Chittor, Lakshman Singh died fighting with his seven sons. Only one of his sons, <span class="chip chip-cyan">Ajay Singh</span>, was able to escape by flight, he then hid his life.</p>
+            <p>Upon his demise in <span class="chip chip-blue">1314</span>, his title passed over to the son of his elder brother, <span class="chip chip-rose">Hammir</span>, who proved himself as the real founder of Mewar under the Sisodiyas.</p>
+          </div>
+
+          <input type="checkbox" id="faq-mewar-1" class="faq-checkbox">
+          <label for="faq-mewar-1" class="faq-toggle flex items-center gap-2 mt-3 text-purple-400 text-sm hover:text-purple-300 transition">
+            <i class="fa-solid fa-chevron-down transition-transform duration-300"></i> <span>Read more about Hammir and successors</span>
+          </label>
+          <div class="faq-content">
+            <div class="pt-3 space-y-2 text-white/70 text-sm border-t border-white/5 mt-2">
+              <p>Hammir attempted to recover Chittor from the hands of Alauddin Khalji but failed in his attempt. But he persisted in his efforts and, probably, during the latter period of Muhammad Tughluq, succeeded in recovering Chittor from the Delhi Sultanate.</p>
+              <p>Hammir ruled for <span class="chip chip-green">64 years</span>, with his creditable achievement being the independence of Mewar.</p>
+              <p>Hammir was followed by his son <span class="chip chip-purple">Kshetra Singh (1378–1405)</span>, who proved capable and extended his kingdom.</p>
+              <p>Kshetra Singh was then succeeded by his eldest son <span class="chip chip-purple">Laksha Singh or Lakha</span> who further added to the power of Mewar by entering into a matrimonial alliance with the Rathor princess of Marwar.</p>
+              <p>Lakha died in <span class="chip chip-blue">1420</span> and was succeeded by his son, <span class="chip chip-rose">Mokal</span>, who seized Marwar with the aid of his maternal uncle Ranamalla and also the Muslim territory of Nagour. His two relatives murdered Mokal in <span class="chip chip-blue">1433</span> while he had gone on an expedition to combat against the ruler of Gujarat.</p>
+              <p>The killing of Mokal divided the Rajput chiefs among themselves. The rulers of Malwa and Gujarat attacked Mewar. <span class="chip chip-cyan">Ranamalla</span>, at that difficult time, came to the rescue of Mewar. Ranamalla placed his grandnephew, <span class="chip chip-rose">Rana Kumbha</span>, on the throne, suppressed the internal revolts and forced the invading armies of Gujarat and Malwa to withdraw.</p>
+              <p>Ranamalla provoked the jealousy and suspicion of certain Sisodiya chiefs who murdered him in <span class="chip chip-blue">1438</span>. This resulted in hostility between Mewar and Marwar. Thus, troubles marked the early years of the reign of Rana Kumbha.</p>
+              <p class="mt-3 font-semibold"><i class="fa-solid fa-crown mr-1 text-yellow-400"></i> Rana Kumbha:</p>
+              <ul class="list-none pl-0 space-y-1">
+                <li><i class="fa-solid fa-circle mr-2 text-purple-400" style="font-size:8px"></i>Proved a great ruler — defeated the Rathors and captured a large Marwar territory</li>
+                <li><i class="fa-solid fa-circle mr-2 text-purple-400" style="font-size:8px"></i>The army of Malwa was defeated by him several times</li>
+                <li><i class="fa-solid fa-circle mr-2 text-purple-400" style="font-size:8px"></i>As a memory of his success against Malwa, the famous <span class="chip chip-yellow">Kirti stambha</span> at Chittor was constructed by him</li>
+                <li><i class="fa-solid fa-circle mr-2 text-purple-400" style="font-size:8px"></i>Ranks amongst the most important rulers of medieval Indian history</li>
+                <li><i class="fa-solid fa-circle mr-2 text-purple-400" style="font-size:8px"></i>Patron of literature and fine arts — many palaces, forts and temples were constructed by him in Mewar</li>
+                <li><i class="fa-solid fa-circle mr-2 text-purple-400" style="font-size:8px"></i>Built the city of <span class="chip chip-green">Kumbhalgarh</span>, consolidated the fortification of Chittor, and built 32 among 84 forts of Mewar</li>
+                <li><i class="fa-solid fa-circle mr-2 text-purple-400" style="font-size:8px"></i>Wrote a commentary on Jayadeva's <span class="chip chip-cyan">Gitagovinda</span> and four dramas in four local languages</li>
+              </ul>
+              <p class="mt-2">Rana Kumbha, a great king of Mewar, lived long but was murdered by his son, <span class="chip chip-rose">Udaya</span>, in <span class="chip chip-blue">1473</span>.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5 mt-4">
+          <h3 class="text-white font-semibold mb-2"><i class="fa-solid fa-flag mr-2 text-purple-400"></i>Marwar — Rathor Rajputs</h3>
+          <div class="space-y-2 text-white/70 text-sm">
+            <p>It was primarily believed that the Rathors of Marwar and Bikaner were descendants of the <span class="chip chip-rose">Rashtrakutas</span>.</p>
+            <p><span class="chip chip-purple">Chunda (1394–1421 AD)</span> founded the state of Marwar, and <span class="chip chip-green">Jodhpur</span> was made its capital. Chunda fought hard against the neighbouring Muslim and Rajput states to sustain the existence of his state.</p>
+            <p>The eldest son of Chunda, <span class="chip chip-cyan">Ranamalla</span>, left the state in deference to his father's wish. Hence, Chunda was succeeded by Kanha, and he, in turn, was succeeded by his younger brother Sata, who was practically blind. Therefore, Ranamalla attacked Marwar and took the throne for himself.</p>
+
+            <input type="checkbox" id="faq-marwar-1" class="faq-checkbox">
+            <label for="faq-marwar-1" class="faq-toggle flex items-center gap-2 mt-2 text-purple-400 text-sm hover:text-purple-300 transition">
+              <i class="fa-solid fa-chevron-down transition-transform duration-300"></i> <span>Read more about Marwar's rise</span>
+            </label>
+            <div class="faq-content">
+              <div class="pt-3 space-y-2 border-t border-white/5 mt-2">
+                <p>Ranamalla helped the Rana Kumbha of Mewar in the early years of his reign and grew very influential but was murdered by the nobles of Mewar. This resulted in constant fighting between Mewar and Marwar.</p>
+                <p>The son of Ranamalla, <span class="chip chip-rose">Jodha</span>, was capable of escaping from Mewar, but Sisodiyas occupied Marwar. Jodha offered continuous resistance to the Sisodiyas, and, finally, Rana Kumbha agreed to peace with him as he was battling against the Muslim rulers of Gujarat and Malwa. Therefore, Jodha captured Marwar.</p>
+                <p>Jodha had <span class="chip chip-blue">17 sons</span>. His sons founded semi-independent kingdoms at <span class="chip chip-green">Satal</span>, <span class="chip chip-green">Merta</span>, and <span class="chip chip-green">Bikaner</span> during his lifetime, and when he died in <span class="chip chip-blue">1488</span>, they fought amongst themselves for the throne.</p>
+                <p>Thus, Marwar got the chance to rise as an important state of Rajasthan following the decline of the state of Mewar.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="orissa">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-indigo mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-indigo"><i class="fa-solid fa-landmark"></i></div>
+        <h2 class="text-2xl font-bold text-white">Orissa — Eastern Gangas &amp; Gajapatis</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+
+        <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5 mt-2">
+          <h3 class="text-white font-semibold mb-2"><i class="fa-solid fa-monument mr-2 text-indigo-400"></i>Eastern Ganga Dynasty (Chodagangas)</h3>
+          <div class="space-y-2 text-white/70 text-sm">
+            <p>The Eastern Ganga dynasty, popularly known as the Chodagangas, was a Hindu dynasty. They reigned from the <span class="chip chip-blue">11th century to the early 15th century</span> at Kalinga, and their kingdom consisted of the whole of the modern-day state of Odisha as well as parts of West Bengal, Andhra Pradesh, and Chhattisgarh.</p>
+            <p>The new capital of <span class="chip chip-green">Kalinganagara</span>, which is the modern Srimukhalingam in Srikakulam District of Andhra Pradesh bordering Odisha. Also, Kesari, who used to rule Orissa before the Gangas, built the <span class="chip chip-yellow">Lingaraja temple</span> at Bhubaneshwar.</p>
+            <p>The dynasty was established by King <span class="chip chip-rose">Anantavarman Chodaganga</span>, who claimed lineage from the Western Ganga Dynasty.</p>
+
+            <input type="checkbox" id="faq-ganga-1" class="faq-checkbox">
+            <label for="faq-ganga-1" class="faq-toggle flex items-center gap-2 mt-2 text-indigo-400 text-sm hover:text-indigo-300 transition">
+              <i class="fa-solid fa-chevron-down transition-transform duration-300"></i> <span>Read more about Ganga rulers</span>
+            </label>
+            <div class="faq-content">
+              <div class="pt-3 space-y-2 border-t border-white/5 mt-2">
+                <p><span class="chip chip-purple">Chodaganga (1076–1150):</span> He assumed the title of <span class="chip chip-cyan">Trikalingadhipathi</span> in 1076, that is, the ruler of the three Kalingas, which comprises Kalinga proper (South), Utkal (North), and Kosal (West). He was a religious person as well as a patron of art and literature. He is credited for building the famous <span class="chip chip-yellow">Jagannath Temple of Puri</span> in Odisha.</p>
+                <p><span class="chip chip-purple">Narsimhadeva (1238–1264):</span> He was the king of this dynasty who constructed the <span class="chip chip-yellow">Sun temple of Konark</span>, a UNESCO World Heritage site.</p>
+                <p>In the early 15th century, the dynasty's rule came to an end under the reign of King <span class="chip chip-rose">Bhanudeva IV (1414–34)</span>.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5 mt-4">
+          <h3 class="text-white font-semibold mb-2"><i class="fa-solid fa-crown mr-2 text-indigo-400"></i>Gajapati Dynasty (Suryavamsi) — 1435–1541</h3>
+          <div class="space-y-2 text-white/70 text-sm">
+            <p>The Gangas of Orissa were succeeded by the Hindu Gajapati rulers (1435–1541). <span class="chip chip-green">Gajapati</span> etymologically means a king with an army of elephants.</p>
+            <p>The Gajapati dynasty was established by <span class="chip chip-rose">Kapilendra Deva</span> in <span class="chip chip-blue">1435</span>. The dynasty is also known as a Suryavamsi dynasty.</p>
+            <p>The Suryavamsi Gajapatis period in Odisha was marked by the popularity of the Bhakti movement under the influence of <span class="chip chip-purple">Sri Chaitanya</span>, who arrived in the empire at the time of King Prataparudra and stayed for 18 long years at Puri, and by the construction of Jagannatha temples across the length and breadth of the empire.</p>
+
+            <input type="checkbox" id="faq-gajapati-1" class="faq-checkbox">
+            <label for="faq-gajapati-1" class="faq-toggle flex items-center gap-2 mt-2 text-indigo-400 text-sm hover:text-indigo-300 transition">
+              <i class="fa-solid fa-chevron-down transition-transform duration-300"></i> <span>Read more about Gajapati rulers</span>
+            </label>
+            <div class="faq-content">
+              <div class="pt-3 space-y-2 border-t border-white/5 mt-2">
+                <p><span class="chip chip-rose">Kapilendra Deva</span> was mainly instrumental in extending his rule in the south towards Karnataka, which brought him into conflict with Vijaynagar, the Reddis and the Bahmani Sultans. In about <span class="chip chip-blue">1450</span>, he installed his eldest son, <span class="chip chip-purple">Hamvira Deva</span>, as the governor of Rajamundry and Kondavidu. He also ordered Hamvira to conquer Vijayanagar and the Bahmani Sultanate. Hamvira successfully captured the Vijaynagar capital, Hampi, and forced the weak ruler <span class="chip chip-rose">Mallikarjuna Raya</span> to pay yearly taxes.</p>
+                <p>In <span class="chip chip-blue">1460</span> Hamvira Deva's commander, Tamavupala, conquered the southern states of Udayagiri (Nellore district) and Chandragiri. The rock edicts of <span class="chip chip-yellow">Srirangam temple</span> near Trichinapalli indicate that Hamvira Deva captured as far as Trichinapalli, Tanjore, and Arcot in the south and in <span class="chip chip-blue">1464</span> assumed the title of <span class="chip chip-cyan">Dakshina Kapileswara</span>.</p>
+                <p>Kapilendra Deva patronised Vaishnavism, expanded the Jagannath temple at Puri and constructed the Shaivite temple of Kapileswar in Bhubaneswar. He was a great patron of Vedic culture and wrote a Sanskrit play called <span class="chip chip-cyan">Parshuram Bijaya</span>. It was during his reign that the Odia language was officially used as an administrative language and the famous Odia poet <span class="chip chip-purple">Sarala Das</span> wrote the <span class="chip chip-yellow">Odia Mahabharata</span>.</p>
+                <p class="mt-3"><span class="chip chip-rose">Purushottama Deva (1466–1497)</span> succeeded in securing the throne in <span class="chip chip-blue">1484</span> by defeating Hamvira Deva. But, during this period, significant southern parts of the empire were lost to <span class="chip chip-purple">Saluva Narasimha</span>, the ruler of Vijayanagar. However, by the time of his death, he managed to recover some of these territories.</p>
+                <p class="mt-3"><span class="chip chip-rose">Prataparudra Deva (1497–1540)</span> was a son of Purushottama Deva, during whose reign, Alauddin Husain Shah of Bengal attacked twice. In the latter campaign (<span class="chip chip-blue">1508</span>), the Bengal army marched up to Puri. In <span class="chip chip-blue">1512</span>, Krishna Deva Raya of the Vijayanagar empire invaded Kalinga and defeated the forces of the Gajapati Kingdom and in <span class="chip chip-blue">1522</span>, Quli Qutb Shah of Golconda ousted the Odia army from the Krishna–Godavari tract. Prataparudra was highly influenced by the works of Chaitanya and he gave up the military tradition as he retired himself into the life of an ascetic leaving the future of the empire uncertain.</p>
+                <p class="mt-3">Later, in <span class="chip chip-blue">1541</span>, Prataparudra Deva's minister <span class="chip chip-rose">Govinda Vidyadhara</span> rebelled against his weak successors, and after murdering the two sons of Prataparudra Deva he established the Bhoi Dynasty.</p>
+                <p>The Bhoi dynasty was short-lived and during this period the kingdom came into conflict with neighbouring kingdoms and reeled under civil wars.</p>
+                <p>Later, history repeated itself as <span class="chip chip-rose">Mukunda Deva</span>, a minister of the Bhoi dynasty came to the throne in <span class="chip chip-blue">1559</span> in a bloody coup, after assassinating the last two Bhoi kings and declaring himself the ruler of Odisha. Mukunda Deva is considered the last independent ruler of Odisha as the region saw a steady decline afterwards.</p>
+                <p>In <span class="chip chip-blue">1568</span>, Odisha came under the control of <span class="chip chip-rose">Sulaiman Khan Karrani</span> of the Karrani dynasty, who was the ruler of the Sultanate of Bengal. The year 1568 is important in the history of Odisha, as Odisha never emerged as an independent kingdom again.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="jaunpur">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-rose mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-rose"><i class="fa-solid fa-mosque"></i></div>
+        <h2 class="text-2xl font-bold text-white">Jaunpur — Sharqi Dynasty</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+
+        <p><i class="fa-regular fa-building mr-2 text-rose-400"></i> Jaunpur was a prosperous province in the eastern part of the Delhi Sultanate. The governor of Jaunpur was <span class="chip chip-rose">Malik Sarwar</span>, who was a prominent noble during Firoz Shah Tughlaq's period.</p>
+        <p><i class="fa-regular fa-calendar mr-2 text-rose-400"></i> In <span class="chip chip-blue">1394</span>, Sultan Nasiruddin Mohammad Shah Tughlaq made him a minister and gave him the title of <span class="chip chip-cyan">Sultanu-Sharq</span> (the master of the east). Thereafter, he was known as Malik Sarwar Sultanus Sharq.</p>
+        <p><i class="fa-solid fa-arrow-right mr-2 text-rose-400"></i> After Timur's invasion and the weakening of the Delhi Sultanate, Malik Sarwar took advantage of a weak political situation and declared himself independent and extended his authority over Awadh and a large part of Ganga–Yamuna doab.</p>
+        <p><i class="fa-solid fa-landmark mr-2 text-rose-400"></i> Jaunpur evolved a distinct architecture that is known as the <span class="chip chip-yellow">Sharqi style of architecture</span>. Jaunpur was known as the <span class="chip chip-green">Shiraz of India</span>. The most notable examples of the Sharqi style of architecture are the <span class="chip chip-purple">Atala Masjid</span>, the <span class="chip chip-purple">Lal Darwaja Masjid</span>, and the <span class="chip chip-purple">Jama Masjid</span>.</p>
+
+        <input type="checkbox" id="faq-jaunpur-1" class="faq-checkbox">
+        <label for="faq-jaunpur-1" class="faq-toggle flex items-center gap-2 mt-2 text-rose-400 text-sm hover:text-rose-300 transition">
+          <i class="fa-solid fa-chevron-down transition-transform duration-300"></i> <span>Read more about Sharqi rulers</span>
+        </label>
+        <div class="faq-content">
+          <div class="pt-3 space-y-2 text-white/70 text-sm border-t border-white/5 mt-2">
+            <p>After his death, he was succeeded by his adopted son <span class="chip chip-purple">Malik Qaranfal</span>, who took the title of Mubarak Shah (1399–1402).</p>
+            <p>He was succeeded by <span class="chip chip-rose">Ibrahim (1402–1440)</span> who ruled as <span class="chip chip-cyan">Shams-ud-din Ibrahim Shah</span> and proved to be the greatest ruler of the Sharqi dynasty, under whom Jaunpur became an important centre of learning. He was a patron of Islamic learning and established a number of colleges for this purpose. A large number of scholarly works on Islamic theology and law were produced during his reign, which include the <span class="chip chip-green">Hashiah-i-Hindi</span>, the <span class="chip chip-green">Bahar-ul-Mawwaj</span> and the <span class="chip chip-green">Fatwa-i-Ibrahim Shahi</span>.</p>
+            <p>During his reign, one of the most famous buildings, the Atala Masjid, was completed. Though the foundation of the Atala Masjid was laid by Firoz Shah Tughlaq in <span class="chip chip-blue">1376</span>, it was completed only during the rule of Ibrahim Shah in <span class="chip chip-blue">1408</span>. Another mosque, the <span class="chip chip-purple">Jhanjhiri Masjid</span>, was also built by Ibrahim Shah in <span class="chip chip-blue">1430</span>.</p>
+            <p><span class="chip chip-rose">Mahmud Shah (1440–1457)</span> conquered the fort of Chunar but could not conquer Kalpi. In <span class="chip chip-blue">1452</span>, he invaded Delhi but was defeated by Bahlol Lodhi. Later, he made another attempt to conquer Delhi and marched into Etawah. He was succeeded by his son Bhikhan, who assumed the title of Muhammad Shah. The <span class="chip chip-purple">Lal Darwaja Masjid (1450)</span> was built during the reign of the Mahmud Shah.</p>
+            <p><span class="chip chip-purple">Muhammad Shah (1457–1458)</span> made peace with Bahlol Lodhi and recognised his right over Shamsabad.</p>
+            <p><span class="chip chip-rose">Hussain Shah Sharqi (1458–1505)</span> was the last ruler of the Sharqi dynasty who assumed the title of <span class="chip chip-cyan">Gandharva</span> and contributed significantly in the development of the <span class="chip chip-yellow">khayal</span>, a genre of Hindustani classical music. He also composed several new ragas (melodies).</p>
+            <p>Finally, Sikandar Lodhi who succeeded Bahlol Lodhi annexed Jaunpur. Hussain Shah died and the Sharqi dynasty came to an end.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="bengal">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-orange mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-orange"><i class="fa-solid fa-water"></i></div>
+        <h2 class="text-2xl font-bold text-white">Bengal — Ilyas Shahi &amp; Hussain Shahi</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+
+        <p><i class="fa-regular fa-clock mr-2 text-orange-400"></i> Bengal was an important regional kingdom under the <span class="chip chip-purple">Palas</span> in the 8th century and the <span class="chip chip-purple">Senas</span> in the 12th century. It was the easternmost province of the Delhi Sultanate.</p>
+        <p><i class="fa-solid fa-road mr-2 text-orange-400"></i> The long distance, uncomfortable climate, and poor means of transport and communications (as much of its communication depended upon waterways) made it difficult for the Delhi Sultanate to control this province.</p>
+        <p><i class="fa-solid fa-flag mr-2 text-orange-400"></i> Though Bengal was annexed to the Delhi Sultanate, a number of times it gained its independence. During the last decade of the 12th century, Muhammad Bin Bakhtiyar annexed Bengal to the conquered territories of Muhammad Ghori. But after his death, his successors declared their independence with the support of the local people.</p>
+        <p><i class="fa-solid fa-arrow-right mr-2 text-orange-400"></i> Later, Balban forced Bengal to accept the sovereignty of Delhi and appointed his son <span class="chip chip-rose">Bughra Khan</span> as its governor. But after Balban's death, he declared his own independence.</p>
+        <p><i class="fa-solid fa-arrow-right mr-2 text-orange-400"></i> <span class="chip chip-purple">Ghiyasuddin Tughlaq</span> tried to solve this problem by partitioning Bengal into three independent administrative divisions: <span class="chip chip-green">Lakhnauti</span>, <span class="chip chip-green">Satgaon</span>, and <span class="chip chip-green">Sonargaon</span>. However, the problems remained as such.</p>
+
+        <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5 mt-4">
+          <h3 class="text-white font-semibold mb-2"><i class="fa-solid fa-crown mr-2 text-orange-400"></i>Ilyas Shahi Dynasty (1342–1414; 1435–1487)</h3>
+          <div class="space-y-2 text-white/70 text-sm">
+            <p>Muhammad bin Tughlaq tried to control Bengal, but in <span class="chip chip-blue">1338</span>, when he was busy in suppressing rebellion in other parts of the Sultanate, Bengal cut off its connection with Delhi. Finally, Bengal emerged as an independent regional state in the 14th century.</p>
+            <p>In <span class="chip chip-blue">1342</span>, one of the nobles, <span class="chip chip-rose">Haji Ilyas Khan</span>, united Bengal and became its ruler and laid the foundation of the Ilyas Shah dynasty.</p>
+
+            <input type="checkbox" id="faq-ilyas-1" class="faq-checkbox">
+            <label for="faq-ilyas-1" class="faq-toggle flex items-center gap-2 mt-2 text-orange-400 text-sm hover:text-orange-300 transition">
+              <i class="fa-solid fa-chevron-down transition-transform duration-300"></i> <span>Read more about Ilyas Shahi rulers</span>
+            </label>
+            <div class="faq-content">
+              <div class="pt-3 space-y-2 border-t border-white/5 mt-2">
+                <p><span class="chip chip-rose">Haji Shamshuddin Ilyas Khan (1342–1357)</span> extended the dominions in the west from Tirhut to Champaran and Gorakhpur, and finally up to Benaras. This brought him into conflict with <span class="chip chip-purple">Firoz Shah Tughlaq</span> and to counter his increasing influence, Firoz Shah Tughlaq took Champaran and Gorakhpur and occupied the Bengali capital Pandua, and forced Ilyas to seek shelter in the strong fort of <span class="chip chip-green">Ekdala</span>. Ilyas Shah thus had to sign a treaty with Firoz Shah Tughlaq. According to this treaty, <span class="chip chip-cyan">River Kosi</span> was accepted as the boundary line between the two kingdoms.</p>
+                <p>With the establishment of friendly relations with Delhi, Ilyas Shah was enabled to extend his control over the kingdom of <span class="chip chip-purple">Kamrupa (modern Assam)</span>. He has been described as the Bengali equivalent of <span class="chip chip-yellow">Alexander or Napoleon</span>.</p>
+                <p>Ilyas Shah and his successors embraced Indo-Aryanisation and adapted themselves to Bengali culture and society. Their kingdom was a melting pot for migrants from across the Muslim world and played a key role in the development of Bengali Muslim society. <span class="chip chip-green">Pandua</span> and <span class="chip chip-green">Gaur</span>, the capitals of Bengal were adorned with magnificent buildings. While Persian was the language of administration, Bengali developed as a regional language. The celebrated poet <span class="chip chip-purple">Maladhar Basu</span>, compiler of <span class="chip chip-cyan">Sri-Krishna-Vijaya</span>, was patronised by the Sultans and was granted the title of <span class="chip chip-yellow">Gunaraja Khan</span>. His son was honoured with the title of <span class="chip chip-yellow">Satyaraja Khan</span>.</p>
+                <p class="mt-3">Ilyas' son <span class="chip chip-rose">Sikandar</span> succeeded the throne. During his reign too, Firoz Shah Tughlaq again tried to annex Bengal but Sikandar followed the tactics of his father and retreated to Ekdala. Firoz once again failed and had to retreat. After this, Bengal was left alone for about <span class="chip chip-blue">200 years</span> and was not invaded again till <span class="chip chip-blue">1538</span> after the Mughals had established their power at Delhi.</p>
+                <p class="mt-3"><span class="chip chip-rose">Ghiyasuddin Azam (1390–1411)</span> was one of the important rulers of the Ilyas Shah dynasty who was known for his love for justice. He also maintained cordial relations with China and a prosperous trading relationship existed between Bengal and China during his reign. The port of <span class="chip chip-green">Chittagong</span> was an important trading centre. He also sent and received a Chinese envoy and on request from the king of China, Azam also sent Buddhist monks to China.</p>
+                <p class="mt-3">There was a brief spell of Hindu rule under <span class="chip chip-rose">Raja Ganesha (1414–1435)</span>, but later the rule of Ilyas Shahi dynasty was restored by <span class="chip chip-purple">Nasiruddin Mahmud Shah</span> and his successors (1435–1487).</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5 mt-4">
+          <h3 class="text-white font-semibold mb-2"><i class="fa-solid fa-crown mr-2 text-orange-400"></i>Hussain Shahi Dynasty (1494–1538)</h3>
+          <div class="space-y-2 text-white/70 text-sm">
+            <p>For a short period of seven years, the <span class="chip chip-rose">Habshis</span> came to rule over Bengal (1487–1494), who were then overthrown by <span class="chip chip-rose">Alauddin Hussain Shah</span>. He later proved to be one of the most remarkable rulers of Bengal.</p>
+            <p><span class="chip chip-rose">Alauddin Hussain Shah (1494–1519)</span> was the founder of the Hussain Shahi dynasty (1494–1538). He is considered as the greatest of all the sultans of Bengal as under him, not only did Bengal frontiers expand but he also brought a cultural renaissance in Bengal and the Bengali language was enriched a lot.</p>
+
+            <input type="checkbox" id="faq-hussain-1" class="faq-checkbox">
+            <label for="faq-hussain-1" class="faq-toggle flex items-center gap-2 mt-2 text-orange-400 text-sm hover:text-orange-300 transition">
+              <i class="fa-solid fa-chevron-down transition-transform duration-300"></i> <span>Read more about Hussain Shahi rulers</span>
+            </label>
+            <div class="faq-content">
+              <div class="pt-3 space-y-2 border-t border-white/5 mt-2">
+                <p>Alauddin Hussain Shah conquered Kamarupa, Kamata, Jajnagar, and Orissa, and extended the sultanate all the way to the port of Chittagong, which witnessed the arrival of the first Portuguese merchants. He was very efficient and liberal and gave high administrative posts to Hindus. For instance, his wazir, chief physician, chief bodyguard, and master of mint, were all talented Hindus. He also paid great respect to the Vaishnavite saint <span class="chip chip-purple">Chaitanya</span>. Even his private secretary <span class="chip chip-cyan">Sanatan</span> was a celebrated pious Vaishnava, as was his brother <span class="chip chip-cyan">Rupa</span>.</p>
+                <p class="mt-3">His son <span class="chip chip-rose">Nasib Khan</span> ascended the throne under the title of <span class="chip chip-purple">Nasir-ud-din Narrat Shah</span>. He married Ibrahim Lodi's daughter and gave refuge to the Afghan lords. During the invasion of Babur, however, he remained neutral. Later, Nasrat Shah made a treaty with Babur and saved Bengal from a Mughal invasion. He continued his father's expansionist policies, adding more territory to his sultanate early on in his reign, but after <span class="chip chip-blue">1526</span> he had to contend with the Mughal ascendency, and also suffered a reversal at the hands of the Ahom kingdom.</p>
+                <p>He was succeeded by his son <span class="chip chip-rose">Alauddin Firuz Shah</span>, under whose reign the Bengal army entered Assam and reached Kaliabor, but he was assassinated by his uncle <span class="chip chip-rose">Ghiyasuddin Mahmud Shah</span>.</p>
+                <p><span class="chip chip-rose">Ghiyasuddin Mahmud Shah (1533–1538)</span> was the last Sultan of the Hussain Shahi dynasty, who ruled from Sonargaon and was a weak, pleasure-loving and easygoing ruler according to many historians. During his reign in <span class="chip chip-blue">1534</span>, the Portuguese who had earlier arrived in Chittagong, were captured and sent to Gaur as prisoners on charges of misbehaviour. But, even in a position of superiority, he reconciled with them and permitted them to establish factories at Chittagong and Hughli.</p>
+                <p>Ghiyasuddin and his Portuguese allies were defeated by <span class="chip chip-rose">Sher Shah Suri</span> and his Afghans in <span class="chip chip-blue">1538</span>, as his appeals to Mughal Emperor Humayun went unanswered. Bengal was thus annexed by Sher Shah Suri, who established the Sur empire. Later in <span class="chip chip-blue">1586</span>, Akbar conquered Bengal and made it into a suba (province).</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="ahom">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-cyan mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-cyan"><i class="fa-solid fa-mountain"></i></div>
+        <h2 class="text-2xl font-bold text-white">Ahom Kingdom — Assam</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+
+        <p><i class="fa-regular fa-compass mr-2 text-cyan-400"></i> The history of Assam is the history of the confluence of the <span class="chip chip-purple">Tibeto-Burman (Sino-Tibetan)</span>, <span class="chip chip-purple">Indo-Aryan</span>, and <span class="chip chip-purple">Austroasiatic</span> cultures, as well as the confluence of people from the east, west and the north.</p>
+        <p><i class="fa-regular fa-book mr-2 text-cyan-400"></i> The Assamese history has been derived from multiple sources. For instance, proto-history has been reconstructed from folklore epics like <span class="chip chip-yellow">Mahabharata</span>, and two medieval texts compiled in the Assam region: the <span class="chip chip-green">Kalika Purana</span> and the <span class="chip chip-green">Yogini Tantra</span>, while the historical account of Ancient Assam begins with the establishment of <span class="chip chip-rose">Pushyavarman's Varman dynasty</span> in the 4th century in the Kamarupa kingdom, which left behind a corpus of Kamarupa inscriptions on rock, copper plates, clay; royal grants, etc.</p>
+        <p><i class="fa-solid fa-circle-info mr-2 text-cyan-400"></i> There is also a mention of Kamarupa in <span class="chip chip-purple">Samudragupta's Allahabad pillar</span>. During the medieval period, the <span class="chip chip-yellow">Buranjis</span>, chronicles written in the Ahom and the Assamese languages by the Ahom kings offer a lot of detail about the Assam of medieval India.</p>
+        <p><i class="fa-solid fa-swords mr-2 text-cyan-400"></i> Since the time of <span class="chip chip-rose">Muhammad bin Bakhtiyar Khalji</span> (1207 as mentioned in the Kanai-boroxiboa rock inscription), the Muslim rulers of Bengal had tried to bring the Brahmaputra valley in modern Assam under their control but had to suffer a series of disastrous defeats in this region which was little known to them.</p>
+
+        <div class="bg-white/[0.03] rounded-xl p-4 border border-white/5 mt-4">
+          <h3 class="text-white font-semibold mb-2"><i class="fa-solid fa-crown mr-2 text-cyan-400"></i>Ahom Kingdom — Founding &amp; Expansion</h3>
+          <div class="space-y-2 text-white/70 text-sm">
+            <p>There were two warring kingdoms in north Bengal and Assam; <span class="chip chip-purple">Kamata</span>, also known as Kamrupa in the west, and the <span class="chip chip-cyan">Ahom kingdom</span> in the east.</p>
+            <p>The Ahoms were a <span class="chip chip-rose">Mongoloid tribe from north Burma</span> who had succeeded in establishing a powerful kingdom in the 13th century and had become Hinduised in course of time. The name Assam is derived from them.</p>
+            <p>According to the historical chronicles and manuscripts by Ahom Kingdom named as Buranjis, in <span class="chip chip-blue">1218</span>, <span class="chip chip-rose">Shukapha</span> led 9,000 people from Mong Mao (China) to settle in Assam after 13-years trudge. In <span class="chip chip-blue">1228</span>, they conquered the tribes, ended a long war, and established a dynasty, historically known as the kingdom of Ahom.</p>
+
+            <input type="checkbox" id="faq-ahom-1" class="faq-checkbox">
+            <label for="faq-ahom-1" class="faq-toggle flex items-center gap-2 mt-2 text-cyan-400 text-sm hover:text-cyan-300 transition">
+              <i class="fa-solid fa-chevron-down transition-transform duration-300"></i> <span>Read more about Ahom rulers and culture</span>
+            </label>
+            <div class="faq-content">
+              <div class="pt-3 space-y-2 border-t border-white/5 mt-2">
+                <p>The first Ahom king <span class="chip chip-rose">Chao Lung Siu-Ka-Pha</span> established a historic city <span class="chip chip-green">Charaideo</span> in <span class="chip chip-blue">1253</span> as the first capital of the Ahom kingdom. It is now famous for its vast collection of <span class="chip chip-yellow">maidams (tumuli)</span> which are the burial mounds of the ruling Ahom kings and members of the Ahom royalty. Its literary means 'shining city of the hills'.</p>
+                <p>The Ahoms are known for the construction of <span class="chip chip-cyan">Moidams (Maidam)</span> which were used for burial mounds. In the Moidam campus, there were water lake also where dead bodies were given bath before going to burial site. A large amount of banyan trees along with other daily necessities items are found near the Moidams.</p>
+                <p>Maidams are associated with the Ahom ancestor worship and the festival of <span class="chip chip-purple">Me-Dam-Me-Phi</span>. Out of the <span class="chip chip-blue">386 Moidams</span> explored so far, <span class="chip chip-blue">90 royal burials</span> at Charaideo are the best preserved, representative, and most complete examples of this tradition.</p>
+                <p>The Moidam sites of Charaideo was formally recognised as <span class="chip chip-yellow">UNESCO World Heritage site</span> on <span class="chip chip-blue">26 July 2024</span> in the 46th Session.</p>
+                <p class="mt-3"><span class="chip chip-rose">Ilyas Shah</span> invaded Kamata and he could penetrate up to Gauhati, but he could not hold the area, and the river <span class="chip chip-cyan">Karatoya</span> was accepted as the north-east boundary of Bengal.</p>
+                <p>Having made both their neighbours into enemies, the Kamata rulers sealed their doom as <span class="chip chip-rose">Alauddin Hussain Shah</span>, with the aid of Ahoms, attacked Kamata and destroyed the city of Kamatapur (near modern Cooch Bihar) and thus annexed the kingdom to Bengal, appointing one of his sons as governor of the area. However, an attack by Alauddin's son Nusrat Shah later was repulsed with considerable losses to him.</p>
+                <p class="mt-3">During this time, the eastern Brahmaputra valley was under <span class="chip chip-rose">Suhungmung (1497–1539)</span>, one of the greatest Ahom rulers. He was the first Ahom king to adopt a Hindu title, <span class="chip chip-cyan">Svarga Narayana</span>, indicating rapid Hinduisation of the Ahoms as well as a move towards an inclusive polity. The Ahom kings thus came to be known as the <span class="chip chip-cyan">Svarga Dev</span> (heaven-lord). He is also called the <span class="chip chip-purple">Dihingia Raja</span>, as he made Bakata on the Dihing river his capital. He not only repulsed the Muslim attack, but also extended his kingdom in all directions. The Vaishnavite reformer, <span class="chip chip-yellow">Shankardeva</span>, belonged to his time and spread Vaishnavism in the area.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="conclusion">
+    <div class="glow-card rounded-2xl p-6 md:p-8 accent-emerald mb-6">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="bud-icon bud-icon-emerald"><i class="fa-solid fa-book-closed"></i></div>
+        <h2 class="text-2xl font-bold text-white">Conclusion</h2>
+      </div>
+      <div class="space-y-3 text-white/80 leading-relaxed text-sm md:text-base">
+        <p><i class="fa-regular fa-star mr-2 text-emerald-400"></i> The regional kingdoms of medieval India — from the Rajput states of Mewar and Marwar to the distant Ahom kingdom of Assam — represent a vibrant tapestry of political, cultural, and military achievements. The Sisodiya rulers of Mewar under Hammir and Rana Kumbha, the Rathors of Marwar under Chunda and Jodha, the Eastern Gangas and Gajapatis of Orissa, the Sharqi dynasty of Jaunpur, the Ilyas Shahi and Hussain Shahi sultans of Bengal, and the Ahom kings of Assam all contributed to the rich diversity of India's medieval landscape.</p>
+        <p><i class="fa-regular fa-clock mr-2 text-emerald-400"></i> Many of these kingdoms eventually fell to the expanding Mughal Empire or to neighbouring powers, but their legacies endured through architectural marvels — the Kirti stambha of Chittor, the Sun Temple of Konark, the Atala Masjid of Jaunpur, and the Moidams of Charaideo — and through cultural contributions that shaped regional languages, literature, music, and religious traditions.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider-grad my-8"></div>
+  <div class="text-center text-white/20 text-xs py-6">
+    <i class="fa-regular fa-copyright mr-1"></i> BPSC Medieval Indian History — <a href="med_ch4_part1.html" class="text-white/30 hover:text-white/60 transition">← Chapter 4 Part 1</a> &middot; <a href="med_ch5_part1.html" class="text-white/30 hover:text-white/60 transition">Chapter 5 Part 1 →</a>
+  </div>
+</div>
+
+<a id="scrollTopBtn" class="scroll-top" href="#" onclick="window.scrollTo({top:0,behavior:'smooth'});return false">
+  <i class="fa-solid fa-arrow-up"></i>
+</a>
+
+<script>
+window.addEventListener('scroll',function(){
+  var h = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+  var p = (window.scrollY / h) * 100;
+  document.getElementById('progress-bar').style.width = p + '%';
+  document.getElementById('scrollTopBtn').classList.toggle('visible', window.scrollY > 400);
+});
+</script>
+</body>
+</html>

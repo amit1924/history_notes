@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mauryan Empire — Part 1 | BPSC</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+*{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;background:#0a0a0f;background-image:radial-gradient(ellipse at 20% 50%,rgba(72,0,255,0.05) 0%,transparent 50%),radial-gradient(ellipse at 80% 50%,rgba(255,0,128,0.05) 0%,transparent 50%);min-height:100vh}
+.gradient-text{background:linear-gradient(135deg,#f093fb,#f5576c,#4facfe,#00f2fe,#43e97b);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;background-size:300% 300%;animation:gradientShift 4s ease infinite}
+@keyframes gradientShift{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+.glow-card{background:linear-gradient(145deg,rgba(255,255,255,0.05),rgba(255,255,255,0.02));backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,0.06);transition:all .4s cubic-bezier(.175,.885,.32,1.275)}
+.glow-card:hover{transform:translateY(-4px);border-color:rgba(255,255,255,0.15);box-shadow:0 20px 60px -12px rgba(0,0,0,0.5)}
+.accent-pink{border-left:3px solid #f5576c}.accent-blue{border-left:3px solid #4facfe}.accent-green{border-left:3px solid #43e97b}.accent-purple{border-left:3px solid #a855f7}.accent-orange{border-left:3px solid #fb923c}.accent-cyan{border-left:3px solid #22d3ee}.accent-yellow{border-left:3px solid #fbbf24}.accent-rose{border-left:3px solid #f43f5e}.accent-indigo{border-left:3px solid #6366f1}.accent-emerald{border-left:3px solid #34d399}
+.bud-icon{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:10px;font-size:16px}
+.bud-icon-pink{background:rgba(245,87,108,0.15);color:#f5576c}.bud-icon-blue{background:rgba(79,172,254,0.15);color:#4facfe}.bud-icon-green{background:rgba(67,233,123,0.15);color:#43e97b}.bud-icon-purple{background:rgba(168,85,247,0.15);color:#a855f7}.bud-icon-orange{background:rgba(251,146,60,0.15);color:#fb923c}.bud-icon-cyan{background:rgba(34,211,238,0.15);color:#22d3ee}.bud-icon-yellow{background:rgba(251,191,36,0.15);color:#fbbf24}.bud-icon-rose{background:rgba(244,63,94,0.15);color:#f43f5e}.bud-icon-indigo{background:rgba(99,102,241,0.15);color:#6366f1}.bud-icon-emerald{background:rgba(52,211,153,0.15);color:#34d399}
+.faq-checkbox{display:none}
+.faq-content{max-height:0;overflow:hidden;transition:max-height .5s ease,opacity .4s ease;opacity:0}
+.faq-checkbox:checked~.faq-content{max-height:5000px;opacity:1}
+.faq-checkbox:checked~.faq-toggle .fa-chevron-down{transform:rotate(180deg)}
+.faq-toggle{cursor:pointer;user-select:none}
+.faq-toggle .fa-chevron-down{transition:transform .4s ease}
+.chip{display:inline-block;padding:.2rem .7rem;border-radius:999px;font-size:.7rem;font-weight:600;letter-spacing:.02em}
+.chip-pink{background:rgba(245,87,108,0.15);color:#f5576c;border:1px solid rgba(245,87,108,0.25)}
+.chip-blue{background:rgba(79,172,254,0.15);color:#4facfe;border:1px solid rgba(79,172,254,0.25)}
+.chip-green{background:rgba(67,233,123,0.15);color:#43e97b;border:1px solid rgba(67,233,123,0.25)}
+.chip-purple{background:rgba(168,85,247,0.15);color:#a855f7;border:1px solid rgba(168,85,247,0.25)}
+.chip-orange{background:rgba(251,146,60,0.15);color:#fb923c;border:1px solid rgba(251,146,60,0.25)}
+.chip-cyan{background:rgba(34,211,238,0.15);color:#22d3ee;border:1px solid rgba(34,211,238,0.25)}
+.chip-yellow{background:rgba(251,191,36,0.15);color:#fbbf24;border:1px solid rgba(251,191,36,0.25)}
+.chip-rose{background:rgba(244,63,94,0.15);color:#f43f5e;border:1px solid rgba(244,63,94,0.25)}
+.chip-emerald{background:rgba(52,211,153,0.15);color:#34d399;border:1px solid rgba(52,211,153,0.25)}
+.divider-grad{height:2px;background:linear-gradient(90deg,transparent,rgba(255,255,255,0.1),transparent)}
+.prog-bar{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,#f5576c,#4facfe,#43e97b,#a855f7,#fbbf24);background-size:200% 100%;animation:shimmer 2s linear infinite;z-index:9999;transition:width .3s ease}
+@keyframes shimmer{0%{background-position:0% 0%}100%{background-position:200% 0%}}
+.toc-link{color:rgba(255,255,255,0.6);transition:all .3s ease;font-size:.85rem;padding:.3rem .75rem;border-radius:6px}
+.toc-link:hover{color:#fff;background:rgba(255,255,255,0.05)}
+::-webkit-scrollbar{width:6px}::-webkit-scrollbar-track{background:#0a0a0f}::-webkit-scrollbar-thumb{background:rgba(255,255,255,0.1);border-radius:3px}
+.floating-btn{position:fixed;bottom:24px;right:24px;width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,#667eea,#764ba2);color:white;display:flex;align-items:center;justify-content:center;font-size:18px;box-shadow:0 8px 32px rgba(102,126,234,0.4);z-index:999;transition:all .3s ease;opacity:0;transform:translateY(20px);pointer-events:none}
+.floating-btn.visible{opacity:1;transform:translateY(0);pointer-events:auto}
+.floating-btn:hover{transform:translateY(-4px);box-shadow:0 12px 40px rgba(102,126,234,0.6)}
+</style>
+</head>
+<body>
+<div id="progressBar" class="prog-bar" style="width:0%"></div>
+<button id="scrollTopBtn" class="floating-btn" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Scroll to top"><i class="fas fa-arrow-up"></i></button>
+<div class="max-w-4xl mx-auto px-4 sm:px-6 py-6 sm:py-10 relative">
+
+<div class="text-center mb-8 sm:mb-12 pt-4 sm:pt-8">
+<div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs text-gray-400 mb-4 sm:mb-6"><i class="fas fa-crown text-indigo-400"></i><span>BPSC Ancient Indian History</span></div>
+<h1 class="text-3xl sm:text-5xl md:text-6xl font-black leading-tight mb-4"><span class="gradient-text">Mauryan Empire<br class="sm:hidden"> — Part 1</span></h1>
+<p class="text-gray-400 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed"><i class="fas fa-quote-left text-indigo-400/60 mr-2"></i>Chandragupta, Bindusara, Ashoka, Kalinga War, administration &amp; decline<i class="fas fa-quote-right text-indigo-400/60 ml-2"></i></p>
+<div class="flex flex-wrap justify-center gap-3 mt-5 text-xs">
+<span class="chip chip-indigo"><i class="fas fa-crown mr-1"></i> 321 BCE</span>
+<span class="chip chip-blue"><i class="fas fa-scroll mr-1"></i> Arthashastra</span>
+<span class="chip chip-green"><i class="fas fa-om mr-1"></i> Dhamma</span>
+<span class="chip chip-pink"><i class="fas fa-fist-raised mr-1"></i> Kalinga 261 BCE</span>
+<span class="chip chip-orange"><i class="fas fa-chart-line mr-1"></i> Decline 185 BCE</span>
+</div>
+</div>
+
+<div class="mb-8">
+<div class="glow-card rounded-2xl p-4 sm:p-6 accent-indigo">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-indigo"><i class="fas fa-list"></i></div><h2 class="text-lg sm:text-xl font-bold text-white"><i class="fas fa-bars mr-2 text-indigo-400"></i>Table of Contents</h2></div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5 text-sm">
+<a href="#intro" class="toc-link"><i class="fas fa-info-circle w-5 text-indigo-400"></i> Introduction &amp; Sources</a>
+<a href="#chandragupta" class="toc-link"><i class="fas fa-crown w-5 text-amber-400"></i> Chandragupta Maurya</a>
+<a href="#bindusara" class="toc-link"><i class="fas fa-crown w-5 text-yellow-400"></i> Bindusara</a>
+<a href="#ashoka" class="toc-link"><i class="fas fa-crown w-5 text-green-400"></i> Ashoka</a>
+<a href="#kalinga" class="toc-link"><i class="fas fa-fist-raised w-5 text-rose-400"></i> Kalinga War (261 BCE)</a>
+<a href="#dhamma" class="toc-link"><i class="fas fa-om w-5 text-cyan-400"></i> Ashoka's Dhamma</a>
+<a href="#decline" class="toc-link"><i class="fas fa-chart-line w-5 text-orange-400"></i> Decline of Mauryas</a>
+<a href="#oneliners" class="toc-link"><i class="fas fa-star w-5 text-yellow-400"></i> BPSC One-Liners</a>
+</div>
+</div>
+</div>
+
+<section id="intro">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-indigo">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-indigo"><i class="fas fa-info-circle"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-indigo-400">🏛️</span> Mauryan Empire — Introduction</h2></div>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-4">
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-indigo-300 font-bold text-xs sm:text-sm"><i class="fas fa-crown mr-2"></i>Founder</h4><p class="text-gray-400 text-xs"><span class="text-yellow-300">Chandragupta Maurya</span></p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-indigo-300 font-bold text-xs sm:text-sm"><i class="fas fa-calendar mr-2"></i>Foundation</h4><p class="text-gray-400 text-xs">321 BCE</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5 sm:col-span-2"><h4 class="text-indigo-300 font-bold text-xs sm:text-sm"><i class="fas fa-globe mr-2"></i>Extent of Empire</h4><p class="text-gray-400 text-xs">Afghanistan, Baluchistan, Most of Indian subcontinent</p></div>
+</div>
+
+<div>
+<input type="checkbox" id="sources" class="faq-checkbox">
+<label for="sources" class="faq-toggle flex items-center justify-between p-3 sm:p-4 rounded-xl bg-white/5 border border-white/5 hover:border-indigo-500/30 transition-all">
+<div class="flex items-center gap-3"><div class="bud-icon bud-icon-indigo"><i class="fas fa-book"></i></div><div><h3 class="text-white font-bold text-sm sm:text-base">📚 Sources of Mauryan History</h3></div></div>
+<i class="fas fa-chevron-down text-gray-500 transition-transform duration-300"></i>
+</label>
+<div class="faq-content"><div class="bg-white/[0.03] rounded-xl p-4">
+<div class="overflow-x-auto"><table class="w-full text-xs sm:text-sm text-gray-300 border-collapse">
+<thead><tr class="border-b border-white/10"><th class="text-left py-2 pr-3 text-indigo-300 font-medium">Source</th><th class="text-left py-2 text-indigo-300 font-medium">Author / Importance</th></tr></thead>
+<tbody>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Indica</td><td class="py-2 text-gray-400">Megasthenes</td></tr>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Arthashastra</td><td class="py-2 text-gray-400">Kautilya</td></tr>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Mudrarakshasa</td><td class="py-2 text-gray-400">Vishakhadatta</td></tr>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Malvikagnimitram</td><td class="py-2 text-gray-400">Kalidasa</td></tr>
+<tr><td class="py-2 pr-3 text-white">Ashokan Inscriptions</td><td class="py-2 text-gray-400">Archaeological evidence</td></tr>
+</tbody></table></div>
+</div></div>
+</div>
+</div>
+</section>
+
+<section id="chandragupta" class="mt-6">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-amber">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-yellow"><i class="fas fa-crown"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-amber-400">👑</span> Chandragupta Maurya</h2></div>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-4">
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-amber-300 font-bold text-xs sm:text-sm"><i class="fas fa-fist-raised mr-2"></i>Rise to Power</h4><p class="text-gray-400 text-xs">Defeated Nandas. Guided by: <span class="text-yellow-300">Chanakya/Kautilya</span></p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-amber-300 font-bold text-xs sm:text-sm"><i class="fas fa-tag mr-2"></i>Greek Name</h4><p class="text-gray-400 text-xs"><span class="text-yellow-300">Sandrocottus</span> — Identified by William Jones</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-amber-300 font-bold text-xs sm:text-sm"><i class="fas fa-fist-raised mr-2"></i>Conflict with Seleucus Nikator</h4><p class="text-gray-400 text-xs">Around 301 BCE. Chandragupta defeated Seleucus. Gained: Arachosia, Gedrosia, Paropamisadai. Chandragupta gave: <span class="text-yellow-300">500 elephants</span>. Greek Ambassador: <span class="text-white">Megasthenes</span> sent to Mauryan court.</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-amber-300 font-bold text-xs sm:text-sm"><i class="fas fa-monument mr-2"></i>Pataliputra Administration</h4><p class="text-gray-400 text-xs">Managed by: Six committees — Sanitation, Care of foreigners, Birth &amp; death registration, Weights &amp; measures</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-amber-300 font-bold text-xs sm:text-sm"><i class="fas fa-spa mr-2"></i>Jain Connection</h4><p class="text-gray-400 text-xs">Final Life: Adopted Jainism. Went to: <span class="text-yellow-300">Shravanabelagola</span> with Bhadrabahu. Death by: <span class="text-yellow-300">Sallekhana</span> (slow starvation)</p></div>
+</div>
+
+<div>
+<input type="checkbox" id="officials" class="faq-checkbox">
+<label for="officials" class="faq-toggle flex items-center justify-between p-3 sm:p-4 rounded-xl bg-white/5 border border-white/5 hover:border-amber-500/30 transition-all">
+<div class="flex items-center gap-3"><div class="bud-icon bud-icon-yellow"><i class="fas fa-users-cog"></i></div><div><h3 class="text-white font-bold text-sm sm:text-base">🏛️ Important Officials</h3></div></div>
+<i class="fas fa-chevron-down text-gray-500 transition-transform duration-300"></i>
+</label>
+<div class="faq-content"><div class="bg-white/[0.03] rounded-xl p-4">
+<div class="overflow-x-auto"><table class="w-full text-xs sm:text-sm text-gray-300 border-collapse">
+<thead><tr class="border-b border-white/10"><th class="text-left py-2 pr-3 text-amber-300 font-medium">Official</th><th class="text-left py-2 text-amber-300 font-medium">Function</th></tr></thead>
+<tbody>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Amatyas / Sachivas</td><td class="py-2 text-gray-400">State officials</td></tr>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Mantrins</td><td class="py-2 text-gray-400">High ministers</td></tr>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Purohita</td><td class="py-2 text-gray-400">High priest</td></tr>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Adhyakshas</td><td class="py-2 text-gray-400">Department heads</td></tr>
+<tr><td class="py-2 pr-3 text-white">Spy System</td><td class="py-2 text-gray-400">Extensive espionage network</td></tr>
+</tbody></table></div>
+</div></div>
+</div>
+</div>
+</section>
+
+<section id="bindusara" class="mt-6">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-yellow">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-yellow"><i class="fas fa-crown"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-yellow-400">👑</span> Bindusara</h2></div>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-yellow-300 font-bold text-xs sm:text-sm"><i class="fas fa-tag mr-2"></i>Greek Name</h4><p class="text-gray-400 text-xs"><span class="text-yellow-300">Amitrochates</span></p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-yellow-300 font-bold text-xs sm:text-sm"><i class="fas fa-tag mr-2"></i>Sanskrit Name</h4><p class="text-gray-400 text-xs"><span class="text-white">Amitraghata</span> — "Destroyer of enemies"</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-yellow-300 font-bold text-xs sm:text-sm"><i class="fas fa-sword mr-2"></i>Achievements</h4><p class="text-gray-400 text-xs">Expanded empire greatly. Conquered land between Arabian Sea &amp; Bay of Bengal.</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-yellow-300 font-bold text-xs sm:text-sm"><i class="fas fa-globe mr-2"></i>Empire Extent</h4><p class="text-gray-400 text-xs">Almost whole India except: Kalinga &amp; Southern kingdoms</p></div>
+</div>
+</div>
+</section>
+
+<section id="ashoka" class="mt-6">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-green">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-green"><i class="fas fa-crown"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-green-400">👑</span> Ashoka</h2></div>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-4">
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-green-300 font-bold text-xs sm:text-sm"><i class="fas fa-calendar mr-2"></i>Reign</h4><p class="text-gray-400 text-xs">269–232 BCE</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-green-300 font-bold text-xs sm:text-sm"><i class="fas fa-sword mr-2"></i>Succession Struggle</h4><p class="text-gray-400 text-xs">Four-year conflict after Bindusara's death</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-green-300 font-bold text-xs sm:text-sm"><i class="fas fa-map-pin mr-2"></i>Earlier Positions</h4><p class="text-gray-400 text-xs">Viceroy of: Taxila, Ujjain</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-green-300 font-bold text-xs sm:text-sm"><i class="fas fa-female mr-2"></i>Mother</h4><p class="text-gray-400 text-xs"><span class="text-white">Subhadrangi</span></p></div>
+</div>
+
+<div>
+<input type="checkbox" id="queens" class="faq-checkbox">
+<label for="queens" class="faq-toggle flex items-center justify-between p-3 sm:p-4 rounded-xl bg-white/5 border border-white/5 hover:border-green-500/30 transition-all">
+<div class="flex items-center gap-3"><div class="bud-icon bud-icon-green"><i class="fas fa-queen"></i></div><div><h3 class="text-white font-bold text-sm sm:text-base">👸 Queens of Ashoka</h3></div></div>
+<i class="fas fa-chevron-down text-gray-500 transition-transform duration-300"></i>
+</label>
+<div class="faq-content"><div class="bg-white/[0.03] rounded-xl p-4">
+<div class="overflow-x-auto"><table class="w-full text-xs sm:text-sm text-gray-300 border-collapse">
+<thead><tr class="border-b border-white/10"><th class="text-left py-2 pr-3 text-green-300 font-medium">Queen</th><th class="text-left py-2 text-green-300 font-medium">Fact</th></tr></thead>
+<tbody>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Mahadevi</td><td class="py-2 text-gray-400">Mother of Mahendra &amp; Sanghamitra</td></tr>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Asandhimitta</td><td class="py-2 text-gray-400">Chief queen</td></tr>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Tissarakhita</td><td class="py-2 text-gray-400">Tried to cut Bodhi tree</td></tr>
+<tr><td class="py-2 pr-3 text-white">Karuvaki</td><td class="py-2 text-gray-400">Mentioned in Queen's Edict. Son: Tivara</td></tr>
+</tbody></table></div>
+</div></div>
+</div>
+
+<div class="mt-3">
+<input type="checkbox" id="ashoka-acts" class="faq-checkbox">
+<label for="ashoka-acts" class="faq-toggle flex items-center justify-between p-3 sm:p-4 rounded-xl bg-white/5 border border-white/5 hover:border-green-500/30 transition-all">
+<div class="flex items-center gap-3"><div class="bud-icon bud-icon-green"><i class="fas fa-gavel"></i></div><div><h3 class="text-white font-bold text-sm sm:text-base">☸️ Ashoka's Acts &amp; Welfare</h3></div></div>
+<i class="fas fa-chevron-down text-gray-500 transition-transform duration-300"></i>
+</label>
+<div class="faq-content"><div class="bg-white/[0.03] rounded-xl p-4 space-y-2">
+<p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-green-400 mr-2"></i>Third Buddhist Council: 250 BCE, Pataliputra</p>
+<p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-green-400 mr-2"></i>Missionaries sent to: Sri Lanka, Suvarnabhumi</p>
+<p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-green-400 mr-2"></i>Dharmayatra: Visited Lumbini</p>
+<p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-green-400 mr-2"></i>Welfare: Banned animal sacrifice, regulated slaughter of animals, built hospitals, dharmashalas, sarais</p>
+</div></div>
+</div>
+
+<div class="mt-3">
+<input type="checkbox" id="ashoka-titles" class="faq-checkbox">
+<label for="ashoka-titles" class="faq-toggle flex items-center justify-between p-3 sm:p-4 rounded-xl bg-white/5 border border-white/5 hover:border-green-500/30 transition-all">
+<div class="flex items-center gap-3"><div class="bud-icon bud-icon-green"><i class="fas fa-tags"></i></div><div><h3 class="text-white font-bold text-sm sm:text-base">🏷️ Titles &amp; Names of Ashoka</h3></div></div>
+<i class="fas fa-chevron-down text-gray-500 transition-transform duration-300"></i>
+</label>
+<div class="faq-content"><div class="bg-white/[0.03] rounded-xl p-4 space-y-3">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-green-300 font-bold text-xs">Priyadarshi</span><p class="text-gray-400 text-xs">Pleasant to look at</p></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-green-300 font-bold text-xs">Devanampriya</span><p class="text-gray-400 text-xs">Beloved of Gods</p></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-green-300 font-bold text-xs">Dharmashoka</span><p class="text-gray-400 text-xs">Ashoka devoted to Dhamma</p></div>
+</div>
+<div class="overflow-x-auto mt-2"><table class="w-full text-xs text-gray-300 border-collapse">
+<thead><tr class="border-b border-white/10"><th class="text-left py-1 pr-3 text-green-300 font-medium">Inscription Name</th><th class="text-left py-1 text-green-300 font-medium">Source</th></tr></thead>
+<tbody>
+<tr class="border-b border-white/5"><td class="py-1 pr-3 text-white">Ashoka</td><td class="py-1 text-gray-400">Maski Minor Rock Edict</td></tr>
+<tr class="border-b border-white/5"><td class="py-1 pr-3 text-white">Devanampriya Ashoka Raja</td><td class="py-1 text-gray-400">Gurjara Minor Rock Edict</td></tr>
+<tr class="border-b border-white/5"><td class="py-1 pr-3 text-white">Raja Ashoka</td><td class="py-1 text-gray-400">Nittur Minor Rock Edict</td></tr>
+<tr class="border-b border-white/5"><td class="py-1 pr-3 text-white">Raja Ashoka Devanampiya</td><td class="py-1 text-gray-400">Udegolam Minor Rock Edict</td></tr>
+<tr class="border-b border-white/5"><td class="py-1 pr-3 text-white">Piyadassi Raja Magadh</td><td class="py-1 text-gray-400">Bhabru-Bairat Edict</td></tr>
+<tr class="border-b border-white/5"><td class="py-1 pr-3 text-white">Piyadassi Raja</td><td class="py-1 text-gray-400">Barabar Cave Inscription</td></tr>
+<tr><td class="py-1 pr-3 text-white">Ashoka Maurya</td><td class="py-1 text-gray-400">Junagarh Inscription</td></tr>
+</tbody></table></div>
+</div></div>
+</div>
+
+<div class="mt-3">
+<input type="checkbox" id="foreign" class="faq-checkbox">
+<label for="foreign" class="faq-toggle flex items-center justify-between p-3 sm:p-4 rounded-xl bg-white/5 border border-white/5 hover:border-green-500/30 transition-all">
+<div class="flex items-center gap-3"><div class="bud-icon bud-icon-green"><i class="fas fa-globe"></i></div><div><h3 class="text-white font-bold text-sm sm:text-base">🌍 Ashoka's Foreign Contemporaries</h3></div></div>
+<i class="fas fa-chevron-down text-gray-500 transition-transform duration-300"></i>
+</label>
+<div class="faq-content"><div class="bg-white/[0.03] rounded-xl p-4">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-green-300 font-bold text-xs">Antiochus II Theos</span><p class="text-gray-400 text-xs">Syria</p></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-green-300 font-bold text-xs">Ptolemy II Philadelphus</span><p class="text-gray-400 text-xs">Egypt</p></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-green-300 font-bold text-xs">Antigonus Gonatas</span><p class="text-gray-400 text-xs">Macedonia</p></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-green-300 font-bold text-xs">Magas</span><p class="text-gray-400 text-xs">Cyrene</p></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-green-300 font-bold text-xs">Alexander</span><p class="text-gray-400 text-xs">Epirus</p></div>
+</div>
+</div></div>
+</div>
+</div>
+</section>
+
+<section id="kalinga" class="mt-6">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-rose">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-rose"><i class="fas fa-fist-raised"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-rose-400">⚔️</span> Kalinga War (261 BCE)</h2></div>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-rose-300 font-bold text-xs sm:text-sm"><i class="fas fa-globe mr-2"></i>Importance of Kalinga</h4><p class="text-gray-400 text-xs">Controlled land routes, sea routes, trade to South India &amp; Southeast Asia</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-rose-300 font-bold text-xs sm:text-sm"><i class="fas fa-trophy mr-2"></i>Result</h4><p class="text-gray-400 text-xs">Ashoka conquered Kalinga after fierce battle</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-rose-300 font-bold text-xs sm:text-sm"><i class="fas fa-face-sad-tear mr-2"></i>Impact on Ashoka</h4><p class="text-gray-400 text-xs">Saw death &amp; destruction. Became deeply sorrowful. Renounced wars afterward.</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-rose-300 font-bold text-xs sm:text-sm"><i class="fas fa-dove mr-2"></i>After Kalinga War</h4><p class="text-gray-400 text-xs">Focused on: welfare of people, Dhamma policy</p></div>
+</div>
+</div>
+</section>
+
+<section id="dhamma" class="mt-6">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-cyan">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-cyan"><i class="fas fa-om"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-cyan-400">🕊️</span> Ashoka's Dhamma</h2></div>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-cyan-300 font-bold text-xs sm:text-sm"><i class="fas fa-times-circle mr-2"></i>Dhamma Did NOT Include</h4><p class="text-gray-400 text-xs">Worship of God, Sacrifices</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-cyan-300 font-bold text-xs sm:text-sm"><i class="fas fa-bullseye mr-2"></i>Main Aim</h4><p class="text-gray-400 text-xs">Moral conduct, Social harmony, Welfare of subjects</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-cyan-300 font-bold text-xs sm:text-sm"><i class="fas fa-exclamation-triangle mr-2"></i>Problems Faced by Society</h4><p class="text-gray-400 text-xs">Religious conflicts, Animal sacrifice, Ill-treatment of servants/slaves, Family disputes</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-cyan-300 font-bold text-xs sm:text-sm"><i class="fas fa-user-tie mr-2"></i>Dhamma Mahamatta</h4><p class="text-gray-400 text-xs">Officials appointed to spread Dhamma</p></div>
+</div>
+</div>
+</section>
+
+<section id="decline" class="mt-6">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-orange">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-orange"><i class="fas fa-chart-line"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-orange-400">📉</span> Decline of Mauryan Empire</h2></div>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-4">
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-orange-300 font-bold text-xs sm:text-sm"><i class="fas fa-crown mr-2"></i>Successors of Ashoka</h4><p class="text-gray-400 text-xs">Kunala, Jaluka, Mahendra, Samprati</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-orange-300 font-bold text-xs sm:text-sm"><i class="fas fa-crown mr-2"></i>Last Mauryan Ruler</h4><p class="text-gray-400 text-xs"><span class="text-white">Brihadratha</span></p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-orange-300 font-bold text-xs sm:text-sm"><i class="fas fa-skull mr-2"></i>End of Mauryan Empire</h4><p class="text-gray-400 text-xs">Brihadratha murdered by: <span class="text-yellow-300">Pushyamitra Shunga</span>. Year: 185 BCE. Sungas founded by Pushyamitra Shunga.</p></div>
+</div>
+
+<div>
+<input type="checkbox" id="historians" class="faq-checkbox">
+<label for="historians" class="faq-toggle flex items-center justify-between p-3 sm:p-4 rounded-xl bg-white/5 border border-white/5 hover:border-orange-500/30 transition-all">
+<div class="flex items-center gap-3"><div class="bud-icon bud-icon-orange"><i class="fas fa-user-graduate"></i></div><div><h3 class="text-white font-bold text-sm sm:text-base">📚 Historians' Views on Mauryan Decline</h3></div></div>
+<i class="fas fa-chevron-down text-gray-500 transition-transform duration-300"></i>
+</label>
+<div class="faq-content"><div class="bg-white/[0.03] rounded-xl p-4">
+<div class="overflow-x-auto"><table class="w-full text-xs sm:text-sm text-gray-300 border-collapse">
+<thead><tr class="border-b border-white/10"><th class="text-left py-2 pr-3 text-orange-300 font-medium">Historian</th><th class="text-left py-2 text-orange-300 font-medium">Reason Given</th></tr></thead>
+<tbody>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Harprasad Shastri</td><td class="py-2 text-gray-400">Brahmanical reaction</td></tr>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">H.C. Raychaudhuri</td><td class="py-2 text-gray-400">Ashoka's pacifism</td></tr>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">D.D. Kosambi</td><td class="py-2 text-gray-400">Economic pressure</td></tr>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Ghoshal</td><td class="py-2 text-gray-400">Spread of Buddhism weakened state</td></tr>
+<tr><td class="py-2 pr-3 text-white">Romila Thapar</td><td class="py-2 text-gray-400">Administrative weakness</td></tr>
+</tbody></table></div>
+</div></div>
+</div>
+</div>
+</section>
+
+<div class="divider-grad my-6 sm:my-8"></div>
+
+<section id="oneliners">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-yellow border-2 border-yellow-500/20">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-yellow"><i class="fas fa-star"></i></div><h2 class="text-xl sm:text-2xl font-bold"><span class="gradient-text">🎯 Super Important BPSC One-Liners</span></h2></div>
+<p class="text-gray-400 text-xs sm:text-sm mb-4"><i class="fas fa-exclamation-triangle text-yellow-400 mr-2"></i>Most frequently asked in BPSC Prelims &amp; Mains</p>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2 sm:gap-3">
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Founder of Maurya Empire</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Chandragupta Maurya</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Arthashastra written by</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Kautilya</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Indica written by</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Megasthenes</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Greek name of Chandragupta</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Sandrocottus</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Greek name of Bindusara</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Amitrochates</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Seleucus defeated by</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Chandragupta Maurya</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Megasthenes came during</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Chandragupta's reign</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Chandragupta died through</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Sallekhana</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Third Buddhist Council held by</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Ashoka</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Kalinga War fought in</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> 261 BCE</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Ashoka's title</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Devanampriya / Priyadarshi</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Last Mauryan ruler</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Brihadratha</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Brihadratha killed by</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Pushyamitra Shunga</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Officials spreading Dhamma</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Dhamma Mahamattas</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Ashoka visited</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Lumbini</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Ashoka's son in inscriptions</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Tivara</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Mauryan Empire ended in</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> 185 BCE</span></div>
+</div>
+</div>
+</section>
+
+<div class="divider-grad my-6 sm:my-8"></div>
+
+<footer class="text-center py-6 text-gray-500 text-xs sm:text-sm">
+<i class="fas fa-crown text-indigo-400 mr-2"></i>BPSC Ancient Indian History — Mauryan Empire: Part 1
+<p class="mt-1 text-gray-600">📚 All content preserved from original notes. Interactive UI powered by Tailwind CSS &amp; Font Awesome.</p>
+</footer>
+</div>
+
+<script>
+window.onscroll=function(){var e=document.documentElement.scrollTop||document.body.scrollTop,t=document.documentElement.scrollHeight-document.documentElement.clientHeight;document.getElementById("progressBar").style.width=e/t*100+"%";document.getElementById("scrollTopBtn").classList.toggle("visible",e>300)};
+document.querySelectorAll('.faq-checkbox').forEach(function(e){e.addEventListener('change',function(){if(this.checked){document.querySelectorAll('.faq-checkbox').forEach(function(e){if(e!==this)e.checked=false},this)}})});
+</script>
+</body>
+</html>

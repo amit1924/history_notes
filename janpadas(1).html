@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mahajanapada Era | BPSC</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+*{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;background:#0a0a0f;background-image:radial-gradient(ellipse at 20% 50%,rgba(72,0,255,0.05) 0%,transparent 50%),radial-gradient(ellipse at 80% 50%,rgba(255,0,128,0.05) 0%,transparent 50%);min-height:100vh}
+.gradient-text{background:linear-gradient(135deg,#f093fb,#f5576c,#4facfe,#00f2fe,#43e97b);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;background-size:300% 300%;animation:gradientShift 4s ease infinite}
+@keyframes gradientShift{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+.glow-card{background:linear-gradient(145deg,rgba(255,255,255,0.05),rgba(255,255,255,0.02));backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,0.06);transition:all .4s cubic-bezier(.175,.885,.32,1.275)}
+.glow-card:hover{transform:translateY(-4px);border-color:rgba(255,255,255,0.15);box-shadow:0 20px 60px -12px rgba(0,0,0,0.5)}
+.accent-pink{border-left:3px solid #f5576c}.accent-blue{border-left:3px solid #4facfe}.accent-green{border-left:3px solid #43e97b}.accent-purple{border-left:3px solid #a855f7}.accent-orange{border-left:3px solid #fb923c}.accent-cyan{border-left:3px solid #22d3ee}.accent-yellow{border-left:3px solid #fbbf24}.accent-rose{border-left:3px solid #f43f5e}.accent-indigo{border-left:3px solid #6366f1}.accent-emerald{border-left:3px solid #34d399}
+.bud-icon{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:10px;font-size:16px}
+.bud-icon-pink{background:rgba(245,87,108,0.15);color:#f5576c}.bud-icon-blue{background:rgba(79,172,254,0.15);color:#4facfe}.bud-icon-green{background:rgba(67,233,123,0.15);color:#43e97b}.bud-icon-purple{background:rgba(168,85,247,0.15);color:#a855f7}.bud-icon-orange{background:rgba(251,146,60,0.15);color:#fb923c}.bud-icon-cyan{background:rgba(34,211,238,0.15);color:#22d3ee}.bud-icon-yellow{background:rgba(251,191,36,0.15);color:#fbbf24}.bud-icon-rose{background:rgba(244,63,94,0.15);color:#f43f5e}.bud-icon-indigo{background:rgba(99,102,241,0.15);color:#6366f1}.bud-icon-emerald{background:rgba(52,211,153,0.15);color:#34d399}
+.faq-checkbox{display:none}
+.faq-content{max-height:0;overflow:hidden;transition:max-height .5s ease,opacity .4s ease;opacity:0}
+.faq-checkbox:checked~.faq-content{max-height:5000px;opacity:1}
+.faq-checkbox:checked~.faq-toggle .fa-chevron-down{transform:rotate(180deg)}
+.faq-toggle{cursor:pointer;user-select:none}
+.faq-toggle .fa-chevron-down{transition:transform .4s ease}
+.chip{display:inline-block;padding:.2rem .7rem;border-radius:999px;font-size:.7rem;font-weight:600;letter-spacing:.02em}
+.chip-pink{background:rgba(245,87,108,0.15);color:#f5576c;border:1px solid rgba(245,87,108,0.25)}
+.chip-blue{background:rgba(79,172,254,0.15);color:#4facfe;border:1px solid rgba(79,172,254,0.25)}
+.chip-green{background:rgba(67,233,123,0.15);color:#43e97b;border:1px solid rgba(67,233,123,0.25)}
+.chip-purple{background:rgba(168,85,247,0.15);color:#a855f7;border:1px solid rgba(168,85,247,0.25)}
+.chip-orange{background:rgba(251,146,60,0.15);color:#fb923c;border:1px solid rgba(251,146,60,0.25)}
+.chip-cyan{background:rgba(34,211,238,0.15);color:#22d3ee;border:1px solid rgba(34,211,238,0.25)}
+.chip-yellow{background:rgba(251,191,36,0.15);color:#fbbf24;border:1px solid rgba(251,191,36,0.25)}
+.chip-rose{background:rgba(244,63,94,0.15);color:#f43f5e;border:1px solid rgba(244,63,94,0.25)}
+.chip-emerald{background:rgba(52,211,153,0.15);color:#34d399;border:1px solid rgba(52,211,153,0.25)}
+.divider-grad{height:2px;background:linear-gradient(90deg,transparent,rgba(255,255,255,0.1),transparent)}
+.prog-bar{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,#f5576c,#4facfe,#43e97b,#a855f7,#fbbf24);background-size:200% 100%;animation:shimmer 2s linear infinite;z-index:9999;transition:width .3s ease}
+@keyframes shimmer{0%{background-position:0% 0%}100%{background-position:200% 0%}}
+.toc-link{color:rgba(255,255,255,0.6);transition:all .3s ease;font-size:.85rem;padding:.3rem .75rem;border-radius:6px}
+.toc-link:hover{color:#fff;background:rgba(255,255,255,0.05)}
+::-webkit-scrollbar{width:6px}::-webkit-scrollbar-track{background:#0a0a0f}::-webkit-scrollbar-thumb{background:rgba(255,255,255,0.1);border-radius:3px}
+.floating-btn{position:fixed;bottom:24px;right:24px;width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,#667eea,#764ba2);color:white;display:flex;align-items:center;justify-content:center;font-size:18px;box-shadow:0 8px 32px rgba(102,126,234,0.4);z-index:999;transition:all .3s ease;opacity:0;transform:translateY(20px);pointer-events:none}
+.floating-btn.visible{opacity:1;transform:translateY(0);pointer-events:auto}
+.floating-btn:hover{transform:translateY(-4px);box-shadow:0 12px 40px rgba(102,126,234,0.6)}
+</style>
+</head>
+<body>
+<div id="progressBar" class="prog-bar" style="width:0%"></div>
+<button id="scrollTopBtn" class="floating-btn" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Scroll to top"><i class="fas fa-arrow-up"></i></button>
+<div class="max-w-4xl mx-auto px-4 sm:px-6 py-6 sm:py-10 relative">
+
+<div class="text-center mb-8 sm:mb-12 pt-4 sm:pt-8">
+<div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs text-gray-400 mb-4 sm:mb-6"><i class="fas fa-landmark text-amber-400"></i><span>BPSC Ancient Indian History</span></div>
+<h1 class="text-3xl sm:text-5xl md:text-6xl font-black leading-tight mb-4"><span class="gradient-text">Mahajanapada<br class="sm:hidden"> Era</span></h1>
+<p class="text-gray-400 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed"><i class="fas fa-quote-left text-amber-400/60 mr-2"></i>6th century BCE — Rise of states, cities, iron, coinage, Buddhism &amp; Jainism<i class="fas fa-quote-right text-amber-400/60 ml-2"></i></p>
+<div class="flex flex-wrap justify-center gap-3 mt-5 text-xs">
+<span class="chip chip-pink"><i class="fas fa-flag mr-1"></i> 16 Mahajanapadas</span>
+<span class="chip chip-blue"><i class="fas fa-crown mr-1"></i> 4 Dynasties</span>
+<span class="chip chip-green"><i class="fas fa-balance-scale mr-1"></i> Kingdoms &amp; Republics</span>
+<span class="chip chip-purple"><i class="fas fa-om mr-1"></i> Gana-Sanghas</span>
+</div>
+</div>
+
+<div class="mb-8">
+<div class="glow-card rounded-2xl p-4 sm:p-6 accent-indigo">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-indigo"><i class="fas fa-list"></i></div><h2 class="text-lg sm:text-xl font-bold text-white"><i class="fas fa-bars mr-2 text-indigo-400"></i>Table of Contents</h2></div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5 text-sm">
+<a href="#intro" class="toc-link"><i class="fas fa-info-circle w-5 text-amber-400"></i> Introduction</a>
+<a href="#states" class="toc-link"><i class="fas fa-balance-scale w-5 text-pink-400"></i> Two Types of States</a>
+<a href="#gana-sangha" class="toc-link"><i class="fas fa-users w-5 text-blue-400"></i> Gana-Sangha</a>
+<a href="#terms" class="toc-link"><i class="fas fa-book w-5 text-green-400"></i> Important Terms</a>
+<a href="#importance" class="toc-link"><i class="fas fa-star w-5 text-purple-400"></i> Importance of Gana-Sanghas</a>
+<a href="#mahajanapadas" class="toc-link"><i class="fas fa-map w-5 text-orange-400"></i> 16 Mahajanapadas</a>
+<a href="#magadha" class="toc-link"><i class="fas fa-chart-line w-5 text-cyan-400"></i> Rise of Magadha</a>
+<a href="#haryanka" class="toc-link"><i class="fas fa-crown w-5 text-yellow-400"></i> Haryanka Dynasty</a>
+<a href="#shishunaga" class="toc-link"><i class="fas fa-chess-knight w-5 text-rose-400"></i> Shishunaga Dynasty</a>
+<a href="#nanda" class="toc-link"><i class="fas fa-chess-king w-5 text-emerald-400"></i> Nanda Dynasty</a>
+<a href="#oneliners" class="toc-link"><i class="fas fa-star w-5 text-yellow-400"></i> BPSC One-Liners</a>
+</div>
+</div>
+</div>
+
+<section id="intro">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-amber">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-pink"><i class="fas fa-info-circle"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-amber-400">🏛️</span> Introduction</h2></div>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-4">
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-amber-300 font-bold text-xs sm:text-sm"><i class="fas fa-clock mr-2"></i>Time Period</h4><p class="text-gray-400 text-xs">6th century BCE — Age of Mahajanapadas</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-amber-300 font-bold text-xs sm:text-sm"><i class="fas fa-certificate mr-2"></i>Importance</h4><p class="text-gray-400 text-xs">Rise of: states, cities, iron use, coinage, Buddhism, Jainism</p></div>
+</div>
+
+<div class="bg-white/5 rounded-xl p-4 border border-white/5">
+<h4 class="text-amber-300 font-bold text-xs sm:text-sm"><i class="fas fa-book mr-2"></i>Janapada Meaning</h4>
+<p class="text-gray-400 text-xs mt-1"><span class="text-white">Jana</span> → tribe/clan &nbsp; <span class="text-white">Pada</span> → foothold/settlement</p>
+<p class="text-gray-400 text-xs mt-1"><i class="fas fa-angle-right text-amber-400 mr-2"></i>Meaning: <span class="text-yellow-300">Land where tribe settles</span></p>
+</div>
+</div>
+</section>
+
+<section id="states" class="mt-6">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-pink">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-pink"><i class="fas fa-balance-scale"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-pink-400">⚖️</span> Two Types of States</h2></div>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+<div class="bg-white/5 rounded-xl p-4 border border-pink-500/20">
+<h4 class="text-pink-300 font-bold text-xs sm:text-sm"><i class="fas fa-crown mr-2"></i>Kingdoms</h4>
+<p class="text-gray-400 text-xs">Monarchical states ruled by a single king</p>
+</div>
+<div class="bg-white/5 rounded-xl p-4 border border-blue-500/20">
+<h4 class="text-blue-300 font-bold text-xs sm:text-sm"><i class="fas fa-users mr-2"></i>Gana-Sanghas (Republics / Oligarchies)</h4>
+<p class="text-gray-400 text-xs">States where power was shared by many rulers</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="gana-sangha" class="mt-6">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-blue">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-blue"><i class="fas fa-users"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-blue-400">👥</span> Gana-Sangha</h2></div>
+
+<div class="bg-white/5 rounded-xl p-4 mb-4 border border-white/5">
+<p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-blue-400 mr-2"></i><span class="text-blue-300 font-medium">Gana-Sangha</span> — Oligarchic republic</p>
+<p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-blue-400 mr-2"></i>Power shared by many rulers</p>
+</div>
+
+<div class="overflow-x-auto mb-4">
+<table class="w-full text-xs sm:text-sm text-gray-300 border-collapse">
+<thead><tr class="border-b border-white/10"><th class="text-left py-2 pr-3 text-blue-300 font-medium">Feature</th><th class="text-left py-2 pr-3 text-blue-300 font-medium">Gana-Sangha</th><th class="text-left py-2 text-blue-300 font-medium">Kingdom</th></tr></thead>
+<tbody>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Chief/King</td><td class="py-2 pr-3 text-gray-400">Called Ganapati / Ganaraja</td><td class="py-2 text-gray-400">King held supreme power</td></tr>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Government</td><td class="py-2 pr-3 text-gray-400">Representative government</td><td class="py-2 text-gray-400">Monarchical government</td></tr>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Voting</td><td class="py-2 pr-3 text-gray-400">By Salakas</td><td class="py-2 text-gray-400">Power hereditary</td></tr>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Assembly</td><td class="py-2 pr-3 text-gray-400">Santhagara = assembly hall</td><td class="py-2 text-gray-400">Sabha & Parishad advised king</td></tr>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Nature</td><td class="py-2 pr-3 text-yellow-300">More tolerant</td><td class="py-2 text-gray-400">Brahmanical dominance stronger</td></tr>
+<tr><td class="py-2 pr-3 text-white">Classes</td><td class="py-2 pr-3 text-yellow-300">Two classes only</td><td class="py-2 text-gray-400">Strong caste hierarchy</td></tr>
+</tbody></table>
+</div>
+</div>
+</section>
+
+<section id="terms" class="mt-6">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-green">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-green"><i class="fas fa-book"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-green-400">🗳️</span> Important Terms</h2></div>
+
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-green-300 font-bold text-xs sm:text-sm"><i class="fas fa-wooden-spoon mr-2"></i>Salaka</h4><p class="text-gray-400 text-xs">Wooden voting stick</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-green-300 font-bold text-xs sm:text-sm"><i class="fas fa-vote-yea mr-2"></i>Salaka-Gahapaka</h4><p class="text-gray-400 text-xs">Vote collector</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-green-300 font-bold text-xs sm:text-sm"><i class="fas fa-building mr-2"></i>Santhagara</h4><p class="text-gray-400 text-xs">Assembly hall</p></div>
+</div>
+</div>
+</section>
+
+<section id="importance" class="mt-6">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-purple">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-purple"><i class="fas fa-star"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-purple-400">🌟</span> Importance of Gana-Sanghas</h2></div>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+<div class="bg-white/5 rounded-xl p-4 border border-purple-500/20">
+<h4 class="text-purple-300 font-bold text-xs sm:text-sm"><i class="fas fa-spa mr-2"></i>Mahavira</h4>
+<p class="text-gray-400 text-xs">Belonged to: <span class="text-yellow-300">Vajji Confederacy</span></p>
+</div>
+<div class="bg-white/5 rounded-xl p-4 border border-purple-500/20">
+<h4 class="text-purple-300 font-bold text-xs sm:text-sm"><i class="fas fa-dharmachakra mr-2"></i>Buddha</h4>
+<p class="text-gray-400 text-xs">Belonged to: <span class="text-yellow-300">Shakya clan</span></p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="mahajanapadas" class="mt-6">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-orange">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-orange"><i class="fas fa-map"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-orange-400">🏛️</span> Sixteen Mahajanapadas</h2></div>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-2 sm:gap-3">
+<div class="bg-white/5 rounded-xl p-3 sm:p-4 border border-white/5 hover:border-orange-500/30 transition-all">
+<div class="flex items-center gap-2 mb-1"><span class="text-lg">1️⃣</span><h4 class="text-white font-bold text-sm">Kashi</h4></div>
+<p class="text-gray-400 text-xs">Capital → <span class="text-yellow-300">Varanasi</span><br>Rivalries: Kosala, Anga, Magadha</p>
+</div>
+<div class="bg-white/5 rounded-xl p-3 sm:p-4 border border-white/5 hover:border-orange-500/30 transition-all">
+<div class="flex items-center gap-2 mb-1"><span class="text-lg">2️⃣</span><h4 class="text-white font-bold text-sm">Kosala</h4></div>
+<p class="text-gray-400 text-xs">Capital → <span class="text-yellow-300">Shravasti</span><br>Cities: Saketa, Ayodhya<br>King: <span class="text-white">Prasenajit</span><br>Conquered Kashi</p>
+</div>
+<div class="bg-white/5 rounded-xl p-3 sm:p-4 border border-white/5 hover:border-orange-500/30 transition-all">
+<div class="flex items-center gap-2 mb-1"><span class="text-lg">3️⃣</span><h4 class="text-white font-bold text-sm">Anga</h4></div>
+<p class="text-gray-400 text-xs">Capital → <span class="text-yellow-300">Champa</span><br>Present-day: Bhagalpur &amp; Monghyr</p>
+</div>
+<div class="bg-white/5 rounded-xl p-3 sm:p-4 border border-white/5 hover:border-orange-500/30 transition-all">
+<div class="flex items-center gap-2 mb-1"><span class="text-lg">4️⃣</span><h4 class="text-white font-bold text-sm">Magadha</h4></div>
+<p class="text-gray-400 text-xs">Area: Patna &amp; Gaya region<br>Rivers: Ganga, Son, Champa<br>First Capital: <span class="text-yellow-300">Rajagriha/Girivraja</span><br>Later Capital: <span class="text-yellow-300">Pataliputra</span></p>
+</div>
+<div class="bg-white/5 rounded-xl p-3 sm:p-4 border border-white/5 hover:border-orange-500/30 transition-all">
+<div class="flex items-center gap-2 mb-1"><span class="text-lg">5️⃣</span><h4 class="text-white font-bold text-sm">Vajji Confederacy</h4></div>
+<p class="text-gray-400 text-xs">Confederacy of 8–9 clans<br>Clans: Lichchhavis, Videhas, Vajjis, Jnatrikas<br>Leader: <span class="text-yellow-300">Chetaka</span></p>
+</div>
+<div class="bg-white/5 rounded-xl p-3 sm:p-4 border border-white/5 hover:border-orange-500/30 transition-all">
+<div class="flex items-center gap-2 mb-1"><span class="text-lg">6️⃣</span><h4 class="text-white font-bold text-sm">Malla</h4></div>
+<p class="text-gray-400 text-xs">Confederacy of 9 clans<br>Centres: Kusinara, Pava</p>
+</div>
+<div class="bg-white/5 rounded-xl p-3 sm:p-4 border border-white/5 hover:border-orange-500/30 transition-all">
+<div class="flex items-center gap-2 mb-1"><span class="text-lg">7️⃣</span><h4 class="text-white font-bold text-sm">Chedi</h4></div>
+<p class="text-gray-400 text-xs">Located in: Bundelkhand<br>Capital: <span class="text-yellow-300">Sotthivatinagara</span></p>
+</div>
+<div class="bg-white/5 rounded-xl p-3 sm:p-4 border border-white/5 hover:border-orange-500/30 transition-all">
+<div class="flex items-center gap-2 mb-1"><span class="text-lg">8️⃣</span><h4 class="text-white font-bold text-sm">Vatsa</h4></div>
+<p class="text-gray-400 text-xs">Capital: <span class="text-yellow-300">Kaushambi</span><br>Famous King: <span class="text-white">Udayana</span><br>Famous for: cotton textiles</p>
+</div>
+<div class="bg-white/5 rounded-xl p-3 sm:p-4 border border-white/5 hover:border-orange-500/30 transition-all">
+<div class="flex items-center gap-2 mb-1"><span class="text-lg">9️⃣</span><h4 class="text-white font-bold text-sm">Kuru</h4></div>
+<p class="text-gray-400 text-xs">Capital: <span class="text-yellow-300">Indraprastha</span><br>Dynasty: Yudhishthira lineage</p>
+</div>
+<div class="bg-white/5 rounded-xl p-3 sm:p-4 border border-white/5 hover:border-orange-500/30 transition-all">
+<div class="flex items-center gap-2 mb-1"><span class="text-lg">🔟</span><h4 class="text-white font-bold text-sm">Panchala</h4></div>
+<p class="text-gray-400 text-xs">Rohilkhand region<br>Divided by: Ganga<br>Famous City: <span class="text-yellow-300">Kanyakubja/Kanauj</span></p>
+</div>
+<div class="bg-white/5 rounded-xl p-3 sm:p-4 border border-white/5 hover:border-orange-500/30 transition-all">
+<div class="flex items-center gap-2 mb-1"><span class="text-lg">1️⃣1️⃣</span><h4 class="text-white font-bold text-sm">Matsya</h4></div>
+<p class="text-gray-400 text-xs">Region: Jaipur area<br>Capital: <span class="text-yellow-300">Viratanagara (Bairat)</span></p>
+</div>
+<div class="bg-white/5 rounded-xl p-3 sm:p-4 border border-white/5 hover:border-orange-500/30 transition-all">
+<div class="flex items-center gap-2 mb-1"><span class="text-lg">1️⃣2️⃣</span><h4 class="text-white font-bold text-sm">Shurasena</h4></div>
+<p class="text-gray-400 text-xs">Capital: <span class="text-yellow-300">Mathura</span><br>King Avantiputra was Buddha's disciple</p>
+</div>
+<div class="bg-white/5 rounded-xl p-3 sm:p-4 border border-white/5 hover:border-orange-500/30 transition-all">
+<div class="flex items-center gap-2 mb-1"><span class="text-lg">1️⃣3️⃣</span><h4 class="text-white font-bold text-sm">Assaka (Ashmaka)</h4></div>
+<p class="text-gray-400 text-xs">Capital: <span class="text-yellow-300">Potali/Podana</span></p>
+</div>
+<div class="bg-white/5 rounded-xl p-3 sm:p-4 border border-white/5 hover:border-orange-500/30 transition-all">
+<div class="flex items-center gap-2 mb-1"><span class="text-lg">1️⃣4️⃣</span><h4 class="text-white font-bold text-sm">Avanti</h4></div>
+<p class="text-gray-400 text-xs">Cities: <span class="text-yellow-300">Mahishmati</span>, <span class="text-yellow-300">Ujjayini</span><br>King: <span class="text-white">Pradyota</span></p>
+</div>
+<div class="bg-white/5 rounded-xl p-3 sm:p-4 border border-white/5 hover:border-orange-500/30 transition-all">
+<div class="flex items-center gap-2 mb-1"><span class="text-lg">1️⃣5️⃣</span><h4 class="text-white font-bold text-sm">Gandhara</h4></div>
+<p class="text-gray-400 text-xs">Capital: <span class="text-yellow-300">Takshashila (Taxila)</span><br>Centre of: trade, education<br>King: <span class="text-white">Pushkarasarin/Pukkusati</span></p>
+</div>
+<div class="bg-white/5 rounded-xl p-3 sm:p-4 border border-white/5 hover:border-orange-500/30 transition-all">
+<div class="flex items-center gap-2 mb-1"><span class="text-lg">1️⃣6️⃣</span><h4 class="text-white font-bold text-sm">Kamboja</h4></div>
+<p class="text-gray-400 text-xs">Around Rajouri region<br>Mentioned as <span class="text-yellow-300">Sangha</span> in Arthashastra</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="magadha" class="mt-6">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-cyan">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-cyan"><i class="fas fa-chart-line"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-cyan-400">👑</span> Rise of Magadha</h2></div>
+
+<input type="checkbox" id="magadha-reasons" class="faq-checkbox">
+<label for="magadha-reasons" class="faq-toggle flex items-center justify-between p-3 sm:p-4 rounded-xl bg-white/5 border border-white/5 hover:border-cyan-500/30 transition-all">
+<div class="flex items-center gap-3"><div class="bud-icon bud-icon-cyan"><i class="fas fa-question-circle"></i></div><div><h3 class="text-white font-bold text-sm sm:text-base">Why Magadha Became Powerful?</h3></div></div>
+<i class="fas fa-chevron-down text-gray-500 transition-transform duration-300"></i>
+</label>
+<div class="faq-content"><div class="bg-white/[0.03] rounded-xl p-4 space-y-2">
+<p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-cyan-400 mr-2"></i>Fertile agriculture</p>
+<p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-cyan-400 mr-2"></i>Iron mines in Jharkhand</p>
+<p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-cyan-400 mr-2"></i>Availability of elephants</p>
+<p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-cyan-400 mr-2"></i>Ganga river transport</p>
+<p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-cyan-400 mr-2"></i>Ambitious rulers</p>
+</div></div>
+
+<div class="mt-3 bg-white/5 rounded-xl p-4 border border-white/5">
+<h4 class="text-cyan-300 font-bold text-xs sm:text-sm"><i class="fas fa-crown mr-2"></i>Important Rulers</h4>
+<p class="text-gray-400 text-xs mt-1"><span class="text-white">Bimbisara</span> → <span class="text-white">Ajatashatru</span> → <span class="text-white">Mahapadma Nanda</span></p>
+</div>
+</div>
+</section>
+
+<section id="haryanka" class="mt-6">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-yellow">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-yellow"><i class="fas fa-crown"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-yellow-400">🏛️</span> Haryanka Dynasty</h2></div>
+
+<div>
+<input type="checkbox" id="bimbisara" class="faq-checkbox">
+<label for="bimbisara" class="faq-toggle flex items-center justify-between p-3 sm:p-4 rounded-xl bg-white/5 border border-white/5 hover:border-yellow-500/30 transition-all">
+<div class="flex items-center gap-3"><div class="bud-icon bud-icon-yellow"><i class="fas fa-crown"></i></div><div><h3 class="text-white font-bold text-sm sm:text-base">👑 Bimbisara (544–492 BCE)</h3></div></div>
+<i class="fas fa-chevron-down text-gray-500 transition-transform duration-300"></i>
+</label>
+<div class="faq-content"><div class="bg-white/[0.03] rounded-xl p-4 space-y-3">
+<div class="bg-white/5 rounded-xl p-3"><h4 class="text-yellow-300 font-bold text-xs"><i class="fas fa-trophy mr-2"></i>Founder of Magadhan Supremacy</h4></div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><h4 class="text-yellow-300 font-bold text-xs"><i class="fas fa-handshake mr-2"></i>Policies</h4><p class="text-gray-400 text-xs">Matrimonial alliances, Friendship, Military conquest</p></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><h4 class="text-yellow-300 font-bold text-xs"><i class="fas fa-city mr-2"></i>Capital</h4><p class="text-gray-400 text-xs">Rajgriha/Girivraja — surrounded by five hills</p></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><h4 class="text-yellow-300 font-bold text-xs"><i class="fas fa-sword mr-2"></i>Conquests</h4><p class="text-gray-400 text-xs">Defeated: Brahmadatta of Anga</p></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><h4 class="text-yellow-300 font-bold text-xs"><i class="fas fa-user-md mr-2"></i>Important Fact</h4><p class="text-gray-400 text-xs">Sent physician Jivaka to Avanti king Pradyota</p></div>
+</div>
+<div class="bg-white/5 rounded-xl p-3 border border-white/5 mt-2">
+<h4 class="text-yellow-300 font-bold text-xs"><i class="fas fa-ring mr-2"></i>Wives of Bimbisara</h4>
+<div class="overflow-x-auto mt-1"><table class="w-full text-xs text-gray-300 border-collapse">
+<thead><tr class="border-b border-white/10"><th class="text-left py-1 pr-3 text-yellow-300 font-medium">Wife</th><th class="text-left py-1 pr-3 text-yellow-300 font-medium">Clan</th><th class="text-left py-1 text-yellow-300 font-medium">Importance</th></tr></thead>
+<tbody>
+<tr class="border-b border-white/5"><td class="py-1 pr-3 text-white">Mahakoshala</td><td class="py-1 pr-3 text-gray-400">Kosala</td><td class="py-1 text-gray-400">Sister of Prasenajit</td></tr>
+<tr class="border-b border-white/5"><td class="py-1 pr-3 text-white">Chellana</td><td class="py-1 pr-3 text-gray-400">Lichchhavi</td><td class="py-1 text-gray-400">Princess</td></tr>
+<tr><td class="py-1 pr-3 text-white">Khema</td><td class="py-1 pr-3 text-gray-400">Madra</td><td class="py-1 text-gray-400">Madra princess</td></tr>
+</tbody></table></div>
+<p class="text-gray-400 text-xs mt-1"><i class="fas fa-gift text-yellow-400 mr-1"></i>Dowry: <span class="text-yellow-300">Kashi</span> given in dowry by Kosala princess</p>
+</div>
+</div></div>
+</div>
+
+<div class="mt-3">
+<input type="checkbox" id="ajatashatru" class="faq-checkbox">
+<label for="ajatashatru" class="faq-toggle flex items-center justify-between p-3 sm:p-4 rounded-xl bg-white/5 border border-white/5 hover:border-yellow-500/30 transition-all">
+<div class="flex items-center gap-3"><div class="bud-icon bud-icon-yellow"><i class="fas fa-crown"></i></div><div><h3 class="text-white font-bold text-sm sm:text-base">👑 Ajatashatru (492–460 BCE)</h3></div></div>
+<i class="fas fa-chevron-down text-gray-500 transition-transform duration-300"></i>
+</label>
+<div class="faq-content"><div class="bg-white/[0.03] rounded-xl p-4 space-y-3">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><h4 class="text-yellow-300 font-bold text-xs"><i class="fas fa-skull mr-2"></i>Important Fact</h4><p class="text-gray-400 text-xs">Killed father to seize throne</p></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><h4 class="text-yellow-300 font-bold text-xs"><i class="fas fa-fist-raised mr-2"></i>Wars</h4><p class="text-gray-400 text-xs">Against Kosala — conflict over Kashi. Against Vaishali — 16-year war.</p></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><h4 class="text-yellow-300 font-bold text-xs"><i class="fas fa-cog mr-2"></i>New Weapons</h4><p class="text-gray-400 text-xs"><span class="text-white">Mahashilakantaka</span> — Stone-throwing machine<br><span class="text-white">Rathamusala</span> — Chariot with mace</p></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><h4 class="text-yellow-300 font-bold text-xs"><i class="fas fa-shield-halved mr-2"></i>Fortification</h4><p class="text-gray-400 text-xs">Fortified Rajgriha against Avanti</p></div>
+</div>
+<div class="bg-white/5 rounded-xl p-3 border border-white/5">
+<h4 class="text-yellow-300 font-bold text-xs"><i class="fas fa-dharmachakra mr-2"></i>Buddhism</h4>
+<p class="text-gray-400 text-xs">Buddha died during Ajatashatru's reign. First Buddhist Council held under him.</p>
+</div>
+</div></div>
+</div>
+
+<div class="mt-3">
+<input type="checkbox" id="udayin" class="faq-checkbox">
+<label for="udayin" class="faq-toggle flex items-center justify-between p-3 sm:p-4 rounded-xl bg-white/5 border border-white/5 hover:border-yellow-500/30 transition-all">
+<div class="flex items-center gap-3"><div class="bud-icon bud-icon-yellow"><i class="fas fa-crown"></i></div><div><h3 class="text-white font-bold text-sm sm:text-base">👑 Udayin (460–444 BCE)</h3></div></div>
+<i class="fas fa-chevron-down text-gray-500 transition-transform duration-300"></i>
+</label>
+<div class="faq-content"><div class="bg-white/[0.03] rounded-xl p-4 space-y-2">
+<p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-yellow-400 mr-2"></i>Achievement: Founded <span class="text-yellow-300">Pataliputra</span></p>
+<p class="text-gray-300 text-sm"><i class="fas fa-angle-right text-yellow-400 mr-2"></i>At confluence of: Ganga and Son rivers</p>
+</div></div>
+</div>
+</div>
+</section>
+
+<section id="shishunaga" class="mt-6">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-rose">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-rose"><i class="fas fa-chess-knight"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-rose-400">🏛️</span> Shishunaga Dynasty</h2></div>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+<div class="bg-white/5 rounded-xl p-4 border border-white/5">
+<h4 class="text-rose-300 font-bold text-xs sm:text-sm"><i class="fas fa-crown mr-2"></i>Shishunaga</h4>
+<p class="text-gray-400 text-xs">Earlier: Viceroy at Varanasi<br>Defeated Avanti<br>Capital temporarily shifted to: Vaishali</p>
+</div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5">
+<h4 class="text-rose-300 font-bold text-xs sm:text-sm"><i class="fas fa-crown mr-2"></i>Kalasoka (Kakavarna)</h4>
+<p class="text-gray-400 text-xs">Second Buddhist Council held during his reign</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="nanda" class="mt-6">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-emerald">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-emerald"><i class="fas fa-chess-king"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-emerald-400">🏛️</span> Nanda Dynasty</h2></div>
+
+<div class="bg-white/5 rounded-xl p-4 border border-white/5">
+<h4 class="text-emerald-300 font-bold text-xs sm:text-sm"><i class="fas fa-crown mr-2"></i>Mahapadma Nanda</h4>
+<p class="text-gray-400 text-xs">Founder of Nanda Dynasty<br>Other Name: <span class="text-yellow-300">Ugrasena</span><br>Social Origin: Low caste / Non-Kshatriya origin<br>Maintained huge army</p>
+</div>
+</div>
+</section>
+
+<div class="divider-grad my-6 sm:my-8"></div>
+
+<section id="oneliners">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-yellow border-2 border-yellow-500/20">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-yellow"><i class="fas fa-star"></i></div><h2 class="text-xl sm:text-2xl font-bold"><span class="gradient-text">🎯 Super Important BPSC One-Liners</span></h2></div>
+<p class="text-gray-400 text-xs sm:text-sm mb-4"><i class="fas fa-exclamation-triangle text-yellow-400 mr-2"></i>Most frequently asked in BPSC Prelims &amp; Mains</p>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2 sm:gap-3">
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">6th century BCE</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Age of Mahajanapadas</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Assembly hall of republics</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Santhagara</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Vote collector</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Salaka-Gahapaka</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Capital of Kosala</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Shravasti</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Capital of Anga</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Champa</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">First capital of Magadha</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Rajagriha</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Later capital of Magadha</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Pataliputra</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Vajji confederacy leader</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Chetaka</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Capital of Vatsa</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Kaushambi</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Capital of Gandhara</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Taxila</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Capital of Matsya</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Viratanagara</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Capital of Shurasena</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Mathura</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Founder of Magadhan power</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Bimbisara</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Founder of Pataliputra</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Udayin</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">First Buddhist Council</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Ajatashatru period</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Second Buddhist Council</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Kalasoka period</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Founder of Nanda dynasty</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Mahapadma Nanda</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Mahapadma Nanda also called</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Ugrasena</span></div>
+</div>
+</div>
+</section>
+
+<div class="divider-grad my-6 sm:my-8"></div>
+
+<footer class="text-center py-6 text-gray-500 text-xs sm:text-sm">
+<i class="fas fa-landmark text-amber-400 mr-2"></i>BPSC Ancient Indian History — Mahajanapada Era
+<p class="mt-1 text-gray-600">📚 All content preserved from original notes. Interactive UI powered by Tailwind CSS &amp; Font Awesome.</p>
+</footer>
+</div>
+
+<script>
+window.onscroll=function(){var e=document.documentElement.scrollTop||document.body.scrollTop,t=document.documentElement.scrollHeight-document.documentElement.clientHeight;document.getElementById("progressBar").style.width=e/t*100+"%";document.getElementById("scrollTopBtn").classList.toggle("visible",e>300)};
+document.querySelectorAll('.faq-checkbox').forEach(function(e){e.addEventListener('change',function(){if(this.checked){document.querySelectorAll('.faq-checkbox').forEach(function(e){if(e!==this)e.checked=false},this)}})});
+</script>
+</body>
+</html>

@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gupta Empire — Part 1 | BPSC</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+*{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;background:#0a0a0f;background-image:radial-gradient(ellipse at 20% 50%,rgba(72,0,255,0.05) 0%,transparent 50%),radial-gradient(ellipse at 80% 50%,rgba(255,0,128,0.05) 0%,transparent 50%);min-height:100vh}
+.gradient-text{background:linear-gradient(135deg,#f093fb,#f5576c,#4facfe,#00f2fe,#43e97b);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;background-size:300% 300%;animation:gradientShift 4s ease infinite}
+@keyframes gradientShift{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+.glow-card{background:linear-gradient(145deg,rgba(255,255,255,0.05),rgba(255,255,255,0.02));backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,0.06);transition:all .4s cubic-bezier(.175,.885,.32,1.275)}
+.glow-card:hover{transform:translateY(-4px);border-color:rgba(255,255,255,0.15);box-shadow:0 20px 60px -12px rgba(0,0,0,0.5)}
+.accent-pink{border-left:3px solid #f5576c}.accent-blue{border-left:3px solid #4facfe}.accent-green{border-left:3px solid #43e97b}.accent-purple{border-left:3px solid #a855f7}.accent-orange{border-left:3px solid #fb923c}.accent-cyan{border-left:3px solid #22d3ee}.accent-yellow{border-left:3px solid #fbbf24}.accent-rose{border-left:3px solid #f43f5e}.accent-indigo{border-left:3px solid #6366f1}.accent-emerald{border-left:3px solid #34d399}
+.bud-icon{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:10px;font-size:16px}
+.bud-icon-pink{background:rgba(245,87,108,0.15);color:#f5576c}.bud-icon-blue{background:rgba(79,172,254,0.15);color:#4facfe}.bud-icon-green{background:rgba(67,233,123,0.15);color:#43e97b}.bud-icon-purple{background:rgba(168,85,247,0.15);color:#a855f7}.bud-icon-orange{background:rgba(251,146,60,0.15);color:#fb923c}.bud-icon-cyan{background:rgba(34,211,238,0.15);color:#22d3ee}.bud-icon-yellow{background:rgba(251,191,36,0.15);color:#fbbf24}.bud-icon-rose{background:rgba(244,63,94,0.15);color:#f43f5e}.bud-icon-indigo{background:rgba(99,102,241,0.15);color:#6366f1}.bud-icon-emerald{background:rgba(52,211,153,0.15);color:#34d399}
+.faq-checkbox{display:none}
+.faq-content{max-height:0;overflow:hidden;transition:max-height .5s ease,opacity .4s ease;opacity:0}
+.faq-checkbox:checked~.faq-content{max-height:5000px;opacity:1}
+.faq-checkbox:checked~.faq-toggle .fa-chevron-down{transform:rotate(180deg)}
+.faq-toggle{cursor:pointer;user-select:none}
+.faq-toggle .fa-chevron-down{transition:transform .4s ease}
+.chip{display:inline-block;padding:.2rem .7rem;border-radius:999px;font-size:.7rem;font-weight:600;letter-spacing:.02em}
+.chip-pink{background:rgba(245,87,108,0.15);color:#f5576c;border:1px solid rgba(245,87,108,0.25)}
+.chip-blue{background:rgba(79,172,254,0.15);color:#4facfe;border:1px solid rgba(79,172,254,0.25)}
+.chip-green{background:rgba(67,233,123,0.15);color:#43e97b;border:1px solid rgba(67,233,123,0.25)}
+.chip-purple{background:rgba(168,85,247,0.15);color:#a855f7;border:1px solid rgba(168,85,247,0.25)}
+.chip-orange{background:rgba(251,146,60,0.15);color:#fb923c;border:1px solid rgba(251,146,60,0.25)}
+.chip-cyan{background:rgba(34,211,238,0.15);color:#22d3ee;border:1px solid rgba(34,211,238,0.25)}
+.chip-yellow{background:rgba(251,191,36,0.15);color:#fbbf24;border:1px solid rgba(251,191,36,0.25)}
+.chip-rose{background:rgba(244,63,94,0.15);color:#f43f5e;border:1px solid rgba(244,63,94,0.25)}
+.chip-emerald{background:rgba(52,211,153,0.15);color:#34d399;border:1px solid rgba(52,211,153,0.25)}
+.divider-grad{height:2px;background:linear-gradient(90deg,transparent,rgba(255,255,255,0.1),transparent)}
+.prog-bar{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,#f5576c,#4facfe,#43e97b,#a855f7,#fbbf24);background-size:200% 100%;animation:shimmer 2s linear infinite;z-index:9999;transition:width .3s ease}
+@keyframes shimmer{0%{background-position:0% 0%}100%{background-position:200% 0%}}
+.toc-link{color:rgba(255,255,255,0.6);transition:all .3s ease;font-size:.85rem;padding:.3rem .75rem;border-radius:6px}
+.toc-link:hover{color:#fff;background:rgba(255,255,255,0.05)}
+::-webkit-scrollbar{width:6px}::-webkit-scrollbar-track{background:#0a0a0f}::-webkit-scrollbar-thumb{background:rgba(255,255,255,0.1);border-radius:3px}
+.floating-btn{position:fixed;bottom:24px;right:24px;width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,#667eea,#764ba2);color:white;display:flex;align-items:center;justify-content:center;font-size:18px;box-shadow:0 8px 32px rgba(102,126,234,0.4);z-index:999;transition:all .3s ease;opacity:0;transform:translateY(20px);pointer-events:none}
+.floating-btn.visible{opacity:1;transform:translateY(0);pointer-events:auto}
+.floating-btn:hover{transform:translateY(-4px);box-shadow:0 12px 40px rgba(102,126,234,0.6)}
+</style>
+</head>
+<body>
+<div id="progressBar" class="prog-bar" style="width:0%"></div>
+<button id="scrollTopBtn" class="floating-btn" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Scroll to top"><i class="fas fa-arrow-up"></i></button>
+<div class="max-w-4xl mx-auto px-4 sm:px-6 py-6 sm:py-10 relative">
+
+<div class="text-center mb-8 sm:mb-12 pt-4 sm:pt-8">
+<div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs text-gray-400 mb-4 sm:mb-6"><i class="fas fa-crown text-yellow-400"></i><span>BPSC Ancient Indian History</span></div>
+<h1 class="text-3xl sm:text-5xl md:text-6xl font-black leading-tight mb-4"><span class="gradient-text">Gupta Empire<br class="sm:hidden"> — Part 1</span></h1>
+<p class="text-gray-400 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed"><i class="fas fa-quote-left text-yellow-400/60 mr-2"></i>Golden Age of India — Chandragupta I, Samudragupta, Chandragupta II, Gupta admin &amp; art<i class="fas fa-quote-right text-yellow-400/60 ml-2"></i></p>
+<div class="flex flex-wrap justify-center gap-3 mt-5 text-xs">
+<span class="chip chip-yellow"><i class="fas fa-crown mr-1"></i> 319–550 CE</span>
+<span class="chip chip-blue"><i class="fas fa-star mr-1"></i> Golden Age</span>
+<span class="chip chip-green"><i class="fas fa-coin mr-1"></i> Dinara</span>
+<span class="chip chip-purple"><i class="fas fa-university mr-1"></i> Nalanda</span>
+</div>
+</div>
+
+<div class="mb-8">
+<div class="glow-card rounded-2xl p-4 sm:p-6 accent-indigo">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-indigo"><i class="fas fa-list"></i></div><h2 class="text-lg sm:text-xl font-bold text-white"><i class="fas fa-bars mr-2 text-indigo-400"></i>Table of Contents</h2></div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5 text-sm">
+<a href="#intro" class="toc-link"><i class="fas fa-info-circle w-5 text-yellow-400"></i> Introduction</a>
+<a href="#chandragupta1" class="toc-link"><i class="fas fa-crown w-5 text-amber-400"></i> Chandragupta I</a>
+<a href="#samudragupta" class="toc-link"><i class="fas fa-crown w-5 text-orange-400"></i> Samudragupta</a>
+<a href="#chandragupta2" class="toc-link"><i class="fas fa-crown w-5 text-green-400"></i> Chandragupta II</a>
+<a href="#kumaragupta" class="toc-link"><i class="fas fa-crown w-5 text-blue-400"></i> Kumaragupta &amp; Skandagupta</a>
+<a href="#admin" class="toc-link"><i class="fas fa-landmark w-5 text-purple-400"></i> Gupta Administration</a>
+<a href="#art" class="toc-link"><i class="fas fa-palette w-5 text-pink-400"></i> Art &amp; Architecture</a>
+<a href="#oneliners" class="toc-link"><i class="fas fa-star w-5 text-yellow-400"></i> BPSC One-Liners</a>
+</div>
+</div>
+</div>
+
+<section id="intro">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-yellow">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-yellow"><i class="fas fa-info-circle"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-yellow-400">🏛️</span> Gupta Empire — Introduction</h2></div>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-4">
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-yellow-300 font-bold text-xs sm:text-sm"><i class="fas fa-clock mr-2"></i>Period</h4><p class="text-gray-400 text-xs">Around 319 CE – 550 CE</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-yellow-300 font-bold text-xs sm:text-sm"><i class="fas fa-star mr-2"></i>Importance</h4><p class="text-gray-400 text-xs">Called: <span class="text-yellow-300">Golden Age of Ancient India</span></p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5 sm:col-span-2"><h4 class="text-yellow-300 font-bold text-xs sm:text-sm"><i class="fas fa-lightbulb mr-2"></i>Reasons for Golden Age</h4><p class="text-gray-400 text-xs">Political unity, Sanskrit literature flourished, Scientific progress, Temple architecture developed, Art &amp; sculpture reached high level</p></div>
+</div>
+
+<div class="bg-white/5 rounded-xl p-3 border border-white/5">
+<h4 class="text-yellow-300 font-bold text-xs"><i class="fas fa-dna mr-2"></i>Origin of Guptas</h4>
+<p class="text-gray-400 text-xs">Probably: Vaishya origin. Founder: <span class="text-white">Shrigupta / Mahagupta</span></p>
+</div>
+
+<div class="mt-3 overflow-x-auto">
+<table class="w-full text-xs sm:text-sm text-gray-300 border-collapse">
+<thead><tr class="border-b border-white/10"><th class="text-left py-2 pr-3 text-yellow-300 font-medium">Early Ruler</th><th class="text-left py-2 text-yellow-300 font-medium">Relation</th></tr></thead>
+<tbody>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Shrigupta</td><td class="py-2 text-gray-400">Founder</td></tr>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Ghatotkacha</td><td class="py-2 text-gray-400">Son of Shrigupta</td></tr>
+<tr><td class="py-2 pr-3 text-white">Chandragupta I</td><td class="py-2 text-gray-400">Son of Ghatotkacha</td></tr>
+</tbody></table>
+</div>
+</div>
+</section>
+
+<section id="chandragupta1" class="mt-6">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-amber">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-yellow"><i class="fas fa-crown"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-amber-400">👑</span> Chandragupta I (319–335 CE)</h2></div>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-amber-300 font-bold text-xs sm:text-sm"><i class="fas fa-star mr-2"></i>Importance</h4><p class="text-gray-400 text-xs">First Important Gupta Ruler. Title: <span class="text-yellow-300">Maharajadhiraja</span> ("King of Kings")</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-amber-300 font-bold text-xs sm:text-sm"><i class="fas fa-calendar mr-2"></i>Gupta Era</h4><p class="text-gray-400 text-xs">Started in: 319–320 CE</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-amber-300 font-bold text-xs sm:text-sm"><i class="fas fa-ring mr-2"></i>Marriage Alliance</h4><p class="text-gray-400 text-xs">Wife: <span class="text-white">Kumaradevi</span> (Lichchhavi clan). Coins issued in joint names: Chandragupta I &amp; Kumaradevi.</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-amber-300 font-bold text-xs sm:text-sm"><i class="fas fa-child mr-2"></i>Samudragupta</h4><p class="text-gray-400 text-xs">Called <span class="text-yellow-300">Lichchhavi-Dauhitra</span> — "Grandson of Lichchhavis"</p></div>
+</div>
+</div>
+</section>
+
+<section id="samudragupta" class="mt-6">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-orange">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-orange"><i class="fas fa-crown"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-orange-400">👑</span> Samudragupta (335–375 CE)</h2></div>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-4">
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-orange-300 font-bold text-xs sm:text-sm"><i class="fas fa-star mr-2"></i>Title (by V.A. Smith)</h4><p class="text-gray-400 text-xs"><span class="text-yellow-300">"Napoleon of India"</span></p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-orange-300 font-bold text-xs sm:text-sm"><i class="fas fa-scroll mr-2"></i>Important Source</h4><p class="text-gray-400 text-xs"><span class="text-yellow-300">Allahabad Pillar Inscription</span> (Prayag Prashasti). Author: <span class="text-white">Harisena</span>.</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-orange-300 font-bold text-xs sm:text-sm"><i class="fas fa-horse mr-2"></i>Ashvamedha</h4><p class="text-gray-400 text-xs">Performed Ashvamedha sacrifice. Ashvamedha type coins issued.</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-orange-300 font-bold text-xs sm:text-sm"><i class="fas fa-dharmachakra mr-2"></i>Buddhist Patronage</h4><p class="text-gray-400 text-xs">Allowed Meghavarman of Sri Lanka to build monastery at Bodh Gaya.</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-orange-300 font-bold text-xs sm:text-sm"><i class="fas fa-music mr-2"></i>Cultural Interests</h4><p class="text-gray-400 text-xs">Title: <span class="text-yellow-300">Kaviraja</span>. Evidence: Veena-playing coins.</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-orange-300 font-bold text-xs sm:text-sm"><i class="fas fa-pray mr-2"></i>Religious Policy</h4><p class="text-gray-400 text-xs">Hindu ruler but patronised all religions. Buddhist minister: Vasubandhu.</p></div>
+</div>
+
+<div>
+<input type="checkbox" id="prayag" class="faq-checkbox">
+<label for="prayag" class="faq-toggle flex items-center justify-between p-3 sm:p-4 rounded-xl bg-white/5 border border-white/5 hover:border-orange-500/30 transition-all">
+<div class="flex items-center gap-3"><div class="bud-icon bud-icon-orange"><i class="fas fa-list"></i></div><div><h3 class="text-white font-bold text-sm sm:text-base">📜 Prayag Prashasti — Four Categories of Rulers</h3></div></div>
+<i class="fas fa-chevron-down text-gray-500 transition-transform duration-300"></i>
+</label>
+<div class="faq-content"><div class="bg-white/[0.03] rounded-xl p-4">
+<div class="overflow-x-auto"><table class="w-full text-xs sm:text-sm text-gray-300 border-collapse">
+<thead><tr class="border-b border-white/10"><th class="text-left py-2 pr-3 text-orange-300 font-medium">Category</th><th class="text-left py-2 text-orange-300 font-medium">Description</th></tr></thead>
+<tbody>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Kings annexed</td><td class="py-2 text-gray-400">Directly conquered</td></tr>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Frontier rulers paying tribute</td><td class="py-2 text-gray-400">Subordinate allies</td></tr>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Defeated but reinstated</td><td class="py-2 text-gray-400">Restored after submission</td></tr>
+<tr><td class="py-2 pr-3 text-white">Distant rulers sending embassies</td><td class="py-2 text-gray-400">Foreign relations</td></tr>
+</tbody></table></div>
+</div></div>
+</div>
+
+<div class="mt-3 bg-white/5 rounded-xl p-3 border border-white/5">
+<h4 class="text-orange-300 font-bold text-xs"><i class="fas fa-globe mr-2"></i>South Indian Campaign</h4>
+<p class="text-gray-400 text-xs">Defeated: 12 South Indian rulers (e.g. Vishnugopa of Kanchi). Policy: Political conciliation — reinstated defeated rulers.</p>
+<p class="text-gray-400 text-xs mt-1">Foreign Relations: Ceylon ruler sent embassy. South-East Asian rulers paid tribute.</p>
+</div>
+</div>
+</section>
+
+<section id="chandragupta2" class="mt-6">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-green">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-green"><i class="fas fa-crown"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-green-400">👑</span> Chandragupta II (376–415 CE)</h2></div>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-4">
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-green-300 font-bold text-xs sm:text-sm"><i class="fas fa-tag mr-2"></i>Other Name</h4><p class="text-gray-400 text-xs"><span class="text-yellow-300">Chandragupta Vikramaditya</span></p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-green-300 font-bold text-xs sm:text-sm"><i class="fas fa-fist-raised mr-2"></i>Military Achievement</h4><p class="text-gray-400 text-xs">Defeated: Shaka Kshatrapas. Expanded to Western sea coast.</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-green-300 font-bold text-xs sm:text-sm"><i class="fas fa-ring mr-2"></i>Marriage Alliances</h4><p class="text-gray-400 text-xs">Wife: <span class="text-white">Kuberanaga</span> (Naga princess). Daughter <span class="text-white">Prabhavati Gupta</span> married to Rudrasena II (Vakataka ruler) — Gupta influence over Vakatakas increased.</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-green-300 font-bold text-xs sm:text-sm"><i class="fas fa-city mr-2"></i>Important Cities</h4><p class="text-gray-400 text-xs">Ujjain (second capital), Pataliputra (main capital)</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-green-300 font-bold text-xs sm:text-sm"><i class="fas fa-coins mr-2"></i>Coins</h4><p class="text-gray-400 text-xs">Gold: Dinara. Silver coins. First Gupta ruler to issue Copper coins.</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-green-300 font-bold text-xs sm:text-sm"><i class="fas fa-scroll mr-2"></i>Inscription</h4><p class="text-gray-400 text-xs">Mehrauli Iron Pillar inscription</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-green-300 font-bold text-xs sm:text-sm"><i class="fas fa-globe mr-2"></i>Chinese Traveller</h4><p class="text-gray-400 text-xs"><span class="text-yellow-300">Fa-Hien / Faxian</span> visited India during his reign</p></div>
+</div>
+
+<div>
+<input type="checkbox" id="navaratnas" class="faq-checkbox">
+<label for="navaratnas" class="faq-toggle flex items-center justify-between p-3 sm:p-4 rounded-xl bg-white/5 border border-white/5 hover:border-green-500/30 transition-all">
+<div class="flex items-center gap-3"><div class="bud-icon bud-icon-green"><i class="fas fa-gem"></i></div><div><h3 class="text-white font-bold text-sm sm:text-base">👨‍🏫 Navaratnas of Chandragupta II</h3></div></div>
+<i class="fas fa-chevron-down text-gray-500 transition-transform duration-300"></i>
+</label>
+<div class="faq-content"><div class="bg-white/[0.03] rounded-xl p-4">
+<div class="grid grid-cols-2 sm:grid-cols-3 gap-2">
+<div class="bg-white/5 rounded-lg p-2 border border-white/5"><span class="text-green-300 text-xs font-medium">Kalidasa</span></div>
+<div class="bg-white/5 rounded-lg p-2 border border-white/5"><span class="text-green-300 text-xs font-medium">Amarasimha</span></div>
+<div class="bg-white/5 rounded-lg p-2 border border-white/5"><span class="text-green-300 text-xs font-medium">Varahamihira</span></div>
+<div class="bg-white/5 rounded-lg p-2 border border-white/5"><span class="text-green-300 text-xs font-medium">Dhanvantari</span></div>
+<div class="bg-white/5 rounded-lg p-2 border border-white/5"><span class="text-green-300 text-xs font-medium">Ghatakarpara</span></div>
+<div class="bg-white/5 rounded-lg p-2 border border-white/5"><span class="text-green-300 text-xs font-medium">Shanku</span></div>
+<div class="bg-white/5 rounded-lg p-2 border border-white/5"><span class="text-green-300 text-xs font-medium">Kahapanaka</span></div>
+<div class="bg-white/5 rounded-lg p-2 border border-white/5"><span class="text-green-300 text-xs font-medium">Vararuchi</span></div>
+<div class="bg-white/5 rounded-lg p-2 border border-white/5"><span class="text-green-300 text-xs font-medium">Vetala Bhatta</span></div>
+</div>
+</div></div>
+</div>
+</div>
+</section>
+
+<section id="kumaragupta" class="mt-6">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-blue">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-blue"><i class="fas fa-crown"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-blue-400">👑</span> Kumaragupta I &amp; Skandagupta</h2></div>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-blue-300 font-bold text-xs sm:text-sm"><i class="fas fa-crown mr-2"></i>Kumaragupta I (415–455 CE)</h4><p class="text-gray-400 text-xs">Titles: Shakraditya, Mahendraditya. Performed Ashvamedha. Founded: <span class="text-yellow-300">Nalanda University</span>. Worshipper of Karttikeya.</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-blue-300 font-bold text-xs sm:text-sm"><i class="fas fa-crown mr-2"></i>Skandagupta (455–467 CE)</h4><p class="text-gray-400 text-xs">Defeated: Pushyamitras, Hunas. Repaired: Sudarshan Lake (Junagadh/Girnar inscription). Title: Vikramaditya.</p></div>
+</div>
+
+<div class="mt-3 bg-white/5 rounded-xl p-3 border border-white/5">
+<h4 class="text-blue-300 font-bold text-xs"><i class="fas fa-chart-line mr-2"></i>Decline of Guptas</h4>
+<p class="text-gray-400 text-xs">Reasons: Hun invasions, Rise of feudalism, Weak successors, Financial crisis, Decline in foreign trade, Weak army.</p>
+<p class="text-gray-400 text-xs mt-1">Later rulers: Purugupta, Kumaragupta II, Budhagupta, Narasimhagupta, Kumaragupta III, Vishnugupta, Vainyagupta, Bhanugupta.</p>
+<p class="text-gray-400 text-xs mt-1">Sati Evidence: First epigraphic evidence — <span class="text-yellow-300">Eran Pillar Inscription</span>, Madhya Pradesh.</p>
+</div>
+</div>
+</section>
+
+<section id="admin" class="mt-6">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-purple">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-purple"><i class="fas fa-landmark"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-purple-400">🏛️</span> Gupta Administration &amp; Economy</h2></div>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-4">
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-purple-300 font-bold text-xs sm:text-sm"><i class="fas fa-tag mr-2"></i>Royal Titles</h4><p class="text-gray-400 text-xs">Parameshvara, Maharajadhiraja, Paramabhattaraka</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-purple-300 font-bold text-xs sm:text-sm"><i class="fas fa-user-tie mr-2"></i>Important Officer</h4><p class="text-gray-400 text-xs"><span class="text-yellow-300">Kumaramatya</span></p></div>
+</div>
+
+<div>
+<input type="checkbox" id="gupta-officials" class="faq-checkbox">
+<label for="gupta-officials" class="faq-toggle flex items-center justify-between p-3 sm:p-4 rounded-xl bg-white/5 border border-white/5 hover:border-purple-500/30 transition-all">
+<div class="flex items-center gap-3"><div class="bud-icon bud-icon-purple"><i class="fas fa-users-cog"></i></div><div><h3 class="text-white font-bold text-sm sm:text-base">🏛️ Gupta Officials</h3></div></div>
+<i class="fas fa-chevron-down text-gray-500 transition-transform duration-300"></i>
+</label>
+<div class="faq-content"><div class="bg-white/[0.03] rounded-xl p-4">
+<div class="overflow-x-auto"><table class="w-full text-xs sm:text-sm text-gray-300 border-collapse">
+<thead><tr class="border-b border-white/10"><th class="text-left py-2 pr-3 text-purple-300 font-medium">Official</th><th class="text-left py-2 text-purple-300 font-medium">Function</th></tr></thead>
+<tbody>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Mahabaladhikrita</td><td class="py-2 text-gray-400">Commander-in-Chief</td></tr>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Mahadanayak</td><td class="py-2 text-gray-400">Chief Justice</td></tr>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Mahapratihara</td><td class="py-2 text-gray-400">Palace official</td></tr>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Mahasandhivigrahaka</td><td class="py-2 text-gray-400">Foreign affairs / peace official</td></tr>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Dandapashika</td><td class="py-2 text-gray-400">Police head</td></tr>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Bhandagaradhikrita</td><td class="py-2 text-gray-400">Treasury head</td></tr>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Sarvadhyaksha</td><td class="py-2 text-gray-400">Inspector of departments</td></tr>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Mahashvapati</td><td class="py-2 text-gray-400">Cavalry head</td></tr>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Mahamahipilapati</td><td class="py-2 text-gray-400">Elephant force head</td></tr>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Ranabhandagarika</td><td class="py-2 text-gray-400">Army store officer</td></tr>
+<tr><td class="py-2 pr-3 text-white">Mahanarapati</td><td class="py-2 text-gray-400">Infantry head</td></tr>
+</tbody></table></div>
+</div></div>
+</div>
+
+<div class="mt-3">
+<input type="checkbox" id="gupta-economy" class="faq-checkbox">
+<label for="gupta-economy" class="faq-toggle flex items-center justify-between p-3 sm:p-4 rounded-xl bg-white/5 border border-white/5 hover:border-purple-500/30 transition-all">
+<div class="flex items-center gap-3"><div class="bud-icon bud-icon-purple"><i class="fas fa-coins"></i></div><div><h3 class="text-white font-bold text-sm sm:text-base">💰 Revenue &amp; Trade</h3></div></div>
+<i class="fas fa-chevron-down text-gray-500 transition-transform duration-300"></i>
+</label>
+<div class="faq-content"><div class="bg-white/[0.03] rounded-xl p-4 space-y-3">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-purple-300 font-bold text-xs">Main Revenue</span><p class="text-gray-400 text-xs">Land revenue: Bhaga</p></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-purple-300 font-bold text-xs">Other Taxes</span><p class="text-gray-400 text-xs">On buffalo milk, curd, fruits, flowers</p></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-purple-300 font-bold text-xs">Land Tax</span><p class="text-gray-400 text-xs">Between 1/4 to 1/6 of produce</p></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-purple-300 font-bold text-xs">Forced Labour</span><p class="text-gray-400 text-xs">Called: Vishti</p></div>
+<div class="bg-white/5 rounded-lg p-3 border border-white/5"><span class="text-purple-300 font-bold text-xs">Land Grants</span><p class="text-gray-400 text-xs">Religious land grants called: Agrahara</p></div>
+</div>
+<div class="overflow-x-auto"><table class="w-full text-xs text-gray-300 border-collapse">
+<thead><tr class="border-b border-white/10"><th class="text-left py-1 pr-3 text-purple-300 font-medium">Port</th><th class="text-left py-1 text-purple-300 font-medium">Region</th></tr></thead>
+<tbody>
+<tr class="border-b border-white/5"><td class="py-1 pr-3 text-white">Tamralipti</td><td class="py-1 text-gray-400">Bengal (main port)</td></tr>
+<tr class="border-b border-white/5"><td class="py-1 pr-3 text-white">Tondai</td><td class="py-1 text-gray-400">Chola region</td></tr>
+<tr class="border-b border-white/5"><td class="py-1 pr-3 text-white">Broach</td><td class="py-1 text-gray-400">West coast</td></tr>
+<tr class="border-b border-white/5"><td class="py-1 pr-3 text-white">Cambay</td><td class="py-1 text-gray-400">Gujarat</td></tr>
+<tr><td class="py-1 pr-3 text-white">Kalyan</td><td class="py-1 text-gray-400">Western India</td></tr>
+</tbody></table></div>
+<p class="text-gray-400 text-xs mt-1">Foreign trade with: China, Ceylon, Java, Sumatra</p>
+</div></div>
+</div>
+
+<div class="mt-3">
+<input type="checkbox" id="gupta-divisions" class="faq-checkbox">
+<label for="gupta-divisions" class="faq-toggle flex items-center justify-between p-3 sm:p-4 rounded-xl bg-white/5 border border-white/5 hover:border-purple-500/30 transition-all">
+<div class="flex items-center gap-3"><div class="bud-icon bud-icon-purple"><i class="fas fa-sitemap"></i></div><div><h3 class="text-white font-bold text-sm sm:text-base">🗂️ Administrative Divisions</h3></div></div>
+<i class="fas fa-chevron-down text-gray-500 transition-transform duration-300"></i>
+</label>
+<div class="faq-content"><div class="bg-white/[0.03] rounded-xl p-4">
+<div class="overflow-x-auto"><table class="w-full text-xs sm:text-sm text-gray-300 border-collapse">
+<thead><tr class="border-b border-white/10"><th class="text-left py-2 pr-3 text-purple-300 font-medium">Unit</th><th class="text-left py-2 text-purple-300 font-medium">Officer</th></tr></thead>
+<tbody>
+<tr class="border-b border-white/5"><td class="py-2 pr-3 text-white">Bhukti</td><td class="py-2 text-gray-400">Uparika</td></tr>
+<tr><td class="py-2 pr-3 text-white">Vishaya</td><td class="py-2 text-gray-400">Vishayapati</td></tr>
+</tbody></table></div>
+</div></div>
+</div>
+</div>
+</section>
+
+<section id="art" class="mt-6">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-pink">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-pink"><i class="fas fa-palette"></i></div><h2 class="text-xl sm:text-2xl font-bold text-white"><span class="text-pink-400">🎨</span> Gupta Art &amp; Architecture</h2></div>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-pink-300 font-bold text-xs sm:text-sm"><i class="fas fa-archway mr-2"></i>Temple Architecture</h4><p class="text-gray-400 text-xs">Gupta period laid foundation of Indian temple architecture.</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-pink-300 font-bold text-xs sm:text-sm"><i class="fas fa-mountain mr-2"></i>Rock-cut Architecture</h4><p class="text-gray-400 text-xs">Ajanta (paintings), Ellora (rock-cut caves), Bagh caves (paintings), Udayagiri (Brahmanical shrines), Badami (Hindu &amp; Jain caves)</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-pink-300 font-bold text-xs sm:text-sm"><i class="fas fa-paintbrush mr-2"></i>Painting</h4><p class="text-gray-400 text-xs">Main theme: Life of Buddha. Famous painting: "Dying Princess" (Ajanta).</p></div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/5"><h4 class="text-pink-300 font-bold text-xs sm:text-sm"><i class="fas fa-paint-bucket mr-2"></i>Art Forms</h4><p class="text-gray-400 text-xs">Terracotta art, Clay modelling, Stone sculpture</p></div>
+</div>
+</div>
+</section>
+
+<div class="divider-grad my-6 sm:my-8"></div>
+
+<section id="oneliners">
+<div class="glow-card rounded-2xl p-5 sm:p-7 accent-yellow border-2 border-yellow-500/20">
+<div class="flex items-center gap-3 mb-4"><div class="bud-icon bud-icon-yellow"><i class="fas fa-star"></i></div><h2 class="text-xl sm:text-2xl font-bold"><span class="gradient-text">🎯 Super Important BPSC One-Liners</span></h2></div>
+<p class="text-gray-400 text-xs sm:text-sm mb-4"><i class="fas fa-exclamation-triangle text-yellow-400 mr-2"></i>Most frequently asked in BPSC Prelims &amp; Mains</p>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2 sm:gap-3">
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Golden Age of Ancient India</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Gupta Period</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Founder of Gupta dynasty</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Shrigupta</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Gupta era started in</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> 319–320 CE</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Napoleon of India</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Samudragupta</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Prayag Prashasti written by</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Harisena</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Samudragupta title</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Kaviraja</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Chandragupta II called</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Vikramaditya</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Chinese traveller in Gupta age</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Fa-Hien</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Founder of Nalanda University</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Kumaragupta I</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Hun invasion repelled by</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Skandagupta</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">First evidence of Sati</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Eran inscription</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Forced labour called</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Vishti</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Religious land grant</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Agrahara</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Gupta gold coin</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Dinara</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Gupta second capital</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Ujjain</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Main Gupta port</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Tamralipti</span></div>
+<div class="bg-white/5 rounded-lg p-2.5 sm:p-3 border border-yellow-500/10 hover:border-yellow-500/30 transition-all"><span class="text-white font-medium text-xs sm:text-sm">Chief Gupta officer</span><span class="text-gray-500 text-xs ml-1">→</span><span class="text-yellow-300 text-xs sm:text-sm"> Kumaramatya</span></div>
+</div>
+</div>
+</section>
+
+<div class="divider-grad my-6 sm:my-8"></div>
+
+<footer class="text-center py-6 text-gray-500 text-xs sm:text-sm">
+<i class="fas fa-crown text-yellow-400 mr-2"></i>BPSC Ancient Indian History — Gupta Empire: Part 1
+<p class="mt-1 text-gray-600">📚 All content preserved from original notes. Interactive UI powered by Tailwind CSS &amp; Font Awesome.</p>
+</footer>
+</div>
+
+<script>
+window.onscroll=function(){var e=document.documentElement.scrollTop||document.body.scrollTop,t=document.documentElement.scrollHeight-document.documentElement.clientHeight;document.getElementById("progressBar").style.width=e/t*100+"%";document.getElementById("scrollTopBtn").classList.toggle("visible",e>300)};
+document.querySelectorAll('.faq-checkbox').forEach(function(e){e.addEventListener('change',function(){if(this.checked){document.querySelectorAll('.faq-checkbox').forEach(function(e){if(e!==this)e.checked=false},this)}})});
+</script>
+</body>
+</html>
